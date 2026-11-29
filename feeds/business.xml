@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Musk says Google is interested in renting more computing capacity from SpaceX</title>
+<link>https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex</link>
+<guid isPermaLink="false">1d4bfed21f5fafa281ae854217596534e9cb8b9a953254ff5c6ced02fa53d42b</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 29 Nov 2026 07:55:00 +0000</pubDate>
+<description>Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg" medium="image"/>
+</item>
+<item>
 <title>AI Usage Is Soaring But Spending Has Stalled. Here's What It Means</title>
 <link>https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter</link>
 <guid isPermaLink="false">2a43ff83a0960ad174290aa17e23367d0b03d0e16845a43cc07b17a8aa0386af</guid>
@@ -739,17 +750,6 @@
 <description>The startup uses AI to interpret real-world events for onchain apps and agents, recording evidence and reasoning so outcomes can be audited.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/cournot-raise-5m-e1795702816762-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/cournot-raise-5m-e1795702816762-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Nasdaq exec pushes for common EU rules on tokenized securities</title>
-<link>https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities</link>
-<guid isPermaLink="false">57a0c6c3fa91e6baff0bd77c0f1e5a370338e52b93d1998f4cabd82d70fdfeee</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 26 Nov 2026 13:47:56 +0000</pubDate>
-<description>Nasdaq’s Roland Chai backed exploring common EU rules for tokenized securities and said its Swedish subsidiary had applied for a DLT license.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C09F24P5KHBWTW0KT3PDYS/hi-ericx-launches-spot-market2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C09F24P5KHBWTW0KT3PDYS/hi-ericx-launches-spot-market2.jpg" medium="image"/>
 </item>
 <item>
 <title>Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details</title>
