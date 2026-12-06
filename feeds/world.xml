@@ -4,26 +4,37 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Iran live updates: Initial indications F-16 went down due to friendly fire: Sources</title>
-<link>https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?id=138525913</link>
-<guid isPermaLink="false">d789a6ce72ffc6413075731cd816db820351d15a3a82ce3c75963688ff253c48</guid>
-<source>ABC News Top Stories</source>
+<title>France's Le Pen to meet Meloni in Rome with eye on new European alliances</title>
+<link>https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances</link>
+<guid isPermaLink="false">973abbdab9ee0d9fcd96cd044ed2492ccbd0c05efd3253a881ea5ec364438956</guid>
+<source>France 24</source>
 <category>world</category>
-<pubDate>Sun, 06 Dec 2026 00:04:20 +0000</pubDate>
-<description>President Donald Trump announced "major combat operations" against Iran on Feb. 28.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/f-16-gty-jt-261205_1796489922557_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/f-16-gty-jt-261205_1796489922557_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Sun, 06 Dec 2026 06:23:21 +0000</pubDate>
+<description>French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances with likeminded leaders in Europe despite key differences with Meloni over the EU, NATO and the war in Ukraine.</description>
+<enclosure url="https://s.france24.com/media/display/fe857582-f13f-11f1-ab99-7347ce762d59/w:1024/p:16x9/AP26339676481481.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/fe857582-f13f-11f1-ab99-7347ce762d59/w:1024/p:16x9/AP26339676481481.jpg" medium="image"/>
 </item>
 <item>
-<title>MI6 chief warns of 'Russian lies' boosted by AI set to sway key elections</title>
-<link>https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602</link>
-<guid isPermaLink="false">5db0fd33dbc6c626001f0ef8c8d88f4dd9317effbd79bc986682642d03259637</guid>
-<source>Sky News Home</source>
+<title>Middle East live: Israel says it killed Hamas military chief in Gaza strike</title>
+<link>https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike</link>
+<guid isPermaLink="false">70cbf4517ac5495c6fef210f5d5d8aff1b49b739947810cc2a08f8c4e1895841</guid>
+<source>France 24</source>
 <category>world</category>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-moscow-t-vladimir-putin_7423082.jpg?20261203072406" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-moscow-t-vladimir-putin_7423082.jpg?20261203072406" medium="image"/>
+<pubDate>Sun, 06 Dec 2026 06:15:29 +0000</pubDate>
+<description>The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether ​friendly fire led to the downing of an F-16 fighter jet near the ​Strait ‌of Hormuz, multiple ⁠media outlets report. Follow our live coverage for the latest updates from the Middle East.</description>
+<enclosure url="https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1024/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1024/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg" medium="image"/>
+</item>
+<item>
+<title>Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east</title>
+<link>https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801</link>
+<guid isPermaLink="false">a87ef8f088882a9b3d318ba707bc27d23df911ae82626f89fb97d8583229bbd5</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 03:01:27 +0000</pubDate>
+<description>A tornado watch is in effect for parts of north Texas, southern Oklahoma and western Arkansas as a cross-country storm continues to move east bringing severe weather.</description>
+<enclosure url="https://s.abcnews.com/images/US/storm-mississippi-ht-jt-261205_1796506349732_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/storm-mississippi-ht-jt-261205_1796506349732_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal</title>
@@ -31,10 +42,76 @@
 <guid isPermaLink="false">11141dc4c4c923031e6988d4c47cd06e23c88685406de9fba9ee49244fb71a9e</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Sat, 05 Dec 2026 23:44:59 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 02:42:22 +0000</pubDate>
 <description>El-Sayed is one of the most prominent Democrats even before taking office.</description>
 <enclosure url="https://s.abcnews.com/images/US/wirestory_36d3c1104bf8db1ae7b27e360d954b1a_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/wirestory_36d3c1104bf8db1ae7b27e360d954b1a_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Human remains found after shark attacks surfer in Australia</title>
+<link>https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642</link>
+<guid isPermaLink="false">865d9556e6a7ed062e46b4553e5072ca1d6dd9d08f2a030530fa92695d15a566</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
+<description>A man has died after being mauled by a shark while ​surfing at a beach in Australia's New ‌South Wales state, police have said.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-narooma-australia_7425764.jpg?20261206032030" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-narooma-australia_7425764.jpg?20261206032030" medium="image"/>
+</item>
+<item>
+<title>Avram Glazer's response to protesting Man Utd fans could hardly be more tone deaf</title>
+<link>https://news.sky.com/story/avram-glazers-response-to-man-united-fans-could-hardly-be-more-tone-deaf-13620640</link>
+<guid isPermaLink="false">7d5d18b7a83c5140d016ae18800b0f1cbb454b28d6bce269ee15edeb1cab409b</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 01:05:00 +0000</pubDate>
+<description>West Palm Beach, Florida. It's a world away from Carrington, Greater Manchester, fan protests, and the sharp end of the United saga.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-james-matthews_7425785.png?20261206071248" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-james-matthews_7425785.png?20261206071248" medium="image"/>
+</item>
+<item>
+<title>Nidal Hasan dies by firing squad at Army base where he committed massacre</title>
+<link>https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233</link>
+<guid isPermaLink="false">7d882306bf00d988f1664314e3a7f3838ce5e2ab0a467cfdf78b39a1b5fc084f</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 00:55:35 +0000</pubDate>
+<description>Nidal Hasan died by firing squad Saturday at Fort Hood, the Texas Army base where he killed 13 people and wounded 32 others in 2009.</description>
+<enclosure url="https://s.abcnews.com/images/US/ft-hood-2-rt-gmh-261204_1796413615576_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/ft-hood-2-rt-gmh-261204_1796413615576_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'</title>
+<link>https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639</link>
+<guid isPermaLink="false">0cd5d01f53cdc698e66df9b51eabe5676d33a5fb94a0e7a1a577da3b345c1f8a</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 00:53:00 +0000</pubDate>
+<description>The BBC's director-general has said the funding question is "a moment of genuine jeopardy" for the broadcaster and the UK's creative industries.</description>
+<enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-bbc-mattbrittin_7420576.jpg?20261130141850" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/11/1920x1080/skynews-bbc-mattbrittin_7420576.jpg?20261130141850" medium="image"/>
+</item>
+<item>
+<title>Trump renames 2 California landmarks in honor of John Wayne after airport name change</title>
+<link>https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change</link>
+<guid isPermaLink="false">c5d06b25d29695bdc85bdb0c11dfc1a7479eaf47c70f0e19b9b402d75bea8f9e</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 00:28:49 +0000</pubDate>
+<description>President Trump called the decision to remove the movie's star name from the Orange County airport "terrible." (Image credit: MediaNews Group)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg" medium="image"/>
+</item>
+<item>
+<title>MI6 chief warns of weaponised Russian lies boosted by AI during key election year</title>
+<link>https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602</link>
+<guid isPermaLink="false">5db0fd33dbc6c626001f0ef8c8d88f4dd9317effbd79bc986682642d03259637</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<description>The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.</description>
+<enclosure url="https://e3.365dm.com/25/11/1920x1080/skynews-kremlin-russia-putin_7084879.jpg?20251118110248" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/25/11/1920x1080/skynews-kremlin-russia-putin_7084879.jpg?20251118110248" medium="image"/>
 </item>
 <item>
 <title>Trooping the Colour scene chosen for King and Queen's Christmas card</title>
@@ -59,15 +136,15 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg" medium="image"/>
 </item>
 <item>
-<title>Nidal Hasan dies by firing squad at Army base where he committed massacre</title>
-<link>https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233</link>
-<guid isPermaLink="false">7d882306bf00d988f1664314e3a7f3838ce5e2ab0a467cfdf78b39a1b5fc084f</guid>
-<source>ABC News Top Stories</source>
+<title>Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares</title>
+<link>https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares</link>
+<guid isPermaLink="false">e61673db26fccf0a09c6a58923e49694ac517f878d4603ba76d7cb66f1382eaf</guid>
+<source>France 24</source>
 <category>world</category>
-<pubDate>Sat, 05 Dec 2026 21:58:12 +0000</pubDate>
-<description>Nidal Hasan died by firing squad Saturday at Fort Hood, the Texas Army base where he killed 13 people and wounded 32 others in 2009.</description>
-<enclosure url="https://s.abcnews.com/images/US/ft-hood-2-rt-gmh-261204_1796413615576_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/ft-hood-2-rt-gmh-261204_1796413615576_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Sat, 05 Dec 2026 19:27:20 +0000</pubDate>
+<description>Hezbollah leader Naim Qassem said Saturday the Iran-backed group would continue its campaign of protests and other forms of civil action against Lebanon's government, which he accused of threatening the militant group's "existence". Prime Minister Nawaf Salam said more than 80 soldiers and security forces have been hurt in clashes this week.</description>
+<enclosure url="https://s.france24.com/media/display/e3251594-f0e1-11f1-8cd7-7347ce762d59/w:1024/p:16x9/be6ac67ceb0c309991edd30a71cbc70586254ff4.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/e3251594-f0e1-11f1-8cd7-7347ce762d59/w:1024/p:16x9/be6ac67ceb0c309991edd30a71cbc70586254ff4.jpg" medium="image"/>
 </item>
 <item>
 <title>Food fighters &amp; the French feast police</title>
@@ -334,28 +411,6 @@
 <media:content url="https://s.france24.com/media/display/4a6df3de-f0aa-11f1-a0a4-3d6b480227b1/w:1024/p:16x9/c934eac80bd0a0432db5562768ea62188d5e6259.jpg" medium="image"/>
 </item>
 <item>
-<title>Our reporters look back at the Arab springs – FRANCE 24's 20th anniversary</title>
-<link>https://www.france24.com/en/video/20261205-our-reporters-look-back-at-the-arab-springs-%E2%80%93-france-24-s-20th-anniversary</link>
-<guid isPermaLink="false">d76029e9688ac97d098ca270c0c5fbab04269346d278390cb77dd61523f1d0c7</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 12:25:02 +0000</pubDate>
-<description>"When we arrived, it was chaos.." In 2011, the Arab Spring swept across North Africa and the Middle East. From Tunis to Cairo, from Benghazi to Damascus, millions took to the streets demanding the fall of their regimes. FRANCE24 reporters were on the ground to cover the uprisings and the crackdowns that followed. As our channel celebrates its 20th anniversary, our reporters look back at one of the defining stories in FRANCE 24's history.</description>
-<enclosure url="https://s.france24.com/media/display/3e061442-f0a4-11f1-a06d-6f4f4903fd92/w:1024/p:16x9/ARABSPRING-EN.png" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3e061442-f0a4-11f1-a06d-6f4f4903fd92/w:1024/p:16x9/ARABSPRING-EN.png" medium="image"/>
-</item>
-<item>
-<title>MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'</title>
-<link>https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril</link>
-<guid isPermaLink="false">3647974914144b9573c3f2f38d1a6911112d6a72bc1a5828b85f28b1544cc6d6</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 12:17:20 +0000</pubDate>
-<description>In a rare public speech in Doha, Britain's spy chief warned of a coming period of cyber disruption and potentially catastrophic AI-enabled weapons risks, while accusing Russia of escalating disinformation across Europe.</description>
-<enclosure url="https://s.france24.com/media/display/d143d59a-f0a5-11f1-a72a-7347ce762d59/w:1024/p:16x9/25e0152e6784427c8317ca8237695f24d8284512.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/d143d59a-f0a5-11f1-a72a-7347ce762d59/w:1024/p:16x9/25e0152e6784427c8317ca8237695f24d8284512.jpg" medium="image"/>
-</item>
-<item>
 <title>A Zimbabwean writer won a prestigious literary award, then came the AI allegations</title>
 <link>https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic</link>
 <guid isPermaLink="false">85c49194aa7e07f76dde06ffd3270a7a9166f2f6646cdada6a4e1077cf10af64</guid>
@@ -365,17 +420,6 @@
 <description>The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.</description>
 <enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG" type="image/jpeg"/>
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG" medium="image"/>
-</item>
-<item>
-<title>Trump picks Waltz as press secretary despite Signal chat scandal</title>
-<link>https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal</link>
-<guid isPermaLink="false">158b4fca5276cf5bba4c6d94ae150ec89fc67e6ada263025f92f3aae583133ac</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 11:59:54 +0000</pubDate>
-<description>US Ambassador to the United Nations Mike Waltz will be the next White House Press Secretary. Donald Trump made the announcement late Friday night on social media. The president had been searching for a new top spokesperson since August. Details on Walt’z background by Ophelie Jacobson.</description>
-<enclosure url="https://s.france24.com/media/display/5d2b40b6-f0a1-11f1-913d-39135063a4e7/w:1024/p:16x9/EN-20261205-110528-110719-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/5d2b40b6-f0a1-11f1-913d-39135063a4e7/w:1024/p:16x9/EN-20261205-110528-110719-CS.jpg" medium="image"/>
 </item>
 <item>
 <title>Eight hostages among 16 killed after gold mine attack</title>
@@ -409,17 +453,6 @@
 <description>David Burton started a program to help people become better neighbors. His hot take? We don't need more "good" neighbors. We need engaged ones. (Image credit: Daron Taylor for NPR)</description>
 <enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x674+0+0/resize/1200x674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fd9%2F2e6bc0934b27867575a4afadf6a3%2F120426-quilt-gif-128.gif" type="image/jpeg"/>
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x674+0+0/resize/1200x674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fd9%2F2e6bc0934b27867575a4afadf6a3%2F120426-quilt-gif-128.gif" medium="image"/>
-</item>
-<item>
-<title>The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa</title>
-<link>https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa</link>
-<guid isPermaLink="false">893800af953fe1a924d624665a3a3d644b64ba4a77064d37f1f59fa1ed14df63</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
-<description>Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties. (Image credit: Sam Mednick)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg" medium="image"/>
 </item>
 <item>
 <title>World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns</title>
@@ -464,17 +497,6 @@
 <description>Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746" medium="image"/>
-</item>
-<item>
-<title>Channel 4 braced for board shake-up in wake of Huw Edwards documentary row</title>
-<link>https://news.sky.com/story/channel-4-braced-for-board-shake-up-in-wake-of-huw-edwards-documentary-row-13620176</link>
-<guid isPermaLink="false">55c18b4a1d9e174016fb05d86537119c8cefb479e27a62258ff352c99affd0e9</guid>
-<source>Sky News Home</source>
-<category>world</category>
-<pubDate>Sat, 05 Dec 2026 07:18:00 +0000</pubDate>
-<description>Three of Channel 4's non-executive directors will step down next month in a boardroom shake-up amid the row over its now-abandoned documentary on Huw Edwards, the disgraced former BBC newsreader.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-huw-edwards-channel-4_7422241.jpg?20261202101019" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-huw-edwards-channel-4_7422241.jpg?20261202101019" medium="image"/>
 </item>
 <item>
 <title>Trump says he's naming Mike Waltz as new White House press secretary</title>
@@ -640,17 +662,6 @@
 <description>The Nvidia CEO was grilled about chip smuggling and his Chinese mistress.</description>
 <enclosure url="https://s.abcnews.com/images/US/jensen-huang-44-rt-gmh-261203_1796322340563_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/US/jensen-huang-44-rt-gmh-261203_1796322340563_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Five die at Russian nuclear arms centre</title>
-<link>https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708</link>
-<guid isPermaLink="false">baa1359567f0a915c5936dc618f292eddcc1e8c724b4fd06cf6c4aeab709d101</guid>
-<source>Sky News World</source>
-<category>world</category>
-<pubDate>Fri, 04 Dec 2026 06:23:00 +0000</pubDate>
-<description>Five people have been killed after gunpowder "spontaneously detonated" and triggered a fire at Russia's main nuclear arms research centre.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331" medium="image"/>
 </item>
 <item>
 <title>US fighter jet goes down over Strait of Hormuz</title>
