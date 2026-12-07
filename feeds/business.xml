@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>BN254 explained: What Ethereum’s warning means for crypto</title>
+<link>https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto</link>
+<guid isPermaLink="false">f9502221375d3cbeef082943b4a8efd8d9cbec97781fe4c2d2a98dd7c7800c22</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 06:00:11 +0000</pubDate>
+<description>Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" medium="image"/>
+</item>
+<item>
+<title>NSA mulls restrictions on AI-powered cryptography research: Reuters</title>
+<link>https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters</link>
+<guid isPermaLink="false">53035d3a8f4a8a5af3d3c02f1070b8ddea55b0447fc000915c6e4af5c43336fd</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 00:57:00 +0000</pubDate>
+<description>Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says</title>
+<link>https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says</link>
+<guid isPermaLink="false">7464d1eb2bee0ac4ce4861b05e7d6fc59f3f5430c0bdb952ce87280015c1e607</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 06 Dec 2026 23:49:31 +0000</pubDate>
+<description>Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg" medium="image"/>
+</item>
+<item>
 <title>Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest</title>
 <link>https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest</link>
 <guid isPermaLink="false">04824c6a3a06dc829da6bf7cc9fdb37e36ae08757593522a4c6d01f4297aab9e</guid>
@@ -750,39 +783,6 @@
 <description>Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump signs law making data centers pay their own grid costs</title>
-<link>https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs</link>
-<guid isPermaLink="false">e406232b04fa91090be21c1b6ccb4f32075f5609efe0990bb17875623da18e13</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 00:37:19 +0000</pubDate>
-<description>The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg" medium="image"/>
-</item>
-<item>
-<title>Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express</title>
-<link>https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express</link>
-<guid isPermaLink="false">b46ca2caedfddde68a1b1041c3a3d4477f1f0552e5e3777ec97b50623710c1a7</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 22:27:13 +0000</pubDate>
-<description>Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg" medium="image"/>
-</item>
-<item>
-<title>Upbit parent co-founder tenders resignation over regulatory hurdles</title>
-<link>https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles</link>
-<guid isPermaLink="false">bc9853ae3b3e822e972ecaff0059004550cc5b9bcdb01790a388ed37e4314c28</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 22:10:02 +0000</pubDate>
-<description>Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" medium="image"/>
 </item>
 <item>
 <title>Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report</title>

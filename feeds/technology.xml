@@ -4,6 +4,160 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Techie read the manual and learned how to anonymously troll a horrible boss</title>
+<link>https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550</link>
+<guid isPermaLink="false">1e54ec9db8cfab52070310e7d08c15fe617a314bc6cbd01b342e23877e3db1de</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 07:34:00 +0000</pubDate>
+<description>Have you really gone back to work for another week? Before you resume your toil, ask another question: " Who, Me? " It's the name of the weekly reader-contributed column The Register runs each Monday morning to share your errors of judgement, fact, and execution. This week, meet a reader we'll Regomize as "Gerald" who told us he learned to program in C with an ancient Microsoft IDE called QuickC. "I figured out how to make libraries on my own," Gerald wrote. "Then, I got an itch to learn better, and I made the mistake of reading the Microsoft reference books that came with QuickC." "After the books got done with me, I could no longer make a library," he wrote. We mention this because Gerald's career eventually saw him work with Novell’s Netware, a product he said offered vastly better and brilliantly clear documentation and a searchable database with which to explore it. "I was be-bopping around through the documents, and then, me being me, I just had to search with the keywords 'security,' 'password'," Gerald told The Register . "Up came a number of references to guest accounts, which I thought would be irrelevant since we would of course have sealed those off." Gerald was wrong because when he tried to send a terminal message from a guest account to his own PC, it worked. At this point in his story, Gerald introduced his two managers who he urged us to call Bob 1 and Bob 2 in homage to members of DEVO. Your correspondent is totally cool with that and owns an Energy Dome to prove it! But we digress. The two Bobs sat in offices across from each other. Gerald found Bob 1 was a nasty paranoid bully. "If you said good morning to him, he would squint and often respond with something like 'What are you trying to say?'" Bob 1 was also very controlling. Gerald jumped through all the right hoops to arrange travel to another site for an important project. "I scheduled production time, coworkers, and materials for a machine trial," he wrote. "Bob 1 decided to set up a meeting for that week and told me I would have to reschedule everything, including flights." Gerald pushed back, and Bob 2 supported him. The incident left a bad taste in Gerald's mouth, until a few days later he remembered the Netware guest account and realized he could use it for evil. "I sent 'We saw what you just did' to Bob 1," Gerald confessed. He then made a habit of sending similar anonymous missives to his annoying manager. "Every week or so, I would send something like 'We're watching you' or 'Don't do that again.'" After Gerald had sent a few of these messages, Bob 2 said he had seen Bob 1 occasionally flinging his door open and looking up and down the hallway in a nervous state. Gerald couldn't stop himself from reacting to that news, and Bob 2 picked up on that and demanded to know what was going on. A full confession followed. Bob 2 didn’t discipline Gerald and instead sometimes told him to send more messages after moments in which Bob 1 misbehaved. "I would then send something</description>
+<enclosure url="https://image.theregister.com/?imageId=5314571&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5314571&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Hardware shortages saw Docusign shift 300TB from on-prem to the cloud</title>
+<link>https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896</link>
+<guid isPermaLink="false">bef4e87c362dbb254b7bf8bf36d1a838c24c781e260b0ad53c31b8c1ad966ae0</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 05:50:29 +0000</pubDate>
+<description>Cloudy contracting-as-a-service platform Docusign has shifted its flagship eSignature service into Azure, largely because it couldn’t reliably procure the hardware needed to scale it on-prem. Docusign revealed its move in a December 4 post in which senior principal engineer Josh Meier points out that the company was founded in 2003 – “well before cloud infrastructure existed at enterprise scale, and until recently eSignature ran almost entirely on infrastructure we owned and operated ourselves.” That infrastructure was substantial: Meier said Docusign calls its core database the “DSDB”, runs it on Microsoft’s SQL Server, and stores over 300TB of data across five sites. The company has scaled the infrastructure supporting it for years. “For most of those two decades our answer to growth was a bigger machine,” Meier wrote. “More cores, more memory, faster storage, a new generation of hardware every few years. That worked well enough that we had no particular reason to revisit it.” But the company eventually reached a point at which scaling its infrastructure by adding more cores worsened performance problems. “The database engine itself was the limit,” Meier wrote. “We did the tuning work anyway, and it mattered. Index changes, query rewrites, moving some read workloads off the instance entirely. All of it bought us quarters rather than years. By that point we were tuning to hold steady rather than to grow.” The company eventually devised an architectural fix: decomposing DSDB and sharding the highest-volume data horizontally. “Sharding is an operating model more than a one-time split of a database into N pieces, and it assumes you can add a shard when one gets hot,” Meier explained, before revealing “That assumption is the part we couldn't satisfy on-prem.” “In our own data centers, a new shard is a purchase order. It's rack space, power, network, a hardware lead time measured in months, and a capacity forecast you have to commit to roughly a year ahead of when the load actually shows up,” he wrote. But Docusign has struggled to get the hardware it needed. “Supply chain conditions over the last several years made those lead times both longer and considerably less predictable. So we would have been building an architecture around a promise we couldn't keep: add capacity when you need it,” the engineer lamented. Customer demand was another factor behind Docusign’s cloudy choice. “Our customers increasingly want their data processed and stored inside a specific country rather than a specific region, and that trend shows no sign of reversing,” Meier wrote. “Operating a data center in every country we sell into is not a business we want to be in. Cloud regions make in-country presence a project measured in months instead of years.” The company also wanted to modernize other parts of its stack, including managed data services, Kubernetes, elastic capacity for test environments, plus modern identity and secrets handling. “On-prem, each one means standing</description>
+<enclosure url="https://image.theregister.com/?imageId=248518&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=248518&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’</title>
+<link>https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887</link>
+<guid isPermaLink="false">12b14d4afe3da03accd005bd663570c71f08c6413187c185d57eb326f6bb656d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 04:40:39 +0000</pubDate>
+<description>The development cycle for version 7.5 of the Linux kernel is going to be a little longer and more relaxed than usual, after Linus Torvalds explained that he and other key kernel maintainers deserve a proper break over the festive season. Writing in his weekly state of the kernel post, Torvalds announced release candidate 6 for version 7.4 of the kernel. Each new version of the kernel usually requires seven release candidates, and Torvalds usually announces them and final releases on Sundays, meaning version 7.4 will likely debut on December 20 – just in time for Christmas. Another of Torvalds’ rules is that the merge window for the next version of the kernel opens as soon as the latest full version drops, and anyone hoping to contribute needs to have their code ready at that time. He and other maintainers then spend a couple of weeks working on new submissions, before releasing rc1 for the next kernel. Plenty of developers submit code later than that, a practice Torvalds has often bemoaned. The timing of Linux 7.4, and Torvalds’ desire for a break, mean he wants kernel devs to stick with the rules this time around. “I expect everybody to relax over the holidays. Including me,” he wrote. “So I don't actually think I'll start doing much merging immediately after the 7.4 release - ('ll certainly do some of it, but not very actively.)” “But I *also* don't want to see people sending me delayed pull requests,” he added. “Put another way: the next merge window will be a very leisurely one and I expect to drag my feet because I have family around and other things to do. But that does *not* mean that pull requests could then be late.” “Quite the reverse: I would want everybody else to get their pull requests lined up early, so that all the other maintainers can also go into holiday food coma hibernation mode.” “Let's make the holiday season quiet and calm for everybody. Line everything up *before* Xmas. Send me your pull request for 7.5, and then just close up shop.” If developers can’t meet that deadline, it’s not the end of the world. “Don't think things are so critical that they have to happen for 7.5 if you can't get it done before Xmas,” he wrote. “There's a whole new year coming up, and we'll have releases that don't have holidays.” One thing standing in the way of Torvalds’ plan is the size of Linux 7.4 rc6. “The release candidates are slowly — oh so slowly — starting to shrink,” Torvalds wrote. “Of course, ‘starting to shrink’ is still way above the historical sizes: this is not a small rc6 release by any means.” That’s likely due to the use of AI increasing the number of kernel contributions . Other than the size of the release, Torvalds can find nothing that “looks off.” So hopefully those who want it will be able to put Linux 7.4 under the tree this year. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=251981&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=251981&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>VMware sues Rimini Street for alleged license breaches</title>
+<link>https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878</link>
+<guid isPermaLink="false">5dba9b92ebda79f8794f21ce3e0809fb1803d3b023fcd0d1851d7dde613308a6</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 03:04:15 +0000</pubDate>
+<description>VMware has sued third-party support provider Rimini Street for breach of software licenses, 13 days before some of its software licenses are due to expire. In a December 3 court filing [PDF], VMware acknowledges that Rimini Street has multiple licenses and subscriptions for its wares and alleges “unauthorized reproduction and distribution” of its products. The licenses cover vSphere versions 7 and 8. VMware claims its deals allow Rimini Street to run vSphere in the USA, but that the third-party support provider “has obtained and made unauthorized copies of VMware software products in the United States and distributed them to its affiliates and operations in Brazil and India.” Another allegation stems from VMware’s attempts to audit Rimini Street. Virtzilla says it informed Rimini Street of its intention to conduct an audit on March 31, 2026, and suggested the audit would take seven weeks. “Over the following months, Rimini repeatedly delayed its responses, required repeated follow-ups before responding to routine requests, refused to provide contractually required information VMware needed to verify Rimini’s compliance, and failed to schedule the validation session needed to complete the review,” VMware alleges. “Since September 25, 2026, Rimini has stopped responding altogether.” The limited audit VMware says it was able to conduct yielded evidence of what the Broadcom business unit claims is “an unusually large development environment and hundreds of virtual machines that appear in Rimini’s own backup systems but are absent from the deployment data Rimini provided.” VMware thinks that’s an indicator of “potential additional unauthorized deployments or uses of VMware software that Rimini has refused to explain.” One of Rimini Street’s deals with VMware covers vSphere+ and VMware Site Recovery Manager and expires on December 16 th . VMware filed this suit on December 3 rd . A Rimini Street spokesperson told The Register, “The subject of the litigation is an apparent contract dispute between VMware and Rimini Street regarding Rimini Street's VMware licenses,” before adding “Rimini Street does not comment on active legal matters.” This is about more than compliance The Register ’s virtualization desk can’t help but think that this lawsuit is about more than whether Rimini Street’s VMware licenses and subscriptions are in order. We advance that argument because VMware will end support for version 8 of its vSphere and Cloud Foundation products in October 2027. VMware very much wants its customers to jump to version 9, but some customers have perpetual licenses for vSphere version 8 and can therefore keep using it forever if they are willing to go without official support. Migrating away from VMware is a complex and risky process . Working with a service provider like Rimini Street may be a more palatable way to keep vSphere 8 alive – but also deprives VMware of some revenue. Rimini Street has told your correspondent that its VMware support service is</description>
+<enclosure url="https://image.theregister.com/?imageId=5314884&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5314884&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Why it's important to change your PC's thermal paste (and how to know it's time)</title>
+<link>https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste</link>
+<guid isPermaLink="false">d4c9970e7caad2cac71d2498680a56529f41131e4eeb17106db39dd7df5daa52</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 01:30:00 +0000</pubDate>
+<description>One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump reportedly used TikTok settlement to fund DC arch and ballroom projects</title>
+<link>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</link>
+<guid isPermaLink="false">62888268fe0e0c34bcbd299eaf4f97d547a99bdbfaf2247318a52c8980260fb1</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 01:05:21 +0000</pubDate>
+<description>The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom . The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups harmed by the defendants. Instead, a Justice Department spokesperson told The Times that the money was placed in a National Park Service bank account, specifically set up to collect anonymous donations for Trump's pet projects. The Times also pointed out that there was no public acknowledgment that the 2024 sett … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>What is screen discoloration and can it be fixed?</title>
+<link>https://www.engadget.com/2335037/what-is-screen-discoloration-fixes</link>
+<guid isPermaLink="false">dc62e69108c0bafa22501afd2371888fe19a741121a85ef46430fb023d89c1b2</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 01:00:00 +0000</pubDate>
+<description>Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg" medium="image"/>
+</item>
+<item>
+<title>The one PC part you should never buy used or refurbished</title>
+<link>https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part</link>
+<guid isPermaLink="false">edfe704b04be212832a78fc211ec91fb5741a6e1827bb55f31b3f51b17bc11d0</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 00:45:00 +0000</pubDate>
+<description>There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg" medium="image"/>
+</item>
+<item>
+<title>Infosys founder says not hiring entry-level staff due to AI is a business-killer</title>
+<link>https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871</link>
+<guid isPermaLink="false">94178ac262d76e087031b79de0c912a4a0ddbb6e122c8e95ebbc7296014c7eb7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 00:32:33 +0000</pubDate>
+<description>Infosys founder Narayana Murthy has urged Indian tech businesses to continue hiring entry-level staff, arguing that relying on AI instead is counterproductive. Murthy last Friday delivered a lecture in honor of Prof. Vaidyeswaran Rajaraman, an early champion of computer science education in India who is widely credited as a major influence for the rise of the nation’s technology sector. “When the cost of building software falls, the world will want far more of it,” Murthy argued. “Every function of a large corporation will need systems rebuilt for AI. Every AI system … must be fed with clean data. Therefore the challenge is to provide this AI system with clean data, well-tested data, secure data, and well-governed data.” “Our task therefore is to make sure that Indians build it and they turn AI from a job eliminator to a job creator.” Murthy advised Indian companies to continue hiring graduates. “An industry that stops hiring young people today will have no architects, no designers, no project managers ten years from now. Therefore, that's a big mistake.” He thinks businesses should hire graduates and place them in small teams that are responsible for verifying the output of AI. “Verifying AI's work is a valuable skill and an excellent way to learn,” he said. The Infosys founder also thinks tech services businesses must adopt value-based pricing to keep their pricing high. “If a task needed 10 engineers earlier, but it needs only four today, a headcount-based contract simply hands down our productivity gains back to the customer as a price cut and our companies will shrink in revenue,” he argued. “On the other hand, if we price deliverables by outcomes that we deliver to our customers, those gains will become our growth and growth is what creates jobs.” Japanese artist leaks personal information to confuse crims Sogen Handa, a Japanese artist, says he created a deliberately insecure WordPress site and filled it with 600 million AI-generated fake personal records, in the hope that they leak. “The 600 million figure refers to the number of data breaches that occurred in Japan from January through November 25,” he wrote . “I think we need to adopt a new approach to protecting personal information, and to do that, we need to strip the information itself of its meaning.” Handa said he will publish details of his honeypot sites and visualize attacks in real time. China grabs asteroid sample China’s Tianwen 2's mission has successfully obtained a sample of asteroid 2016HO3, aka 469219 Kamoʻoalewa. The probe launched in May 2025 and arrived at the asteroid in July 2026. On Saturday morning, according to Chinese state media , the craft “synchronized its velocity and attitude with the asteroid's rotation and aligned with the target sampling site through autonomous navigation and control.” From a distance of just 30 meters, the probe “descended vertically, made high-precision contact with the designated area on the 2016 HO3 at 11:59 am, and soon collected s</description>
+<enclosure url="https://image.theregister.com/?imageId=241566&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=241566&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?</title>
+<link>https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences</link>
+<guid isPermaLink="false">87584ecf3b57dabeba24bd2186ae4d40dff1ad823d0c3192794d494093444ffa</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 00:30:00 +0000</pubDate>
+<description>Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.</description>
+<enclosure url="https://www.engadget.com/img/gallery/google-pixel-tag-vs-galaxy-smarttag-how-are-these-smart-trackers-different/l-intro-1796308396.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/google-pixel-tag-vs-galaxy-smarttag-how-are-these-smart-trackers-different/l-intro-1796308396.jpg" medium="image"/>
+</item>
+<item>
+<title>10 of the coolest Meta Quest apps that could change how you use the headset</title>
+<link>https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset</link>
+<guid isPermaLink="false">3561df0f49300f62b1a044309c695dfe419a1369db337fdc52474767c7f39aed</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 00:15:00 +0000</pubDate>
+<description>The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.</description>
+<enclosure url="https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg" medium="image"/>
+</item>
+<item>
+<title>This open-source alternative could give NVIDIA's DLSS a run for its money</title>
+<link>https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute</link>
+<guid isPermaLink="false">965c9206fa8083411e60d2bb634388925225e4b26d3181a1f0a418b113ce457a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<description>NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.</description>
+<enclosure url="https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg" medium="image"/>
+</item>
+<item>
+<title>4 under-the-radar Samsung Galaxy Watch features you might want to try</title>
+<link>https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using</link>
+<guid isPermaLink="false">1a27b53864943754087d5261b6414d1d369905766c585d0dcb12c6dfdc2642a5</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 06 Dec 2026 23:45:00 +0000</pubDate>
+<description>Samsung Galaxy Watches get new capabilities with every generation, so you may not realize all of the features yours has.</description>
+<enclosure url="https://www.engadget.com/img/gallery/4-under-the-radar-samsung-galaxy-watch-features-you-might-want-to-try/l-intro-1796305490.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/4-under-the-radar-samsung-galaxy-watch-features-you-might-want-to-try/l-intro-1796305490.jpg" medium="image"/>
+</item>
+<item>
+<title>iOS vs. Android: How their security approaches differ</title>
+<link>https://www.engadget.com/2335031/ios-vs-android-security-differences</link>
+<guid isPermaLink="false">1f11bfef8201f315ae355e5e9f1574662850e71c21480bdc5ae9bdb594f0170c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 06 Dec 2026 23:30:00 +0000</pubDate>
+<description>Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long).</description>
+<enclosure url="https://www.engadget.com/img/gallery/ios-vs-android-how-their-security-approaches-differ/l-intro-1796317952.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/ios-vs-android-how-their-security-approaches-differ/l-intro-1796317952.jpg" medium="image"/>
+</item>
+<item>
 <title>Samsung's One UI 9 update may have slowed your phone down, but there's a fix</title>
 <link>https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix</link>
 <guid isPermaLink="false">9a59503925183f50e7b2f59c7c9f42b6a0d1e319ec175b36268ae85335b41005</guid>
@@ -136,39 +290,6 @@
 <media:content url="https://www.engadget.com/img/gallery/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead/l-intro-1796256360.jpg" medium="image"/>
 </item>
 <item>
-<title>What the different cloud icons mean on your Mac files</title>
-<link>https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning</link>
-<guid isPermaLink="false">01e99fd402e11b88d7dc13a37aaa5b765cb7c95f72610a6e9704f47e372bc8d3</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 19:45:00 +0000</pubDate>
-<description>Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg" medium="image"/>
-</item>
-<item>
-<title>The state with the most operational data centers probably isn't where you think</title>
-<link>https://www.engadget.com/2334329/state-with-most-data-centers-virginia</link>
-<guid isPermaLink="false">fff7644b188099c930e268bc46f59586a5b0c0b70fa062eab663ac623686fb61</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 19:30:00 +0000</pubDate>
-<description>One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg" medium="image"/>
-</item>
-<item>
-<title>Five fitness tracker alternatives for those looking to ditch their Fitbit</title>
-<link>https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit</link>
-<guid isPermaLink="false">1a4f910000a9030ef53f8b0086a15906951f4726bda134bb40f7fb3926fbf13d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 19:15:00 +0000</pubDate>
-<description>Fitbit is hardly the only good option on the market now.</description>
-<enclosure url="https://www.engadget.com/img/gallery/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit/l-intro-1796249801.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit/l-intro-1796249801.jpg" medium="image"/>
-</item>
-<item>
 <title>Apple could build an App Store for AI agents</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
 <guid isPermaLink="false">2d5f451276cd678ec71e54f842d5bdc5e205b6ff12b4faa760f0dfb5e450aa00</guid>
@@ -180,39 +301,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>6 old tech habits you can finally let go of</title>
-<link>https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of</link>
-<guid isPermaLink="false">21f1e75dfdad51ff88d06e976977485d33c347288658adcda62e7813cbe110a9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 19:00:00 +0000</pubDate>
-<description>Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.</description>
-<enclosure url="https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg" medium="image"/>
-</item>
-<item>
-<title>How to cancel your SiriusXM account</title>
-<link>https://www.engadget.com/2334233/how-to-cancel-siriusxm-account</link>
-<guid isPermaLink="false">c97bee3a3abb12564dbe320b92d9af51389dce6726324d01c18ab2a9e02b7b99</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 18:45:00 +0000</pubDate>
-<description>Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-cancel-your-siriusxm-account/l-intro-1796245792.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-cancel-your-siriusxm-account/l-intro-1796245792.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's why your emails might be going to spam (and how you can fix it)</title>
-<link>https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix</link>
-<guid isPermaLink="false">c7c9c99d9112800176e57cad484a919a8d09d220b8b50f0a7d558133fb4b2fb4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 18:30:00 +0000</pubDate>
-<description>Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg" medium="image"/>
-</item>
-<item>
 <title>The uncredited father of the CD has died</title>
 <link>https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died</link>
 <guid isPermaLink="false">ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d</guid>
@@ -222,28 +310,6 @@
 <description>There’s some real gems in there. | Photo: Terrence O’Brien / The Verge James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have used a transparent card rather than a spinning disc, because he reportedly deemed it too unstable. He successfully patented his technology in 1970, but never managed to commercialize it. According to The New York Times , a number of companies, including Sony and Philips, visited Russell, but declined to license his technolog … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Why plugging in your laptop always gives the best gaming performance</title>
-<link>https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance</link>
-<guid isPermaLink="false">37725d93649aeb0d586ece85ed5afcaaffdedb6f8b646238bc98a786c215fc84</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 18:15:00 +0000</pubDate>
-<description>Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance/l-intro-1796241201.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance/l-intro-1796241201.jpg" medium="image"/>
-</item>
-<item>
-<title>The reasons why you shouldn't set your video doorbell to record longer</title>
-<link>https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer</link>
-<guid isPermaLink="false">4584e587c3eab9277b1ff724b90c9346ba092c4cec287541092842ca3acc5cd8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
-<description>It's all about the storage (and other things.)</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/l-intro-1796240703.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/l-intro-1796240703.jpg" medium="image"/>
 </item>
 <item>
 <title>Prime Video drops Vought Rising trailer at CCXP Brazil</title>
@@ -288,6 +354,17 @@
 <description>Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine , and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, software, and subscriptions. Enter the Framework Laptop 12. Framework's entry-level laptop is back after its debut last year , and the 12-inch convertible remains a charmer (just look at those colors). In addition to new Intel Wildcat Lake chips offering better battery life, and options for a backlit keyboard and fingerprint reade … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Bedfordshire datacentre plan faces legal challenge over carbon emissions</title>
+<link>https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use</link>
+<guid isPermaLink="false">a91a173e5daa5cd698cb82b4be461c4c3f1a95a0a2196711e177fd17afa098d5</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 06 Dec 2026 13:00:55 +0000</pubDate>
+<description>Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget. Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of the world’s largest providers of computing power, data storage and cloud services. But anti-datacentre campaigners are seeking a judicial review of the decision, claiming the local council failed to assess the project’s greenhouse gas emissions. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/2536364d4f623b18cff4c8743f69a586d98abc82/397_0_3973_3179/master/3973.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1d0df84332874b9785d483d64344d631" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/2536364d4f623b18cff4c8743f69a586d98abc82/397_0_3973_3179/master/3973.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1d0df84332874b9785d483d64344d631" medium="image"/>
 </item>
 <item>
 <title>There are too many yearly app recaps</title>
@@ -519,17 +596,6 @@
 <description>Britain's dash to build ever-bigger datacenters is getting a once-over from MPs who want to know whether the country has the electricity and water to spare, and what locals stand to gain from having one on their doorstep. The House of Commons' National Policy Statement for Data Centres Committee has launched a call for evidence as it scrutinizes the government's proposed planning framework for nationally significant datacenter developments. One of the questions MPs are asking is whether the proposed 100 MW threshold for nationally significant datacenter projects is pitched at the right level, and whether the planning rules have enough wriggle room to accommodate new technologies. Only the power available to IT equipment counts toward that threshold, so the juice needed to keep the servers cool doesn't come into it. Smaller datacenters could still be deemed nationally significant in exceptional circumstances. How much electricity these facilities will collectively draw from the grid is on the committee's radar too. MPs are seeking evidence on the implications for grid capacity and electricity bills, particularly in areas where multiple datacenters could be built. Additionally, they are seeking views on what to do with all the waste heat, how much water the facilities will guzzle, and whether existing proposals go far enough to protect wildlife and Green Belt land. The call for evidence comes a week after ministers knocked back calls for a national consultation on the environmental impact of AI datacenters, arguing that the public already had an opportunity to have its say via the consultation on the draft planning policy. Published in October, the draft National Policy Statement sets out how developers of the biggest bit barns in England can seek planning consent under the Nationally Significant Infrastructure Project (NSIP) regime, putting decisions in the hands of the relevant secretary of state rather than local councils. Evidence already shows competition for resources. Earlier this year, water industry trade body Water UK warned that official forecasts of England's future water requirements excluded datacenters, despite the government's efforts to encourage more of them. Meanwhile, ministers have floated plans to let strategically important datacenters jump the queue for grid connections, with some developers reportedly facing waits of up to 15 years. MPs also want to establish whether the jobs and other economic benefits touted by datacenter developers stack up, and how much weight these should carry when ministers decide whether to greenlight a development. "Data centres will be crucial to the growth of AI and the UK's digital economy, with the potential to support investment and drive economic growth. But building more of them will come with difficult choices," said committee chair Toby Perkins MP. "These are major infrastructure projects that can place significant demands on energy, and can have potential impacts on the environment and lo</description>
 <enclosure url="https://image.theregister.com/?imageId=222760&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=222760&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff</title>
-<link>https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster</link>
-<guid isPermaLink="false">5a0ca7742041b5d2a0cd43c50dfbe103cafb1d436ca1a1723172c2970bfcbab3</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 05 Dec 2026 07:00:19 +0000</pubDate>
-<description>Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026 . If it doesn’t ring any bells, you’ll know it when you see it: crude, emotionally provocative AI-generated content that drives a political agenda. Think of those tacky memes of Donald Trump as Jesus , or more seriously of what Radosław Sikorski, Poland’s foreign minister, calls “ cognitive war ” – the Russian strategy of industrial disinformation and psychological manipulation that makes a modern battlefield of all our minds. That slopaganda beat “doomerism” and “post-literate” to the dictionary crown sums up what a truly rotten year it’s been for truth, optimism, reading, thinking and storytelling. If only we had a national institution promoting all five, eh? Gaby Hinsliff is a Guardian columnist Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/d41022a6a5bb72a54e083563f9ed0e7f4bb8471f/169_0_2917_2333/master/2917.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c3d5dee3b54730e09f45ace7572f112" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/d41022a6a5bb72a54e083563f9ed0e7f4bb8471f/169_0_2917_2333/master/2917.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c3d5dee3b54730e09f45ace7572f112" medium="image"/>
 </item>
 <item>
 <title>Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows</title>
@@ -1322,61 +1388,6 @@
 <description>Windows 11's growing version numbers could leave updated PCs flagged as noncompliant or blocked from company resources if administrators have capped their Intune policies at four-digit revisions. The build revision is the last part of the operating system version. November's Windows 11 26H2 security update took the OS to build 26300.9974, and the optional non-security preview is 26300.10075 . The problem comes when an organization has compliance policies with a maximum operating system version ending in .9999, or enrollment restrictions with a similar limit. A device might end up being incorrectly flagged as noncompliant and therefore blocked. Filters, scripts, dynamic groups, and reports that assume four-digit revisions could also be affected. There have long been rumors that the jump from Windows 8.x to Windows 10 was in part driven by the need to avoid software that would only look at the first digit and conclude that Windows 9 was part of the Windows 95 and 98 family. Although the Windows giant has said nothing officially, an alternative reason might also have been a desire to distance the operating system from its predecessor. Microsoft says Intune accepts revision values up to 65535. Administrators should review affected limits and adjust them to suit their policies. The preview update is optional, but the next Patch Tuesday falls on December 8, and compliance issues might therefore put in an unwelcome appearance, just in time for the holidays. As such, administrators should check for .9999 caps before the next round of security updates reaches their devices. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=1682838&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=1682838&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Old disc-burning driver sends Windows 11 PCs into a spin</title>
-<link>https://www.theregister.com/os-platforms/2026/12/03/old-disc-burning-driver-sends-windows-11-pcs-into-a-spin/5314197</link>
-<guid isPermaLink="false">ae8f49b04d68ad53c43167d87cccc10cea33bf9e78cfd0d4de9ce815133e1255</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 03 Dec 2026 12:29:00 +0000</pubDate>
-<description>Microsoft has confirmed that Windows updates released since late October can leave some Windows 11 PCs unable to boot when an older optical disc driver clashes with virtualization-based security (VBS). The issue , introduced in the October 28 non-security preview update ( KB5127936 ), involves the PxHlpa64.sys driver. If VBS is enabled and the driver is version 3.1.16 or earlier, Windows won't be able to load it during startup. Microsoft says driver version 3.1.17 and later are unaffected. Symptoms include repeated restarts, locking up at the Windows logo during boot, or being dropped into the Windows recovery screen. Microsoft is famed for backward compatibility, and the driver is installed with some decidedly elderly software. The Windows behemoth cited Adobe Photoshop Elements 9 , which appeared in 2010, "or older versions of Roxio or Corel disc-burning software." Sixteen years on, the software can still make its presence felt – by stopping Windows from starting. Redmond stated: "Microsoft is working on a resolution for this issue, which is planned to be released in the coming days." For PCs that cannot boot, Microsoft provides instructions for renaming the driver through the Windows Recovery Environment's Command Prompt. Users may need their BitLocker recovery key, and the Windows drive letter can differ in recovery mode. After restoring access, they should update the associated software to obtain a compatible driver, or uninstall it if no longer needed. According to Corel, the PxHlpa64.sys file is part of the PxEngine library, used for burning optical discs. Other software developers licensed the code for use in their own products. Corel also documents compatibility problems between older versions of the driver and Windows' Memory Integrity feature. Affected releases are Windows 11 24H2, 25H2, 26H1, and 26H2; Windows Server is unaffected. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=252316&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=252316&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>&lt;span class="t44"&gt;UK social security system&lt;/span&gt; restores Universal Credit, but cyberattack recovery drags on</title>
-<link>https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203</link>
-<guid isPermaLink="false">e795bd93a53adac90fb595409ef5822c3360da02f7a0ab1faa17b0dc6efee8ce</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 03 Dec 2026 11:46:00 +0000</pubDate>
-<description>The UK's Department for Work and Pensions (DWP) has brought its Universal Credit platform back online following last week's cyberattack, although Brits are being warned that other services could remain out of action for some time. In an update published on Wednesday , the department confirmed that millions of Universal Credit claimants can once again access their online accounts, almost a week after officials pulled a number of public-facing systems. However, the DWP hasn't given the all-clear just yet. It warned that services may be intermittently available as its techies work with the National Cyber Security Centre (NCSC) and Government Cyber Coordination Centre (GC3) to get the rest of its systems up and running. "As this careful work ramps up, we ask customers to continue to be patient while full functionality is restored," the DWP said. "Not all services will return online at once and customers may find their access is intermittent at first. Bringing services back too quickly could create a much bigger risk for customers." Curiously, one Register reader who successfully logged into the Universal Credit platform told us the service seems "quite a lot snappier than it has been in the past," speculating that the department may previously have run on aging hardware and software. Whether the enforced downtime has given the DWP an opportunity to do some housekeeping under the hood is unclear. The department hasn't disclosed what technical work went into restoring the platform or whether it made any changes to the infrastructure underpinning it. The DWP first disclosed the incident last Friday , having detected suspicious activity on its systems the previous day. Ministers have since blamed AI-assisted hackers for the disruption, though neither the department nor the government has offered much in the way of technical detail to substantiate that assessment. Work and Pensions Secretary Pat McFadden announced three security reviews on Monday, one of which will examine the resilience of the DWP's digital infrastructure. The government's chief information security officer will scrutinize the attack and the department's response, while a third review will examine cyber defenses across Whitehall. The department's reliance on legacy IT was already a concern before last week's attack, and it'll be interesting to see whether the infrastructure review turns up anything that might explain how the miscreants got in. The DWP maintains that it has found no evidence of customer data loss, although investigators have yet to establish whether any information was accessed or removed. Regular benefit and pension payments are still going out as usual, the department said, which has found nothing linking reports of missed payments to the cyberattack. Claimants unable to attend appointments or update their circumstances as a result of the outage won't be sanctioned. Just how many of the DWP's systems remain offline, and when the department expects to have them all back,</description>
-<enclosure url="https://image.theregister.com/?imageId=5314211&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314211&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Tiny Hat puts old PCs back in the game</title>
-<link>https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940</link>
-<guid isPermaLink="false">52dc3742e9d7b4b0767bdfbefa13fc0220b192d126215f0b43b46ad86d52d30e</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 03 Dec 2026 11:07:00 +0000</pubDate>
-<description>We have a soft spot for extremely small and lightweight distros. If they have a use case, better still – and retro gaming plus retro development works for us. Tiny Hat is an exceptionally small Linux distro, with both x86-32 and x86-64 editions, and a Raspberry Pi edition planned to follow soon. It's aimed at running games on very low-end kit. As well as native Linux games, such as GNU Go, it can run DOS and Windows games, plus some emulators, but it also has a parallel goal of helping you to write your own small games for low-end kit. Arch contributor Alexander F. Rødseth put Tiny Hat together, so as you might expect it's built on Arch Linux. It's unusually small by 2026 standards: the x86-32 disk image is 609 MB, and the x86-64 one is 705 MB. We tried the 64-bit edition in VirtualBox, and it ran comfortably in a VM with a single gig of RAM. According to the included htop command, it used just 127 MB of that memory. In other words, this could suit some PCs more than 20 years old. Last month we reported on XXRI OS , an exceptionally tiny graphical desktop that aspires to be a general-purpose OS, and whose main bundled app is a web browser. Tiny Hat has a more specific focus. It includes several emulators, including VICE (Commodore 64), FUSE (ZX Spectrum), ZSNES (Super Nintendo), ScummVM (multiple adventure games), and DOSBox-X for DOS ones, and more besides. It's intended to run from a USB key, can mount a Windows partition, and offers an option to install Wine for running compatible Windows games. It does include some slightly more serious apps. For instance, there are CHIP-8 and TIC-80 emulators and software development tools. Along with various programming apps, there are reference materials, such as books on C, so you can work offline. For online use, there is a web browser called TinySurf , based on the cross-platform ultra-lightweight NetSurf browser , which originated on RISC OS. The menus also offer the option of installing full Firefox. We also found Rødseth's own Orbiton text editor, launched from a menu entry encouraging you to write a book. There are menu options to facilitate extracting your work too. We'd hesitate to call it a "desktop" as such, but it does have a windowing GUI, provided by a minimalist Wayland compositor called Dwl, modeled on the classic dwm window manager from the Suckless project. There are no title bars or buttons, but standard controls work: move windows by holding down Alt, close them with Alt+F4. The default wallpaper includes an on-screen list of keystrokes for launching various built-in apps, which reminded us of the Conky-based crib-sheets in Crunchbang++ and Bunsen Labs – but this distro is a fraction of their size. The aim is to provide something easier and more versatile than FreeDOS – which, incidentally, is included as an option on the boot menu – along with some games too. There are multiple distros out there that aim to make it easy to run emulators, such as Batocera. Since this vulture lost intere</description>
-<enclosure url="https://image.theregister.com/?imageId=5313947&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5313947&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>IT guy emailed passwords to his wife, who promptly lost them in a phishing attack</title>
-<link>https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101</link>
-<guid isPermaLink="false">7e756c786c17716727cf0ac2725a3fcd7eff628f6df0c0afcd9cb4d141f09db0</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 03 Dec 2026 10:30:00 +0000</pubDate>
-<description>Welcome back to PWNED, where we serve up a little bit of schadenfreude and a really big lesson from following others’ security failures. Today, we have another tale of login credential security gone wrong, but in a different way than usual. Our story of password puerility comes courtesy of Daniel Maghini, founder of The Gift Whisperer , a site that helps you pick out presents. His experience comes from a previous job at an IT company. Before we get to the meat in this mortifying meal, we have to start with a question. What would you do to make sure you did not forget your most important work passwords? The best idea for password-remembering is to abandon the whole exercise and use some kind of password manager instead. Granted, at some point, you may need to enter a password for the password manager, or you may be on a device not-your-own and have to pull up the password manager on your phone. If you can’t use a password manager, picking a memorable password made out of unrelated words could be helpful. There’s a great xkcd web comic about this idea and it suggests that a phrase like “correct horse battery staple” is just the fix for this problem. Notice the lack of numbers or leetspeak. Another possibility: you could write your passwords down, but then you have to keep them away from prying eyes – don’t even think about a sticky note or a whiteboard . We can't really recommend this method as more than a last resort for the extremely forgetful and tech-illiterate. Whatever method you choose – password manager, memory, or a written record – make sure that you enable phishing-resistant 2FA , or better still, use passkeys where supported. The former provides an extra layer of protection even if your password gets stolen, while the latter can eliminate the need for passwords altogether. Unfortunately, a colleague at Maghini's former workplace thought that emailing his passwords to his wife was the best way to make sure he could still remember them when needed. He'd obviously never watched The X-Files . Sometime after getting the password email, the wife was excited to stumble onto a cryptocurrency site that promised free money if you signed up for an account. Unfortunately, this was a phishing site, and the miscreants who ran it got right into her email account where they found the message with the passwords in it. From there, the thieves had the keys to the IT company’s castle. Did we mention that this was a 3,000-employee company with many Fortune 500 clients? The bad guys then compromised a ton of important information, including personally identifiable info and banking information from real people. Even worse for the company, its contracts with clients had certain guarantees about data breaches. Maghini estimates the company ended up paying out millions of dollars in restitution to its clients. And the guy who shared the passwords with his wife? He had to find a new job. Our lesson here could not be more transparent: Don’t share your passwords wi</description>
-<enclosure url="https://image.theregister.com/?imageId=5314106&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314106&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>UK government promises British suppliers a bigger slice of cloud spending</title>
-<link>https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016</link>
-<guid isPermaLink="false">34f8a7c994f80cb6452349ffc640c53afd103260fcf7c1830c63d37e150265ab</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 03 Dec 2026 10:15:00 +0000</pubDate>
-<description>The UK government plans to overhaul cloud procurement and give British suppliers more opportunities, although how it will loosen the US giants' grip remains unclear. The government says it wants a new, joined-up approach to buying the technology that powers public services, with plans being drawn up via the National Cloud Infrastructure Programme (NCIP). The first stage of the new buying model is expected to be in place from late 2027. The initiative is a joint effort between the Department for Digital, Culture, Media and Sport (DCMS) and the Government Commercial Agency, the procurement authority sponsored by the Cabinet Office. Suppliers are being invited to help shape the requirements and procurement approach, including how the government could use its combined buying power. "We're inviting technology companies to work with us to get a better deal for taxpayers, improve the technology behind our public services and give more British businesses the chance to grow and succeed," said digital government minister Stephanie Peacock. A supplier source previously told The Register that professional services companies advising government buyers often favor hyperscalers, then benefit from migration or integration work. The aim is to fix flaws in the current process, under which departments are said to largely end up buying cloud services separately, despite going through a single agreement. The government says it wants a more joined-up approach that will deliver a simpler and faster route to the cloud market, reduce reliance on individual suppliers, support competition, and deliver the infrastructure to support AI deployment at scale. If all this sounds somewhat familiar, it's because we've been here before. The G-Cloud procurement framework was started nearly 15 years ago , with the aim of delivering faster and more flexible IT procurement based on open systems and approved standards. Sending more public sector IT work the way of small and medium-sized British suppliers was also one of the goals. But UKCloud, one of the first to benefit from this policy, entered compulsory liquidation in 2022 , while Amazon and Microsoft continued winning government business. The Competition and Markets Authority (CMA) puts AWS and Microsoft's individual shares of the UK infrastructure-as-a-service market at between 30 and 40 percent. "The decision by the government to support UK technology and progress with fundamental reforms in the way the government buys cloud is certainly welcome," commented Mark Boost, CEO at UK cloud provider Civo. But he warned that the way cloud is currently procured has resulted in UK taxpayer money being diverted directly into the coffers of foreign tech providers. "It will take more than just policy to build a sovereign digital economy," he added. "The time is now for the government to engage with industry and seize the chance to create a new era of government cloud procurement by removing existing rules, developing and enforcing the use of</description>
-<enclosure url="https://image.theregister.com/?imageId=1683045&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1683045&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?</title>
