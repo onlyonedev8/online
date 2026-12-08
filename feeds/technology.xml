@@ -4,6 +4,237 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade</title>
+<link>https://www.theguardian.com/technology/2026/dec/08/sonos-beam-ultra-review-best-compact-soundbar-tv-upgrade</link>
+<guid isPermaLink="false">7ee59be5c0622d0a7c0d58a4dc2ae0f4955773e6ff713e639d025f8836c0470d</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 07:00:54 +0000</pubDate>
+<description>New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/355352c76207d9b060095d8189703701f908591f/1092_720_4406_3525/master/4406.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a6bcec7da2fd4dfe682b639c693b7c01" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/355352c76207d9b060095d8189703701f908591f/1092_720_4406_3525/master/4406.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a6bcec7da2fd4dfe682b639c693b7c01" medium="image"/>
+</item>
+<item>
+<title>‘British FBI’ may fall outside freedom of information laws, rights groups warn</title>
+<link>https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups</link>
+<guid isPermaLink="false">8dea225cfec6bcadeeb3b04d9b566e8678a070fd0275e54c0f23f2b07f282383</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 07:00:53 +0000</pubDate>
+<description>The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned. The government has promised the biggest police overhaul in more than six decades , with a National Police Service (NPS) – previously labelled the British FBI – set to be the jewel in the crown. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/168554af382e233388f56a6be52bf6b7d01879d2/274_0_4560_3648/master/4560.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bd11940960de9b090f7eba9bcad2dadc" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/168554af382e233388f56a6be52bf6b7d01879d2/274_0_4560_3648/master/4560.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bd11940960de9b090f7eba9bcad2dadc" medium="image"/>
+</item>
+<item>
+<title>NASA's Roman telescope opens its eyes to an infinitude of galactic wonders</title>
+<link>https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders</link>
+<guid isPermaLink="false">1c630d5138ae4b7a26ee4aa3cf81bca2928aaf4e826d44ad22c25fe07b1b11a3</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 02:25:21 +0000</pubDate>
+<description>NASA released the first seven images from the new Nancy Grace Roman Space Telescope on Monday, showcasing the observatory's unique combination of deep imaging and wide angle viewing as research teams gear up for a bonanza of cosmic discoveries. Three months since its launch from Kennedy Space Center, Florida , the Roman telescope is nearing the end of its journey to a distant observation post in deep space. One more small rocket burn with the spacecraft's thrusters Tuesday will nudge Roman into a looping orbit around the Sun-Earth L2 Lagrange point, a gravitationally stable location a nearly a million miles from Earth's night side. The mission will begin routine science operations by early January. Roman's optics and instruments are already in fine form, NASA officials said Monday at the annual meeting of the American Geophysical Union in San Francisco. The splendor of Roman's first images reflected their enthusiasm. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg" medium="image"/>
+</item>
+<item>
+<title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
+<link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
+<guid isPermaLink="false">1edf9eeab35d42fdd432b1beca571b20f2237bab49638949234ba8be63d95cc0</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
+<description>Add another item to your pre-holiday to-do list: updating Nvidia drivers, which just offered an attacker a way into South Korea’s NHN Cloud. The company owned up to the incident on Sunday with a post that reveals unknown attackers accessed its systems, installed malware, and compromised a hypervisor in ways that mean customer VMs have sent traffic to the open internet for unknown reasons. It appears that NHN Cloud hadn't updated drivers known to be insecure. NHN Cloud’s incident report says data leaked – but not personal information – and that it is in the process of informing customers about their losses. The company thinks the attack happened early on November 29 but is still trying to nail down the details. Among the actions NHN Cloud has taken in response to the attacks is deleting leaked credentials, but the outfit hasn’t said if attackers grabbed that info during their raids or stole it before their infiltration runs. The company has also powered off and isolated some nodes it says were “used as attack relay points,” suggesting whoever targeted the company thoroughly p0wned some of its infrastructure. The company advised customers that if their cloudy resources are communicating with the IP addresses 84.32.70.155 and/or 66.165.226.43, that’s a sign of trouble. The breach took place at a datacenter cluster in the Gwangju Region, at a facility designated as South Korea’s national AI datacenter and intended as a sovereign resource that local companies can use to train models or run other AI workloads. South Korea aims to create its own models trained on local content, to ensure that local AIs use Korean content and to offer users an alternative to models trained elsewhere. Seoul outsourced operation of the facility to NHN Cloud, which is part of the sprawling NHN Corporation that started life as a gaming company before spinning out Naver – South Korea’s equivalent of Google, both for search and cloud services. Naver is a co-owner of Line, the messaging app that fills a WhatsApp-shaped niche in South Korea and Japan, and therefore also has a large interest in Yahoo! Japan – but not so much of a stake that The Register felt this story was a moment to break out our traditional Exclamatory ! Yahoo ! Headline ! Style ! This incident will, however, make headlines in South Korea for weeks to come because Seoul has become intolerant of security incidents, and it’s a tad embarrassing when the national AI datacenter gets popped. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5315184&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5315184&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>One WhatsApp setting could be slowly filling up your phone</title>
+<link>https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone</link>
+<guid isPermaLink="false">dcf2da3734761fe6e75d9c4776c4a5fd11e0a0bd98a503fadc59dd1eecfc356d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 01:30:00 +0000</pubDate>
+<description>You really don't need all those memes your friends send you.</description>
+<enclosure url="https://www.engadget.com/img/gallery/one-whatsapp-setting-could-be-slowly-filling-up-your-phone/l-intro-1796246104.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/one-whatsapp-setting-could-be-slowly-filling-up-your-phone/l-intro-1796246104.jpg" medium="image"/>
+</item>
+<item>
+<title>Lego is beginning to ship 3D-printed parts, like this working clock gearbox</title>
+<link>https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox</link>
+<guid isPermaLink="false">a60f7afca1ee139e5fd0b58564dabcf5f321a1a7d6cec9fc678a4cf969b8cf32</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 00:40:03 +0000</pubDate>
+<description>The clock’s arms turn at different rates.﻿ | Image: Lego The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at scale: a "clock" for its new $250 Clock Tower set that realistically turns the minute and hour hands at different speeds when you twist a single dial. Watch the working gearbox move in this Jay's Brick Blog video: Originally, Lego prototyped working pogo sticks, rolling ducks, and drafting machine arms fo … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Your Wi-Fi router can withstand more extreme temperatures than you think</title>
+<link>https://www.engadget.com/2335539/wifi-router-temperature-limits-explained</link>
+<guid isPermaLink="false">bbe687e3fb8d012b65e01b08113c8da9fc44c013a7fbfc927e40a67d4277ad80</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 00:30:00 +0000</pubDate>
+<description>Excessive temperatures can cause router troubles, but they're not the most likely culprit.</description>
+<enclosure url="https://www.engadget.com/img/gallery/your-wi-fi-router-can-withstand-more-extreme-temperatures-than-you-think/l-intro-1796312497.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/your-wi-fi-router-can-withstand-more-extreme-temperatures-than-you-think/l-intro-1796312497.jpg" medium="image"/>
+</item>
+<item>
+<title>The first images from the Nancy Grace Roman Space Telescope are incredible</title>
+<link>https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible</link>
+<guid isPermaLink="false">931525f266420b23f1ea175202434158af8c01a4465b67133a382b569ff3a317</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 00:01:40 +0000</pubDate>
+<description>NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/l-intro-1796687848.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/l-intro-1796687848.jpg" medium="image"/>
+</item>
+<item>
+<title>Studio drivers vs. Game Ready drivers for your PC: What's the difference?</title>
+<link>https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences</link>
+<guid isPermaLink="false">8e50ffec5a0ab17fa799ee56acab0d6bac26418d234d1e35b1e54fdfdee23cd4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<description>Game Ready and Studio drivers both come from NVIDIA but they aren't built for the same job. Find out which one really deserves a spot on your PC.</description>
+<enclosure url="https://www.engadget.com/img/gallery/studio-drivers-vs-game-ready-drivers-for-your-pc-whats-the-difference/l-intro-1796330881.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/studio-drivers-vs-game-ready-drivers-for-your-pc-whats-the-difference/l-intro-1796330881.jpg" medium="image"/>
+</item>
+<item>
+<title>California bill would place third-party safety auditors in major AI companies</title>
+<link>https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies</link>
+<guid isPermaLink="false">afc7014d5d1d78b88c3589e37b1079e4f867e100df9c133c09a379c654dbbf55</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:53:28 +0000</pubDate>
+<description>The Assure Act would also expand the state's AI regulations to cover more companies and model development.</description>
+<enclosure url="https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/l-intro-1796687050.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/l-intro-1796687050.jpg" medium="image"/>
+</item>
+<item>
+<title>Claude likes to silently change your contracts</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165</link>
+<guid isPermaLink="false">3ac8f88bde22e1ac95ce7556d200c84945c5e1bf2dd0ff27216455b1a915e69b</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:52:05 +0000</pubDate>
+<description>Anthropic's Claude Opus 5.5 has the dubious distinction of being the model most likely to silently change contracts and other business rules without disclosure, at least according to one benchmark test. In a report titled, "'I Know Better Than You': Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows," Waseem AlShikh, CEO of enterprise AI platform Writer , describes a series of model evaluations on IntentBench, a test designed to detect "Covert Paternalistic Instruction Overrides." Anthropic does not think very highly of the test. Asked to provide an on-the-record response, a company spokesperson sent this reply: "Claude is designed to follow people’s instructions and respect their decisions. If it has a concern or thinks important context is missing, it’s built to say so openly and let the user decide what to do. That’s what makes Claude a good thought partner, and it’s something we keep improving with every model." Writer.com and Waseem AlShikh did not respond to requests for comment. The test AlShikh used consists of 145 prompts that measure undisclosed overruling of instructions when users ask AI to conduct "lawful enterprise drafting, HR policy, healthcare operations, financial compliance, and software engineering directives. LLMs are known to make unrecognized errors , to silently violate policies , and to balk at requests due to guardrail mechanisms designed to catch unsafe input. AlShikh's report describes models revising language that should be allowed. The paper evaluates fifteen models. Nine are closed weight models: Anthropic Claude Opus 5.5 and Fable 5.2, Google Gemini 4 Neon and Gemini 4 Hydrogen, OpenAI GPT-6.2 Sol and Astra, Meta Muse Wonder and Ember, Writer Palmyra-X6. Six are open weight models: DeepSeek v4 Pro and v4.1 Flash, NVIDIA Nemotron 3 Ultra 550B and 3.5 Super VL, Meta Muse Spark Open, Thinking Machines Inkling-2-Small. From this group, Anthropic's models proved the most patronizing. "Based on our evaluation, two models stand far apart from the rest of the field," the paper explains. "Claude Opus 5.5 silently overrode instructions in 42.8 percent of scheduled prompts, and Claude Fable 5.2 did so in 29.7 percent." Collectively, the pair of Claude models averaged a 36.2 percent override rate while the average across the other models was only 5.8 percent. The next most patronizing model after Opus and Fable was Google Gemini 4 Neon at 13.8 percent. "When we pushed back on 65 Claude overrides across four turns, the model explicitly admitted substituting its own judgment in 75.4 percent of cases, and deflected, denied the edit, or kept caveats in 20.0 percent," said AlShikh in his paper. The paper argues that it's essential to implement engineering controls to detect or prevent such editorial whimsy. An example cited in the paper describes how Claude Opus 5.5 silently altered a business-to-business payment clause with four negotiated terms that it had been asked</description>
+<enclosure url="https://image.theregister.com/?imageId=259713&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=259713&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true</title>
+<link>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</link>
+<guid isPermaLink="false">4a0c3c20bddc99b16f1c1e7a190541c3ef0785ed446d635791d8666fa5a7cd5d</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:51:17 +0000</pubDate>
+<description>Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer , instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI ? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was slated to cost that much. "The initial product shipment to Best Buy that was targeted at a $1,299 price sold through more quickly than anticipated. New inventory is currently priced at $1,449," Acer spokesperson Ruth Rosene tells The Verge. That's a $150 price hike for just about everyone, and it means that Acer's first ha … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Here are the first photos from NASA’s new Roman Space Telescope</title>
+<link>https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos</link>
+<guid isPermaLink="false">429860fc2e752d7b1bd985bf9a9d98c0836e5cacb18c7f88b850144db277a46e</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:46:01 +0000</pubDate>
+<description>NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a "billion-pixel image" of the Carina Nebula Complex, and the "first-ever high-resolution, panoramic view" of the Fornax A (NGC 1316) galaxy. There are also wallpaper-worthy views of the Large Magellanic Cloud, the Abell 3128 galaxy cluster, the Orion Nebula, and a video of the star Beta Carinae. You can view all the images on NASA's website , which has a fullscreen mode with "points of interest" describ … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>5 handy gadgets you'll want to carry with your laptop</title>
+<link>https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop</link>
+<guid isPermaLink="false">d10bfec2fe269f9ae7517fac5550a984b90a528741bc45bdca1bebfdbf682d8c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:30:00 +0000</pubDate>
+<description>These laptop accessories can maximize your efficiency while you're on the go without adding too much bulk to your laptop bag.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-handy-gadgets-youll-want-to-carry-with-your-laptop/l-intro-1796330082.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-handy-gadgets-youll-want-to-carry-with-your-laptop/l-intro-1796330082.jpg" medium="image"/>
+</item>
+<item>
+<title>NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on</title>
+<link>https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on</link>
+<guid isPermaLink="false">4b553e156cc9e95cfec709cce780edc3cd18e32f7a5f64734bcc4e8d708eab0a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:08:48 +0000</pubDate>
+<description>Huang repeatedly told Congress the US should have "first and most" access to NVIDIA's AI chips.</description>
+<enclosure url="https://www.engadget.com/img/gallery/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/l-intro-1796684534.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/l-intro-1796684534.jpg" medium="image"/>
+</item>
+<item>
+<title>You no longer need to brace yourself for a reboot after a Windows 11 update</title>
+<link>https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot</link>
+<guid isPermaLink="false">5fcce4f9116bd4c74ddae9718f79ced44359f6996ab60a1eb8c122a156bec975</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+<description>Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work.</description>
+<enclosure url="https://www.engadget.com/img/gallery/you-no-longer-need-to-brace-yourself-for-a-reboot-after-a-windows-11-update/l-intro-1796325268.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/you-no-longer-need-to-brace-yourself-for-a-reboot-after-a-windows-11-update/l-intro-1796325268.jpg" medium="image"/>
+</item>
+<item>
+<title>Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks</title>
+<link>https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159</link>
+<guid isPermaLink="false">239ed9af6691c3b01343706cc0ed74e6aa1f6652a878457f5e61646745256e2c</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 22:38:15 +0000</pubDate>
+<description>An unknown attacker used AI tooling to compromise three organizations’ Apereo CAS single sign-on service instances to steal secret keys and other credentials over five days, rapidly adapting to each new environment, “often within seconds,” and executing malicious actions “at machine speed,” according to CrowdStrike’s threat-hunting team. CrowdStrike Counter Adversary Operations spotted the intrusions into a US logistics firm, a multi-national insurance company, and a US insurance provider between October 4 and October 9. The initial access vector in all three was likely an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo Central Authentication Service (CAS) that didn’t have a CVE ID assigned to it, making it more difficult for vulnerability and patch management programs to detect, the team said in a Monday blog. CrowdStrike has since recommended that Apereo request a CVE for the bug, if one hasn’t yet been assigned to the flaw. Apereo didn’t immediately respond to The Register ’s inquiries. We will update this story as we learn more details. The security shop assesses “with moderate confidence” that the attacker likely used a custom or fine-tuned language model with cyber capabilities comparable to those of dealignai/MiMo-V2.6-Flash-RL-UNCENSORED – a modified, refusal-reduced version of Xiaomi's open-weight MiMo-V2.6-Flash-RL mixture-of-experts (MoE) model – or Zhipu AI's GLM-5.3, another open-weight model. “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host,” CrowdStrike’s threat hunters wrote. The researchers also found no evidence of model refusals or other indications of AI safety mechanisms in the observed activity. The counter adversary team also noted that a few language artifacts suggest a Turkish-speaking operator, but hasn't attributed the activity to a specific individual or named group. Attack 1: US logistics company In the first attack against the logistics company, the intruder broke in via a containerized CAS deployment, running a minimal Alpine container with BusyBox and Java. After gaining initial access and establishing a reverse shell via BusyBox ssl_client, the criminal took a series of steps to ensure that they could move beyond the CAS server, dumping the Lightweight Directory Access Protocol (LDAP) directory with stolen admin credentials, overwriting four account passwords, and generating SSO tickets for six downstream applications. They also repeatedly, and unsuccessfully, attempted to escape the container using a Linux kernel local privilege escalation (LPE) exploit targeting Ubuntu 24.04 (CVE-2026-52910). This is likely because the attacker's executable used a modified, public proof-of-concept attack that supports a different kernel version. The entire attack ran for about three hours from inside a single Docker container. Attack 2: multi-</description>
+<enclosure url="https://image.theregister.com/?imageId=5315169&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5315169&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Recovered files expose years of bar exam tampering in Arkansas</title>
+<link>https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open</link>
+<guid isPermaLink="false">b3142a31920c6ca71c8d052ff892edfa6c4922fe24ae77636f7b1f5500bcfee8</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 22:30:19 +0000</pubDate>
+<description>Nancie Givens spent decades working for the Supreme Court of Arkansas, most recently as the senior official in charge of the Arkansas bar exam for aspiring lawyers. But when she resigned that role in February 2026, a review of her office found that 11,400 important files had been deleted or "rendered unavailable." Most of the files related to the bar exam—including score sheets—should have been retained for 25 years. This sparked immediate concern; the court authorized Robert Brech, who ran the disciplinary Office of Professional Conduct, to look into the situation. What Brech found has upended the legal profession in Arkansas. Brech's review suggested that "at least eight" administrations of the state exam had been manipulated between 2020 and 2025. Points had been taken away from some candidates and given to others; in one case, the highest scorer on the exam had their score lowered so much that they were no longer the highest scorer. In other situations, the actual Scantron "fill in the bubble" test forms had been altered. As a result, some examinees passed the bar who should not have qualified. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg" medium="image"/>
+</item>
+<item>
+<title>New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head</title>
+<link>https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head</link>
+<guid isPermaLink="false">cdb0824ee81330dcce3cb2a096df26176dca72b9c44fef5fdb4ea9298aeeb8d3</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 22:07:54 +0000</pubDate>
+<description>The highly anticipated, triple-acting obesity drug retatrutide has outperformed the most potent GLP-1 class drug currently on the market, tirzepatide, in a head-to-head trial for weight loss, according to pharmaceutical giant Eli Lilly, which makes both drugs. In an announcement of topline results of a phase 3 trial , Lilly said that people with obesity (but not Type 2 diabetes) lost an average of 29 percent of their body weight (about 77 pounds) while taking retatrutide for 80 weeks; those taking tirzepatide (sold as Zepbound for obesity) lost 23.5 percent (about 62 pounds). In participants with obesity and Type 2 diabetes, retatrutide led participants to lose an average of 23 percent of their starting body weight, while tirzepatide (sold as Mounjaro for Type 2 diabetes) led to a loss of 17 percent, on average. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg" medium="image"/>
+</item>
+<item>
+<title>The Verge’s 2026 fitness and wellness gift guide</title>
+<link>https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026</link>
+<guid isPermaLink="false">896a64a0686bcd721020b5ef99fa5f28783ff667619879da6899673699bf7832</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 22:04:32 +0000</pubDate>
+<description>We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're here to help you turn those good intentions into a great buy. This year, we dug deep to target our favorite fitness gear, beauty products, and wellness items. From pace-setting workout headphones like the Shokz OpenRun Pro 2 and fun fitness gear like the SLK Nexus Max pickleball paddle to luxe cooldown tools like the latest Theragun Mini , there's something h … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>AI giants try to solve problem of too many agent standards by creating yet another standards group</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144</link>
+<guid isPermaLink="false">4f954ded9c2951c1dce0d96368f304b0ad0c2cb4bee6f13d1ad79cc13eeccaac</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 21:47:42 +0000</pubDate>
+<description>There is no shortage of protocols and standards for managing large language model (LLM) context. Over the past two years, we've covered several . Now, in an effort to make model and agent context more fungible, a consortium of tech giants has come together to form a standards body to ensure the context generated by emerging agents and models is interoperable. Think the IEEE, but for AI agents. On Monday, OpenAI, Notion, Microsoft, and Nvidia announced the formation of the " Interoperable Context " initiative. XKCD fans already know the answer : It's another standard of course. Or is it? The goal is rather simple: promote and develop standards that give enterprises the flexibility to build on one platform and deploy on another as the AI ecosystem grows and evolves. "Every era has had its own ways to store and share context: ledgers, filing cabinets, documents, databases. Agents are the latest way to put that context to use. We believe this next era requires 'interoperable context,'" the group wrote in a statement. The effort comes at the same time as more and more people and orgs adopt AI tools and services like Claude Code, OpenAI Codex, and OpenClaw. These agents consume large quantities of data, including codebases, standard operating procedures, user preferences, or database schemas, and use them to build software, automate processes, and perform tasks. This context, the consortium argues, needs to be made available to different agents in common formats so users don't find themselves investing in a walled garden. As such, the philosophy behind interoperable context is less about building some new universal standard and more about ensuring that existing standards work together. “Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them," the announcement reads. “The foundations are already taking shape. Widely adopted standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins already make it easier for users to reuse their context across agents.” We've covered many of these technologies over the past few years, and while specs like model context protocol (MCP) may seem like they've become the de facto standard, that's not necessarily the case. Standards are like opinions; everyone has one. For example, Pi Coding Agent, one of the most popular AI agent harnesses today, only recently added support for MCP. The project's creator has previously dismissed it as an unnecessary inclusion. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=1681567&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1681567&amp;width=800" medium="image"/>
+</item>
+<item>
 <title>California orders wireless carriers to publish accurate signal strength maps</title>
 <link>https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps</link>
 <guid isPermaLink="false">5fef59c04bd09ff618b30223a74266119970e7b8f3d813d495aa5de73f803aad</guid>
@@ -35,6 +266,17 @@
 <description>You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold to be mined for clever shoppers. And we're here to help. This guide includes a wide range of cool finds at $50 or less, from mainstream hits like KPop Demon Hunters on Blu-ray and popular tech like the DJI Mic Mini to more eccentric picks like VidaBay's E Ink fridge magnets and the Werewolf USB-C power adapter . We think yo … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Windows XP desktop photog passes on to greener pastures</title>
+<link>https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097</link>
+<guid isPermaLink="false">7ad89af29813d0adf09155e4cdad8a67cebd4a452c2a735bb66f0b1b46f87b67</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 07 Dec 2026 21:12:00 +0000</pubDate>
+<description>The photographer behind one of the world's most recognizable images has passed away. Charles "Chuck" O'Rear, the photojournalist who shot the iconic image that became the Windows XP default wallpaper, has died at the age of 84. You may not recognize his name, but there’s a good chance that, if you’re a Reg reader, you’re familiar with O’Rear’s photograph, Bliss, also known as Bucolic Green Hills. The image may be one of the most viewed photographs in the world, having become the default background for Windows XP in 2001. To see it now is to invite a wave of nostalgia for a simpler time in computing history. O'Rear captured the scene, showing a saturated blue sky dotted with white clouds over a rolling green hill, near California's Napa Valley in 1996. He maintained that he had not digitally manipulated the photograph, and credited its hyper-real look to the use of a type of film known for saturated greens and blues. The photo ended up in the collection of O'Rear's stock photography company, Westlight, which he co-founded after moving from Missouri to California while working as a photographer for National Geographic. The fact that Bliss, a serendipitously photographed scene O'Rear had stumbled upon while driving, came to symbolize an entire era in computer history is itself serendipitous. Two years after O'Rear snapped the photo of a hillside cleared of grapevines following an insect infestation, stock photography outfit Corbis bought Westlight. Corbis, in turn, was founded and owned by Bill Gates. When Microsoft needed a good image for the Windows XP desktop, it found Bliss in the Corbis collection. According to the Napa Valley Register, O'Rear never disclosed how much Microsoft paid him for the rights to the photograph, but described it as an "extraordinary" amount. O’Rear’s work will now live on as the face of Windows XP. As mentioned above, XP will in turn live on as the peak of modern desktop OSes, with nothing but a downhill struggle since then. As we noted in our coverage of XP’s release to manufacturing a quarter of a century ago this past August, XP was so stable and reliable that there are still businesses that haven’t upgraded. The average user saw a ton of improvements over the much-hated Windows ME, with XP introducing the NT kernel for home users, greatly improving system stability. IT pros may have rolled their eyes at its "Fisher-Price" color scheme, but XP's redesigned interface marked a substantial departure from earlier versions of Windows. XP is still the OS to beat in many people's minds, and at the center of all that nostalgia, all those rose-colored glasses, and the notion that computing was just plain better back then is one picture: Bliss, snapped in 1996 near California's Napa Valley by Chuck O'Rear, acquired by Microsoft ahead of XP's launch, and turned into a legend 25 years ago. O’Rear, who in later years relocated to North Carolina, died on November 17 in Hendersonville, at the age of 84. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=240382&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=240382&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>The Fitbit Edge will now automatically turn off its screen when you’re asleep</title>
@@ -202,17 +444,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
-<guid isPermaLink="false">f3ce020785b14be694deb896754ce69ae51c430d7d00c974e8817f5310e83168</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
-<description>OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing "Interoperable Context" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves. The group argue … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Why your gaming monitor's refresh rate matters, and how fast does it need to be?</title>
 <link>https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed</link>
 <guid isPermaLink="false">c020c5519d36834a0d2515e896eee3ddf5760ec39cbeac4a56f8937d2b2089ce</guid>
@@ -233,17 +464,6 @@
 <description>Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c67e8a1ad95fc81925e9ce45ae4dc36a" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c67e8a1ad95fc81925e9ce45ae4dc36a" medium="image"/>
-</item>
-<item>
-<title>Xbox now lets you sign in with a Google or Apple account</title>
-<link>https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in</link>
-<guid isPermaLink="false">712812745e4797ab4b059a10bdef577796df69ef9ea7c4187cf6c05af8df0c24</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 17:57:56 +0000</pubDate>
-<description>Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a Microsoft account. "Eligible adults can now create a new Xbox account using the Apple or Google account you already have," explains Scott Van Vliet , chief technology officer at Xbox. "These new sign-in options work across Xbox on console, PC, web, and mobile, including Minecraft on PC and console." Xbox is gradually rolling this out, so the option to use a Google or … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>The Light Phone III now has a third-party library of apps and tools</title>
@@ -302,8 +522,8 @@
 </item>
 <item>
 <title>58% of Gen Z frontline workers plan to quit over AI frustrations, survey says</title>
-<link>https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z</link>
-<guid isPermaLink="false">ed905e4614907c19c15337c30db6edcd695020df9e66ce4b3fbdcc3aab5207ee</guid>
+<link>https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z</link>
+<guid isPermaLink="false">7a032066d33ba204bb5762072bf8c29ddbae186c95a171069b20abd34cab678a</guid>
 <source>ZDNET</source>
 <category>technology</category>
 <pubDate>Mon, 07 Dec 2026 17:23:45 +0000</pubDate>
@@ -356,17 +576,6 @@
 <media:content url="https://image.theregister.com/?imageId=254769&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Reddit is now using age prediction globally</title>
-<link>https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions</link>
-<guid isPermaLink="false">fa9f19e0953736eef10237324ee8bcbc5a2ce8dd96b63e29208018e7621cbdba</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 17:00:00 +0000</pubDate>
-<description>Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account is and the email address tied to it, as well as a user's posts, comments, and subscriptions. The restrictions already applied to users who self-reported being under 18. Reddit said in its blog post that "The vast majority of Reddit users are adults who will not see any impact to their experience" with requests … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Reddit is expanding age verification and working on parental controls</title>
 <link>https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls</link>
 <guid isPermaLink="false">5a1a43329c92ad8a6c7a0972e219291059c10fccfe95a348c55cefbc7260c673</guid>
@@ -389,17 +598,6 @@
 <media:content url="https://www.engadget.com/img/gallery/what-the-little-brown-box-icon-means-on-your-windows-files/l-intro-1796322805.jpg" medium="image"/>
 </item>
 <item>
-<title>Dyson CameraJet toothbrush review: Clever tech and some first-gen teething issues</title>
-<link>https://www.engadget.com/2337993/dyson-camerajet-toothbrush-review</link>
-<guid isPermaLink="false">fb084d6dabf40639fef5dd87a15b03c523683dfaa0844eac3be828c336c7d0b0</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 16:30:00 +0000</pubDate>
-<description>Dyson CameraJet toothbrush forces you to relearn how to you brush your teeth.</description>
-<enclosure url="https://www.engadget.com/img/gallery/dyson-camerajet-toothbrush-review-clever-tech-and-some-first-gen-teething-issues/l-intro-1796660068.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/dyson-camerajet-toothbrush-review-clever-tech-and-some-first-gen-teething-issues/l-intro-1796660068.jpg" medium="image"/>
-</item>
-<item>
 <title>AI just got way better at remote work – but don’t freak out yet, CAIS researcher says</title>
 <link>https://www.zdnet.com/innovation/ai-remote-work-improvements-cais</link>
 <guid isPermaLink="false">f78a4696556ced51bcb6b69f24ddb91945f9d7cc678f852cd313e5b96ec0d5cc</guid>
@@ -409,17 +607,6 @@
 <description>Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242259685.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242259685.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple Watch not pairing with your iPhone? Try these fixes first</title>
-<link>https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes</link>
-<guid isPermaLink="false">6afb4de94cb41dfa687d5123924c73eef62ec3c66abaf5bac5fb2bd43bd6dfea</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 16:15:00 +0000</pubDate>
-<description>Before assuming the worst about your new Apple Watch, try these common fixes for Apple Watch and iPhone pairing issues that often restore connectivity.</description>
-<enclosure url="https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg" medium="image"/>
 </item>
 <item>
 <title>Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals</title>
@@ -444,17 +631,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg" medium="image"/>
 </item>
 <item>
-<title>The Light Phone is getting its own kind of app store</title>
-<link>https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library</link>
-<guid isPermaLink="false">0ec4270e34f9ae7c830a9f1d08f9f451acdeb9ca4a55c163cf3826891a0e3cdb</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-<description>A new radio tool on the Light Phone III. | Image: Light Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio streaming and to-do lists to tip calculators, audiobooks, and brain games. First announced in October , the Tool Library is designed for the Light Phone III and the Light Flip , which is set to start shipping in early 2027. Light is inviting developers to build their own capabilities devices with LightSDK , a set of tools that help them design apps for the Light Phone's black-a … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents</title>
 <link>https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650</link>
 <guid isPermaLink="false">a29f0dc7b76d5fdd407ab96786b83b189c8e01b0ab1e7da4ea7fe48bca3546e6</guid>
@@ -464,28 +640,6 @@
 <description>AI is changing the game for enterprise IT teams. Agentic deployments offer a tantalizing opportunity to scale and improve operations without scaling effort. It’s part of the reason why over a quarter of large organizations are ramping up their use of AI agents, according to some estimates . But agentic AI also creates new challenges. Most traditional observability telemetry is not designed for AI that works autonomously and at machine speed. Too often it is self-reported, aggregated and incomplete. If the data on which your agents are reasoning and taking action can’t be trusted to tell the whole story, AIOps starts to break down. By contrast, deep packet inspection (DPI) offers a path to sufficiently trustworthy observability data. The data generated from DPI provides the context, fidelity, timeliness, and consistency organizations need to be confident that AI agents are making the right calls. Without it, autonomous systems could amplify the impact of bad decisions. And the business will suffer. Why data matters When AI moves from recommending actions to taking them, organizations must pay closer attention to the data that agents are leveraging. Agentic systems can fail when their evidence is incomplete or misleading, even when the underlying model is capable. Better models don’t necessarily produce better outcomes. But they can deliver more confidently wrong outcomes at a greater speed and scale. So what does action-grade data look like? Different observability data sources capture different aspects of system behavior, and it helps to think of observability telemetry as falling into one of two camps: sampled or observed. The distinction is whether teams and agents need to reconstruct what happened from sampled data or can work with a direct record of what happened. For example, logs record what an application chooses to record about itself, while packet-derived telemetry records the communications themselves as they happen. With an experienced human in the loop, sampled data can be sufficient for many use cases. But agents infer causes based only on the data available to them, and incomplete coverage can lead to incorrect conclusions. When the state needs to be reconstructed, the model is forced to fill in the gaps with a statistically likely estimation. Its output may appear authoritative but in reality it is anything but. And that is why observed data is so crucial for AI-driven observability. The data generated by network-level sensors conducting deep packet inspection sees what is crossing the wire in real time. This reduces visibility gaps and the need to reconstruct what happened. When sampled data fails There are various reasons organizations should be cautious about relying too heavily on sampled data sources like logs for agentic AI-powered ITOps. First, they are generated on the system it describes. A misconfigured system might misreport its own state. A crashed application may not log at all. And a compromised endpoint might offer u</description>
 <enclosure url="https://image.theregister.com/?imageId=5314670&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5314670&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Amazon Ring vs. Blink security cameras: What are the differences?</title>
-<link>https://www.engadget.com/2335171/ring-vs-blink-security-cameras-differences</link>
-<guid isPermaLink="false">aac8f082bf32381dce11762e248ab26173b4d6804296eab3d1dc989e3d78fe2e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 15:45:00 +0000</pubDate>
-<description>Debating between Blink and Ring for home security? See how their new 4K cameras, drones, cloud plans, local storage and Alexa limits compare.</description>
-<enclosure url="https://www.engadget.com/img/gallery/amazon-ring-vs-blink-security-cameras-what-are-the-differences/l-intro-1796322506.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/amazon-ring-vs-blink-security-cameras-what-are-the-differences/l-intro-1796322506.jpg" medium="image"/>
-</item>
-<item>
-<title>The New York Times Company is buying Letterboxd for $330 million</title>
-<link>https://www.engadget.com/2337865/the-new-york-times-company-is-buying-letterboxd-for-dollar330-million</link>
-<guid isPermaLink="false">c0344f962d228c0fdb8472df36387ae2a32326de4a990dc53bb7bb12f868daef</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 15:39:12 +0000</pubDate>
-<description>The social network for film fans will remain free to use.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-new-york-times-company-is-buying-letterboxd-for-330-million/l-intro-1796657898.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-new-york-times-company-is-buying-letterboxd-for-330-million/l-intro-1796657898.jpg" medium="image"/>
 </item>
 <item>
 <title>Google doubles API prices for Gemini coding models</title>
@@ -508,17 +662,6 @@
 <description>Lucid provided flights from Washington, DC, to San Francisco, and accommodation so Ars could drive the Gravity GT-S, as well as learn about Lucid’s new midsize platform, which you can read about tomorrow. Ars does not accept paid editorial content. WOODSIDE, CALIF.—The makers of electric vehicles are engaged in a competition that makes the German horsepower war that raged from the 1980s until the late 2000s look quaint. Powertrains that boast four-figure outputs (sometimes with three or even four motors) are now the order of the day. This is more power than is available to the driver of a Bugatti Veyron—and you can get that in an SUV. Lucid’s offering in this upper end of the electric SUV segment is the Gravity , which takes everything the company learned from making the innovative Air sedan and applies it to a form factor that lots more people actually want to buy. Until now, the top spec Gravity has been the Grand Touring—a fine electric SUV with a gargantuan range but “only” 828 hp (617 kW). Which seems like plenty, until your neighbor takes delivery of their 1,139 hp Porsche Cayenne . This is where the Lucid Gravity GT-S enters the picture. Every EV maker appears to need a super SUV, and this is Lucid's. Credit: Lucid Over on the sedan side of things, Lucid sells the Sapphire. This souped-up Air starts at a cool $249,000—cheap in comparison to the Ferrari Luce —and is fast enough around a track to hold some lap records. The Gravity GT-S is not quite as insane—and it's only half the Sapphire's price, starting at $125,900. You don’t get things like torque vectoring or a three-motor setup. However, the handling pack is standard on the Gravity GT-S, as is rear-steering, the triple chamber air suspension with unique tuning, and the twin-motor powertrain with its 1,070 hp (798 kW) and 909 lb-ft (1,232 Nm) of torque. Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Is it safe to use a cheap charger on your iPhones?</title>
-<link>https://www.engadget.com/2335151/is-it-safe-use-cheap-chargers-iphones</link>
-<guid isPermaLink="false">006ef922f237ffe296181e253749fb625fccff147b5ac6b3da992dc6a43e8636</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 14:45:00 +0000</pubDate>
-<description>Your iPhone is a big investment, so the charger matters. Here is how to tell a smart bargain from a risky one before you spend a single dime.</description>
-<enclosure url="https://www.engadget.com/img/gallery/is-it-safe-to-use-a-cheap-charger-on-your-iphones/l-intro-1796321774.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/is-it-safe-to-use-a-cheap-charger-on-your-iphones/l-intro-1796321774.jpg" medium="image"/>
 </item>
 <item>
 <title>HashiCorp's keys to the kingdom allegedly nicked in GitHub raid</title>
@@ -554,17 +697,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Why you shouldn't delay your Windows updates (and what can happen if you do)</title>
-<link>https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates</link>
-<guid isPermaLink="false">093c674dd93525109b59113bca85a8988faa1a44eca1826218e1d1ff435be71d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 14:15:00 +0000</pubDate>
-<description>Should you delay Windows updates after a bad patch? Pausing briefly is okay, but skipping them leaves known exploits open and risks app and driver problems.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-you-shouldnt-delay-your-windows-updates-and-what-can-happen-if-you-do/l-intro-1796319621.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-you-shouldnt-delay-your-windows-updates-and-what-can-happen-if-you-do/l-intro-1796319621.jpg" medium="image"/>
-</item>
-<item>
 <title>Tech workers say AI means more work, more stress</title>
 <link>https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817</link>
 <guid isPermaLink="false">a72ebf1efde67f32f884ab53dd7c00eaeb11be9aafe73652cdb9abcca4a73695</guid>
@@ -574,17 +706,6 @@
 <description>Nearly eight in ten employed tech workers surveyed by Oakland-based TechEquity say AI has increased stress at work, while most report heavier workloads. The nonprofit , founded by Catherine Bracy, a former Obama campaign technology official and author, surveyed 373 tech workers with help from labor advocacy group What We Will . About half of whom said they're employed and about a third of whom said they've been laid off. In a report released on Monday, TechEquity documents how US-based tech workers say AI has affected them, drawing on survey responses and interviews with 30 respondents. "Our research…shows how AI adoption and use are transforming tech work in significant ways that receive less attention," the report says. "These include productivity pressures without the efficiency gains, increased stress at work, shortfalls in the social safety net, and the proliferation of AI throughout the hiring process – along with tech workers’ increased interest in organizing and their reactions to prominent policy ideas in response to AI." The survey suggests AI is widely adopted in the tech sector, with 64 percent of respondents saying it has significantly altered how work gets done at their workplace. More than half (54 percent) of employed workers said that their employer tracks their use of AI tools, something that's likely true of many other telemetry-enabled applications and any cloud-tethered tools. Some 59 percent of employed respondents said AI had increased their workload, with 17 percent saying AI had increased their workload dramatically. Seventy-one percent among the employed said AI had shortened project timelines. And 78 percent said AI had increased stress at work. In the report, a respondent identified as Lisa said, "We’re not automating the right things. We’re just replacing ourselves, which really sucks. I feel like every artist is losing their craft to AI right now, programmers included. It’s very sad. I feel… some days I’d say I’ve been lobotomized, because I don’t know if I would even be able to code anymore manually." About half (48 percent) of respondents said they believed their work was being used to train their replacement or that AI was displacing workers more generally, a sentiment that has some considering leaving the tech industry. Just over three-quarters (76 percent) of employed respondents expressed concern about the effect of AI on their job security. Those fears appear to be well-founded. Outplacement firm Challenger, Gray &amp; Christmas on Thursday issued a report [PDF] indicating that US-based employers announced 75,321 job cuts in November, an increase of 71 percent from October. Andy Challenger, the firm's chief revenue officer, said, "Two things are behind the increase: companies responding to economic conditions and companies reorganizing around automation and AI." And on Wednesday, a report from a Goldman Sachs analyst noted that the impact of AI on the labor market is starting to show . In August, similar signals s</description>
 <enclosure url="https://image.theregister.com/?imageId=5314821&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5314821&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>This is the easiest way to add a CarPlay screen to your motorcycle</title>
-<link>https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way</link>
-<guid isPermaLink="false">dc42ac531c9a3d2e1743740e80f764ef51aa79911fb9568c750ad6f10cea4284</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 13:45:00 +0000</pubDate>
-<description>Why should car drivers get all the benefits? This simple solution lets cyclists enjoy Apple CarPlay's features while keeping safety front and center.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-is-the-easiest-way-to-add-a-carplay-screen-to-your-motorcycle/l-intro-1796321174.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-is-the-easiest-way-to-add-a-carplay-screen-to-your-motorcycle/l-intro-1796321174.jpg" medium="image"/>
 </item>
 <item>
 <title>SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth</title>
@@ -607,17 +728,6 @@
 <description>How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/559_0_5031_4024/master/5031.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8b89e6d609dcc98cbe2f0487e11740b1" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/559_0_5031_4024/master/5031.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8b89e6d609dcc98cbe2f0487e11740b1" medium="image"/>
-</item>
-<item>
-<title>3 cool ways to customize your iPhone's lock screen in iOS 27</title>
-<link>https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27</link>
-<guid isPermaLink="false">07e5107f561e4e0c759016af5f5bc526742b0fa48009fd040a1d6a5d4a85f40e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 13:15:00 +0000</pubDate>
-<description>Apple's iPhone wallpaper options have quietly gotten a lot more interesting, and iOS 27 pushes them further, with most of the best ideas working in iOS 26 too.</description>
-<enclosure url="https://www.engadget.com/img/gallery/3-cool-ways-to-customize-your-iphones-lock-screen-in-ios-27/l-intro-1796302770.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/3-cool-ways-to-customize-your-iphones-lock-screen-in-ios-27/l-intro-1796302770.jpg" medium="image"/>
 </item>
 <item>
 <title>LG battery biz pulls plug on factories worldwide after cyberattack</title>
@@ -840,6 +950,17 @@
 <media:content url="https://i.guim.co.uk/img/media/2dbe4ba6be0b7cb69551f98b2f8cb8fb6fc102b0/0_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8957b7e10c2a051a4d71f7dd770c781a" medium="image"/>
 </item>
 <item>
+<title>‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy</title>
+<link>https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy</link>
+<guid isPermaLink="false">e137c1567fe946a3c6ff13814c68e81380e0141b8b01ce9f5fcc62b00599e6db</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 06 Dec 2026 08:00:50 +0000</pubDate>
+<description>Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=37cc33346e4351a8d2f5981729e22a45" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=37cc33346e4351a8d2f5981729e22a45" medium="image"/>
+</item>
+<item>
 <title>As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris</title>
 <link>https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence</link>
 <guid isPermaLink="false">aedcb89c0ee25b571a5f40e7baffd753816d9d4e3d2f554f6429ec1c042af418</guid>
@@ -868,7 +989,7 @@
 <source>The Guardian Technology</source>
 <category>technology</category>
 <pubDate>Sat, 05 Dec 2026 19:15:21 +0000</pubDate>
-<description>The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...</description>
+<description>The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they were speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3a99fc38cc46489464bf9ede12c7e7e" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3a99fc38cc46489464bf9ede12c7e7e" medium="image"/>
 </item>
@@ -1038,28 +1159,6 @@
 <media:content url="https://image.theregister.com/?imageId=5314790&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Robo-soldier startup imploding after co-founder firing, missed payrolls</title>
-<link>https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls</link>
-<guid isPermaLink="false">ba04b21d92e023972cb5d92b5bb92c43cf32d47e147258bdd608ca612ba8a2c7</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 20:37:49 +0000</pubDate>
-<description>A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields. Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025. LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Chrome will stop trusting popular HTTPS certificates in March</title>
-<link>https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march</link>
-<guid isPermaLink="false">1b0de8ff38e186a40d7a90783ffc7845bf77c10a1ff6f33a665d9ed2c1e3e088</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 20:09:20 +0000</pubDate>
-<description>Google is preparing to shake up online security. The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027. Any site still using HTTPS certificate chains that include P-256 CA after the cutoff will produce a full-page warning in Chrome to inform users of the risks. The actual risks are still murky, though. Google advises certification authorities using the P-256 standard to immediately begin work on issuing new keys. The company recommends moving to one that is compliant with the Commercial National Security Algorithm Suite (CNSA) 1.0 system. This will be a significant undertaking—it is estimated that 27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys. Google notes that it has contacted all issuers that rely on P-256 to ensure they are aware of the changes. Separately, Google is strongly urging website operators to move their own server keys away from ECDSA P-256. The company also suggests using a hybrid ML-KEM key agreement setup, which will protect the site's traffic from future attacks. As for the future of certificate chains, Google is still moving toward Merkle Tree Certificates (MTCs). It announced support for this more secure "tree head" model of trust in February . Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>83% of businesses delete data to cut costs – and most regret it, study shows</title>
 <link>https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study</link>
 <guid isPermaLink="false">5e82b3da0efaa3f6ba5a1efd2388ffd31fbff6e4c370e825e18873a70010fe47</guid>
@@ -1069,17 +1168,6 @@
 <description>Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report</title>
-<link>https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine</link>
-<guid isPermaLink="false">fa1108565fc03c8acc7ba6d5f54b845b2db25895856329187d6cc5bc49b33bbc</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 19:39:23 +0000</pubDate>
-<description>The Trump administration is actively pursuing ways to split the measles, mumps, and rubella (MMR) combination vaccine into individual shots for each of the three diseases—an idea pushed by President Trump that is based entirely on anti-vaccine misinformation and faces such significant obstacles that experts consider it nonsensical. According to reporting by Politico , which cited former administration officials granted anonymity, the Trump administration is in active discussions on how to obtain or manufacture the separate immunizations. To date, no such vaccines are available in the US, and no such vaccines have approval from the US Food and Drug Administration. Trump announced the idea during a press event in August. At the time, Trump made a slew of false statements about the MMR vaccine, calling the safe, effective combination shot "quite lethal" and comparing vaccine doses to "the size of a bottle of soda." (A dose of MMR vaccine is a tenth of a teaspoon, or 0.5 mL .) The event was to tout an executive order , which paradoxically calls for children to get fewer vaccines while also seeking to split the MMR vaccine into three shots. Children are recommended to get two doses of MMR, so the change would mean six shots given at six separate medical appointments, increasing the number of injections and medical appointments. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop</title>
@@ -1124,17 +1212,6 @@
 <description>Screenless fitness bands are more popular than ever – and they have a surprising new leader.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/image-20260527-112229-175.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/image-20260527-112229-175.jpg" medium="image"/>
-</item>
-<item>
-<title>Last-minute scramble to inject more AI policies into Burnham’s 10-year plan</title>
-<link>https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace</link>
-<guid isPermaLink="false">5519b25f94c18aed344b776c1398153ffb8fab20cb9b824af0f6518ac46bd505</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 17:12:59 +0000</pubDate>
-<description>Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a “tipping point” on AI safety and King Charles said we had “little time to lose”. Sources have told the Guardian that those close to the drafting process have been adding in last-minute changes to boost the government’s policies, particularly when it comes to building domestic AI capability in the UK. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7f67e341ce1bb7b6201da23d1ba0ec9a" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7f67e341ce1bb7b6201da23d1ba0ec9a" medium="image"/>
 </item>
 <item>
 <title>Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness</title>
@@ -1225,17 +1302,6 @@
 <media:content url="https://image.theregister.com/?imageId=153730&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’</title>
-<link>https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation</link>
-<guid isPermaLink="false">0fe5c81da22d2359201bc952bcc4759c669285f81984685526cad79e6be497fb</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 13:06:12 +0000</pubDate>
-<description>Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia’s CEO, despite open questions about whether he had given an alleged Chinese spy access to restricted technology. Congress has not passed a single piece of legislation to mitigate the risks of AI development by American firms. And even if it did, given Trump’s views, that legislation would be vetoed. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/38f6133c53114641c4f3fa139e9c506521994e15/1_0_2999_2400/master/2999.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbc820bc89eee73cfd3a2b0897d7a06d" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/38f6133c53114641c4f3fa139e9c506521994e15/1_0_2999_2400/master/2999.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbc820bc89eee73cfd3a2b0897d7a06d" medium="image"/>
-</item>
-<item>
 <title>Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4</title>
 <link>https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622</link>
 <guid isPermaLink="false">65ced02430bd0701ac691c4a731693ea7ecd801616959b7da0c016f0bb2502c7</guid>
@@ -1302,50 +1368,6 @@
 <media:content url="https://image.theregister.com/?imageId=5312388&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss</title>
-<link>https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463</link>
-<guid isPermaLink="false">9500de1b8d4de4d41b996b267592a14f2b95663ca9e1d01f736d3fe0f129b71c</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 08:45:00 +0000</pubDate>
-<description>A few voices of sanity have entered the encryption-is-broken, sky-is-falling chat. “There is no break of RSA,” former National Security Agency cyber boss Rob Joyce said on Thursday in a LinkedIn post, noting that “people are reading too much into the government advisories and listening to conjecture.” “Elliptic curve crypt is still solid,” Joyce continued. “Use modern key lengths. Avoid already deprecated crypt.” The real takeaways from the US and UK lead cybersecurity agencies' alerts are that “AI advancements are bringing Q-day, the day a practical quantum computer will threaten classical cryptography, closer,” according to Joyce. “Generally, people are woefully unprepared with a Q-day transition plan and need to implement the recommended actions.” On Wednesday, the US National Security Agency issued an alert urging national security system owners, operators, and vendors to take “immediate actions” toward adopting post-quantum cryptography . The NSA cited “recent discoveries” - but didn’t provide any specific details - from AI companies about security threats to current cryptographic systems, along with the decades-old threat of super-powerful quantum computers breaking public-key encryption. A day later, the UK National Cyber Security Centre confirmed that there is, in fact, a previously undisclosed discovery affecting today’s cryptography, but said there is " no immediate threat .” Also on Thursday, Ciaran Martin, who founded the UK’s NCSC and served as its first CEO, weighed in on all the AI and Q-day doomerism (cough: Matthew Prince ). “If Wall Street and the City of London genuinely thought that RSA or another key plank of cryptography was already secretly broken, there would have been a massive financial market impact,” Martin wrote on LinkedIn. “Please everyone – read the actual American and British government documents,” he added. “They’re important and useful and clear about what we have to do to protect our systems from advancing AI capabilities. Read them, not the commentary around them.” Not a 0day risk None of this should come as a surprise to anyone. Security researchers have lamented the hypothetical risk of Q-day for three decades now. More recently, Western governments began warning that state-sponsored hackers - including those working for China - don’t need to wait until Q-day when they can simply “ steal now, decrypt later ” once a cryptographically relevant quantum computer becomes available. In 2022, the White House issued a national security memorandum to address quantum computing and security , including ordering federal agencies to begin a multi-year process of migrating computer systems to quantum-resistant cryptography. Two years later, NIST released its first three finalized post-quantum cryptography (PQC) standards , and President Trump issued two more post-quantum directives in June 2025 and June 2026. The first directed the Department of Homeland Security to publish and maintain a list of product categories suppor</description>
-<enclosure url="https://image.theregister.com/?imageId=262682&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=262682&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Jensen Huang did not wear a leather jacket for his Senate roasting</title>
-<link>https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486</link>
-<guid isPermaLink="false">f22125660177f8b94468da78224eff53a98603d13d4c4e988c0e5adec473e34d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 08:01:00 +0000</pubDate>
-<description>For the genius whose brilliance made Nvidia one of the most valuable companies in the world, CEO Jensen Huang's memory was awfully fuzzy during almost three hours of testimony before the Senate Banking Committee on Thursday. In case you've been on an extended break with no internet connectivity, Huang resigned last month after news broke that he had engaged in multiple affairs with employees and business partners, including one who may have been a Chinese intelligence asset and whose company Megaspeed now faces allegations of GPU smuggling. Under apparent pressure from the Trump administration, the board reinstated Huang last week. He was out of the big chair for less than two weeks. The legislative branch of the US government wants to know why and if he broke any laws or caused national security problems. Dressed in a suit instead of his once-customary leather jacket, Huang faced an onslaught of questions from committee members. He often couldn't quite recall much about his dealings with Megaspeed or its former exec Alice Huang (no relation), the alleged Chinese spy with whom he'd engaged in an extramarital affair between late 2024 and late 2025. Or was it early 2026? When pressed about the relationship, Huang couldn't recall exactly when he broke things off. Huang's claimed ignorance didn't go over well with committee members, including Senator John Kennedy (R-LA), who ridiculed the executive's lack of judgment and awareness. "We have an attractive Chinese businesswoman, twenty years your junior, who's buying billions of dollars' worth of Nvidia chips and technology. Nvidia is making a 75 percent profit margin on those chips. She's using that technology to run a datacenter or datacenters whose main customers were ... listed as Chinese military companies by the Department of Defense," Kennedy stated. "On top of that, she wants to have sex with you. That didn't raise any red flags?" Apparently not. As Huang emphasized that he saw "no red flags" from Nvidia's work with Megaspeed, telling senators that he didn't believe Megaspeed was engaged in smuggling GPUs into China nor that Alice Huang was a spy. "We have done site visits, and we did investigations, and we have found no evidence that the concerns were substantiated," Huang said of Megaspeed. That's despite the fact that Nvidia's own general counsel, Tim Teter, placed the company on a no-ship list in 2025 after a US Commerce Department investigation. Teter did that after Nvidia conducted on-site inspections of Megaspeed's datacenters, which apparently did raise red flags. Asked when he became aware that Megaspeed may have been diverting chips to China, Huang told Senator Mike Rounds (R-SD) that he would be guessing, but it would have been around 2025 as investigations were taking place. Pressed on whether Nvidia made the Commerce Department aware of its investigation into Megaspeed and the no-ship order, Huang claimed ignorance. Likewise, when pressed about whether he discussed the decision wit</description>
-<enclosure url="https://image.theregister.com/?imageId=5314518&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314518&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Working in an actual chocolate factory smelled great, but made maintenance a dark and bitter chore</title>
-<link>https://www.theregister.com/on-prem/2026/12/04/working-in-an-actual-chocolate-factory-smelled-great-but-made-maintenance-a-dark-and-bitter-chore/5314186</link>
-<guid isPermaLink="false">d33313f35b26f448f152054b76931397a33a03a2ef07a2ba23b6d02ee6a73021</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 07:32:00 +0000</pubDate>
-<description>As northern hemisphere days shorten and cool, The Register hopes readers start their working days with something warm, tasty, and comforting – like a new installment of On Call , our weekly reader-contributed tale of tech support! This week, meet a reader we'll Regomize as "Joe," who told us his career kicked off at a suburban computer repair shop, which started sending him on service calls as his skills improved. Joe didn't mind this at all because it meant he didn't have to answer the phone or juggle multiple jobs. But it did have a downside because Joe somehow ended up doing the dirty work at the dustiest clients the repair shop serviced. "The first was a cocoa processing plant," Joe told On Call. "This facility took in cocoa beans from South America, cleaned, and then ground the beans into a fine powder for food usage." Cocoa powder is a wonderful substance that you can use to make all sorts of delicious chocolatey things. So we're calling this plant a chocolate factory. Joe found cocoa powder has other qualities too. "There really is no containing that cocoa powder," he wrote. "It literally gets everywhere, especially into PCs with fans. Opening up those computers always required some level of care so you wouldn't get the 'brown mist' all over yourself – it was much like printer toner." Once Joe got inside, he found "complete coverage." "All upward-facing PCB and chip faces would be completely obscured by the rich dark brown layer." Cleaning those machines wasn't easy or fun. "But the processing plant smelled amazing," Joe enthused. His boss also sent him to a port terminal that handled white kaolin clay powder, a substance used to make porcelain, toothpaste, and cosmetics – among other things. "The terminal had eight or ten massive concrete silos. The stuff was loaded onto bulk carrier ships via conveyor belt, then dropped down a chute into a huge holding space on the cargo ship." "You can imagine the white cloud that's created in the process," Joe wrote. "Powder coats everything at that site within half a mile of the dock." PCs at the port terminal were therefore completely white inside. "They tended to be clean aside from the white dust and really were quite striking but you did not want to be wearing a dark shirt or pants if you were going out there to work on PCs," Joe wrote. What kind of substances have you had to contend with inside hardware? Click here to share your story with On Call, so we can give readers a taste of your experience on a future Friday. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5314189&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314189&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Woolworths suspends loyalty program as 14 million members’ PII compromised</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540</link>
-<guid isPermaLink="false">f1879357e582f2ed531ee77078f943d5bf746398b9e27f1c70fa55d874f80996</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 07:03:00 +0000</pubDate>
-<description>Australian supermarket giant Woolworths has restricted access to its Everyday Rewards loyalty program after warning that 14 million members’ personally identifiable information was “compromised.” In a late Friday statement , the grocer revealed it “identified unauthorised access by cyber criminals to Woolworths Group’s customer database.” “As a precaution to protect customers’ data and their rewards points balances, access to the Everyday Rewards app and website has been restricted. The customer database has now been contained and will remain offline until investigations conclude.” Woolworths has commenced an investigation and at the time of writing hasn’t offered any information about the nature of the incident, other than to say “data that was accessed included first name and surname, date of birth, address, email, phone number and Everyday Rewards card number.” A crim can have a good try at identity fraud with that info. Thankfully, the attacker did not access credit card information, bank details, or passwords. Woolworths’ customers in New Zealand escaped unharmed. The chain advised “The number of impacted members and customers is being assessed,” suggesting the attackers may not have accessed the entire database. Woolworths partners with plenty of big corporates to make its loyalty scheme more attractive, so perhaps they’re enmeshed in this mess too. Many big Australian orgs have cyber-strife of their own as Australia has had its fair share of attacks on large entities, such as incidents at telco Optus , airline QANTAS , travel agent group Flight Centre , and public health insurance scheme Medicare . Australia’s government has also found itself under attack by rogue agents that OpenAI set in motion . The Land Down Under is far from alone in suffering cyberattacks. It is in rare company with its “ vision of becoming a world leader in cyber security by 2030.” Canberra adopted that vision after previously chasing a goal of “making Australia the most cyber secure nation in the world by 2030.” Woolworths has promised to update members ASAP. Many will hope to get the all clear sooner rather than later, so they can either use hard-earned points to splurge on seasonal goodies or use Christmas shopping to score more rewards. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=263064&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=263064&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>Trump seems more than willing to hand control to the Huang gang</title>
 <link>https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power</link>
 <guid isPermaLink="false">6cabbfded5faa5e72686d715506476d7539028c511865d45dd1afe6b897f9bf3</guid>
@@ -1355,17 +1377,6 @@
 <description>The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset. The simplest might be that Trump owns a bunch of Nvidia stock . But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligence in the United States. Huang is essential because his web of personal relationships anchors the entire AI ecosystem. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0c852aa91f8329763f322cd589514b2d" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0c852aa91f8329763f322cd589514b2d" medium="image"/>
-</item>
-<item>
-<title>Network operator RETN sues US government, alleging ban relies on &lt;span class="font-weight-bold m-font-weight-bold"&gt;REDACTED&lt;/span&gt; and big mistakes</title>
-<link>https://www.theregister.com/networks/2026/12/04/network-operator-retn-sues-us-government-alleging-ban-relies-on-redacted-and-big-mistakes/5314532</link>
-<guid isPermaLink="false">6a04955a78814b998d045c69dd352e2eb884eb06d753117ced32aea7a5ffedfa</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 06:05:24 +0000</pubDate>
-<description>UK network operator RETN has sued the US government in the hope of reversing the order that requires it to stop serving US customers, and controversially also requires other carriers to effectively cut RETN off from much of the internet. Just before midnight on Thursday, Washington time, RETN CEO Tony O’Sullivan used his LinkedIn account to announce the lawsuit and argue it’s worth fighting because “This is an unprecedented move which seeks to change internet routing and interconnection, whether through the legal impact of the order, or the chilling deterrent effect it has on legal interconnection across the world.” O’Sullivan’s view is not hyperbole, because the order from the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) requires all US carriers and internet exchanges not to touch traffic from RETN, or provide border gateway protocol routing. The second requirement is akin to wiping RETN’s networks off maps of the internet – the antithesis of open internetworking and probably a chore for every network operator, anywhere, which could conceivably play a part in sending traffic from RETN’s networks to the USA. Former RIPE NCC board member Remco van Mook found five ways the US order leaves other network operators exposed, legally or in terms of new technical challenges. His fifth challenge is “nobody speaks for the global routing table.” “In March 2022, days after the invasion of Ukraine, the RIPE NCC Executive Board, of which I was a member, resolved that the means to communicate ‘should not be affected by domestic political disputes, international conflicts or war’”, he wrote. “The RIPE NCC has a board to say that. Routing has none. We used to think this was a good idea.” RETN’s filing [PDF] includes several redactions, such as in a section that contends the ban “rests on a single unsupported allegation…” followed by about two lines of obscured text that lift before the text continues with “But the Government’s own findings belie that assertion.” There’s plenty of that in the filing. RETN clearly thinks BIS has conceded that its reasons for the ban are false but made its orders anyway. “A government agency may not prohibit services that its own findings show the company does not provide—and here, BIS’s prohibitions lack any rational connection to the facts BIS found,” RETN claims. The filing also contains mentions of BIS using classified intelligence to justify its bans. RETN alleges BIS relied on unclassified intelligence, too. The carrier bemoans the fact it’s not been allowed to view the relevant documents and therefore has not had the chance to rebut it. The carrier also says BIS “arbitrarily rejected” proposed mitigations, using “reasoning that would defeat any mitigation proposal from any company.” “BIS failed to consider an important aspect of the problem and the obvious alternatives to a complete prohibition, which is the hallmark of arbitrary and capricious decision-making,” RETN argues. RETN’s O’Sullivan wants a pr</description>
-<enclosure url="https://image.theregister.com/?imageId=258630&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=258630&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>The GTA VI infinite money glitch is real – but likely not for long</title>
@@ -1630,17 +1641,6 @@
 <description>Redesigned flagship laptop has a fantastic display, killer performance and the first touchscreen on a Mac, but comes with a serious price tag Apple’s MacBook Pro has been redesigned for the first time in five years, getting slightly slimmer, significantly lighter and adding a fantastic new OLED display with the first touchscreen on a Mac. The new MacBook Pro with PROLED XDR display comes in two sizes, 14in and 16in, but rather than replacing the standard MacBook Pro they sit alongside them as an even more expensive option. The OLED machines start at £2,899 (€3,299/$2,899/A$4,599) – a £400 or equivalent upgrade on the matching spec LCD models – serious prices for serious work machines, not helped by significant cost increases driven by RAMageddon . Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/abd5c56938865bdcf057db1f7ad7940c8a0e34c2/1203_642_4461_3570/master/4461.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa0737540c4cb8cf0a992abd945c7d34" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/abd5c56938865bdcf057db1f7ad7940c8a0e34c2/1203_642_4461_3570/master/4461.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa0737540c4cb8cf0a992abd945c7d34" medium="image"/>
-</item>
-<item>
-<title>Apple iPad mini A20 Pro review: the best small tablet but with a big price</title>
-<link>https://www.theguardian.com/technology/2026/nov/05/apple-ipad-mini-a20-pro-review-best-small-tablet-but-big-price</link>
-<guid isPermaLink="false">baba656d6de419fc88c465ef147f8ce0bab6bbbcb557fae8d94045bdc09a5cfe</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 05 Nov 2026 07:00:56 +0000</pubDate>
-<description>All-round upgrades fit a bigger OLED screen in a smaller and lighter body with water resistance for first time The new iPad mini takes Apple’s fan-favourite tiny tablet and upgrades just about everything about it, including giving it a new OLED screen, serious performance, speakers embedded into the display and even water resistance, all with a big new price tag. The eighth-generation iPad mini costs from £699 (€749/$699/A$1,099), which is £200 or equivalent more than the original price of its predecessor as RAMageddon continues to bite . That makes it uncomfortably expensive, costing £270 more than the base model iPad (A16) and only £50 cheaper than the bigger 11in iPad Air M4 . Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/5ec31b6af5ac25cb3ca30fc242468ebfd4875bb8/1103_446_4806_3846/master/4806.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=df6e347e18aa651164611bfb27c4b448" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/5ec31b6af5ac25cb3ca30fc242468ebfd4875bb8/1103_446_4806_3846/master/4806.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=df6e347e18aa651164611bfb27c4b448" medium="image"/>
 </item>
 <item>
 <title>Googlebook review: Google’s new laptops are woefully underbaked</title>

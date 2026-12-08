@@ -4,6 +4,116 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Can Bitcoin ETFs meet redemptions during a quantum upgrade?</title>
+<link>https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade</link>
+<guid isPermaLink="false">78cd6ec7bbc78418abb46f1f36e13fc32147491cc33198e9d25197d14715e5f3</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 08 Dec 2026 05:57:10 +0000</pubDate>
+<description>BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography</title>
+<link>https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography</link>
+<guid isPermaLink="false">7e172112217db050ebea7d403976ab3361a79d2dc20019c453468aac5cf3e130</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 08 Dec 2026 04:57:35 +0000</pubDate>
+<description>The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg" medium="image"/>
+</item>
+<item>
+<title>Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap</title>
+<link>https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap</link>
+<guid isPermaLink="false">b1c3e8b92901dd5a26ec8fdc9baf4f4921e61d5fff868498bb9c03d676abdcea</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 08 Dec 2026 03:22:43 +0000</pubDate>
+<description>Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" medium="image"/>
+</item>
+<item>
+<title>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</title>
+<link>https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning</link>
+<guid isPermaLink="false">1a1fba7e4285d9fd04cd3a650d558dfae26a5ce0f5cd4ea45683f9116cf6009f</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 08 Dec 2026 00:57:41 +0000</pubDate>
+<description>Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" medium="image"/>
+</item>
+<item>
+<title>Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot</title>
+<link>https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot</link>
+<guid isPermaLink="false">0be50ed3b2492331a8c872a405dd8b7abb964575dec0002fb399223d97087f83</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 23:30:08 +0000</pubDate>
+<description>▶ Bitcoin Magazine Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot Former Fed insider Danielle DiMartino Booth says the most important headline for Fed policymakers right now is that “it looks like the credit markets are freezing.” When the biggest bank in the country gets stuck with a hung loan this size, she says, the banks eat the loss and lending standards tighten everywhere else. Her rule for reading the Fed: “Credit leads stocks.” Grab 1 of only 333 The Genesis Book 3rd Anniversary Edition packages now https://store.bitcoinmagazine.com/pages/the-genesis-book-3rd-anniversary Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 The U.S. Unexpectedly Loses 6,000 Jobs 01:08 Record Black Friday Spending Hides a Stretched Consumer 02:21 Buy Now, Pay Later Debt Still Being Paid Off 03:02 Cooling Inflation and a 2019-Style Fed Reversal 04:16 Kevin Warsh Is Getting Harder for Markets to Read 05:56 Freezing Credit Markets and the $5.3 Billion Hung Loan 07:31 Credit Leads Stocks: Echoes of 2000 08:42 States Pause New Data Center Permits 09:37 What a Data Center Slowdown Means for Valuations 11:19 Quantum Security: Big Banks vs. Smaller Companies 12:19 The Fed’s Role as Lender of Last Resort 13:26 Stay Defensive and Keep Dry Powder DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
+<enclosure url="https://img.youtube.com/vi/jnNEFqoOw84/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/jnNEFqoOw84/hqdefault.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens</title>
+<link>https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc</link>
+<guid isPermaLink="false">03f713ba4f992332b9f4d26964e163a3283c46ffcd980437f6debf788f0b1539</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 22:31:03 +0000</pubDate>
+<description>An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Satoshi’s Fortune &amp; Bitcoin’s Post-Quantum Debate</title>
+<link>https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate</link>
+<guid isPermaLink="false">df9e1c304f0f52099c30c4c8616dae2925b13a6d178b300d879eba827ae602f3</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 22:30:35 +0000</pubDate>
+<description>▶ Bitcoin Magazine Satoshi’s Fortune &amp; Bitcoin’s Post-Quantum Debate About 1.1 million Bitcoin believed to belong to Satoshi Nakamoto sit in addresses with exposed public keys, and AI and quantum computing are raising concerns that those keys could one day be cracked. Bitcoin developers are working on a new quantum-resistant address type, but holders have to move their own coins. That leaves three hard choices: leave Satoshi’s coins alone, freeze them, or slow them down with a proposal called Hourglass. Bitkey: Download Bitkey today and use our promo code BMTV to get 10% off the second-generation Bitkey at https://bitkey.world/BMTV . This episode is sponsored by Bitkey. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Satoshi’s Coins at the Center of a Bitcoin Security Debate 01:34 Three Options: Leave Them, Freeze Them or Hourglass 02:09 Jack Mallers and Lyn Alden Make the Case Against a Freeze 03:14 Why Everyone Agreed to Fix Signatures First 05:23 Why a Freeze May Never Reach Social Consensus 06:02 Jameson Lopp’s Five-Year Phase-Out Proposal 08:00 Nic Carter, Matt Cole and the Salvage Idea 10:19 Michael Saylor’s Three Stages 11:24 New Philosophical and Legal Territory for Bitcoiners 13:18 Property Rights as the Umbrella Argument 14:50 BlackRock, Coinbase and Fidelity Back the Post-Quantum Push DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Satoshi’s Fortune &amp; Bitcoin’s Post-Quantum Debate first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
+<enclosure url="https://img.youtube.com/vi/TTMhTDakkDY/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/TTMhTDakkDY/hqdefault.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin treasury firms split on strategy amid market downturn</title>
+<link>https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn</link>
+<guid isPermaLink="false">e84de366d97076690fee912f42773bc183f41ed972ed7e50cbfa55feaaf3fac6</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 22:18:21 +0000</pubDate>
+<description>Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" medium="image"/>
+</item>
+<item>
+<title>Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg</title>
+<link>https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair</link>
+<guid isPermaLink="false">a2f4565da83bd2167cdbd8216621160896b5e12c6c4c9359275a0d81669586c5</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 22:05:31 +0000</pubDate>
+<description>The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" medium="image"/>
+</item>
+<item>
 <title>Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy</title>
 <link>https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting</link>
 <guid isPermaLink="false">ba2bd3c625935bf7d3b1d916e0cc6b3f82515cf25b8fa459e0e8f9e48ceb6131</guid>
@@ -13,6 +123,17 @@
 <description>A researcher found Hisense's smart TVs quietly send a "fingerprint" of whatever's on screen—including your PS5 games and streaming—to an ad firm, and the usual privacy toggle doesn't turn it off.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/10/Cozy-Living-Room-TV-Interface-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/10/Cozy-Living-Room-TV-Interface-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff</title>
+<link>https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff</link>
+<guid isPermaLink="false">4dfb5f6fae8bbfadfaa7b63a7ee8ecb61a85436ac444e5af5252f6e031ad4b68</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 21:30:23 +0000</pubDate>
+<description>▶ Bitcoin Magazine Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff After Bitcoin’s biggest liquidation on record, Peter Tchir of Academy Securities says digital asset treasury companies are “a bit of a problem” because they’re leveraged to the trade. He says STRC below 90 is “a trigger for selling,” and it’s hovering right around that level. Until that clears, he doesn’t see RIAs or family wealth managers rushing into . SALT Lending: Don’t sell your Bitcoin. Borrow against it. BMTV viewers borrow from 6.99% APR, a half point below SALT’s standard 7.49%. No credit check, no origination fees, no prepayment fees. The original Bitcoin-backed lender, lending against BTC since 2016. GET YOUR BMTV OFFER: https://saltlending.com/bmtv/?utm_source=bmtv&amp;utm_medium=youtube&amp;utm_campaign=bmtv_offer SALT is the official Liquidity Sponsor of BMTV. SALT loans are originated by SALT Lending LLC (f/k/a SALT Master Fund II, LLC), NMLS 1711910. Borrowing against collateral involves risk. Not available in all jurisdictions. Digital currency is not legal tender and is not FDIC or SIPC insured. Terms: https://saltlending.com/terms-of-use/ Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 00:00 Bitcoin’s Record Liquidation and a Slow Recovery 00:47 Treasury Companies and STRC’s Sell Trigger 01:39 Why Bitcoin Needs a New Narrative 02:11 Post-Quantum Signatures and the Cryptography Problem 03:09 The NSA’s Proposed AI Rules 04:25 The AI Arms Race With China 06:26 AI at Scale: Passwords and the Race to Patch 07:27 The Fed Decision and the Tail Risks Driving Markets 08:04 Why a Fed Hike Would Be a Policy Mistake 08:59 Credit Spreads, Oracle CDS and Credit ETFs 11:41 10-Year Yields Above 5% and the Yield Curve 13:36 What a Dovish Fed Pivot Means for Bitcoin DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
+<enclosure url="https://img.youtube.com/vi/C-56CqKySNE/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/C-56CqKySNE/hqdefault.jpg" medium="image"/>
 </item>
 <item>
 <title>Bitcoin regains ground as investors weigh quantum risks, Fed decision</title>
@@ -224,6 +345,17 @@
 <media:content url="https://imgproxy.divecdn.com/ttG5XL8Rbst-eAeJtIAuv06uHNHtBst5BqzNULFM_L4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTUyMzEwNDRfS2FsVjJHcS5qcGc=.webp" medium="image"/>
 </item>
 <item>
+<title>Unbanked households dip to 4.1%, FDIC finds</title>
+<link>https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580</link>
+<guid isPermaLink="false">d96b1e9a739206395111d7651630c362f8b675775bf8d57ac41e5c12bb47f7f1</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Mon, 07 Dec 2026 17:14:54 +0000</pubDate>
+<description>Use of fintech apps and prepaid cards has increased, the agency noted in its biennial survey. But the previously used “underbanked” category is absent, as is any breakdown by race or ethnicity.</description>
+<enclosure url="https://imgproxy.divecdn.com/hEN1DGVIHl2J8BI0FWdl2FBWcmXq2yuqIaIo_2CN1rk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9GRElDLmpwZw==.webp" type="image/jpeg"/>
+<media:content url="https://imgproxy.divecdn.com/hEN1DGVIHl2J8BI0FWdl2FBWcmXq2yuqIaIo_2CN1rk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9GRElDLmpwZw==.webp" medium="image"/>
+</item>
+<item>
 <title>Want to Strike an Investor’s Fancy? Stop Making These Marketing Mistakes.</title>
 <link>https://www.entrepreneur.com/building-a-business/marketing/want-to-strike-an-investors-fancy-stop-making-these-marketing-mistakes</link>
 <guid isPermaLink="false">1f2e8b11f1457ff979ba3afdefffda1a4228ade065e49b4a63cacb071b81f8cd</guid>
@@ -378,39 +510,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/nsa-decrypt-style-02-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan</title>
-<link>https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400</link>
-<guid isPermaLink="false">707bdf92582d31a220efa4cd74e1720b3e3c230242d7738e1eabdaa121a406e3</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 14:30:00 +0000</pubDate>
-<description>Bitcoin Magazine Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan The Smarter Web Company (SWC), the London-listed bitcoin treasury firm, sold 805 BTC for £27.5 million to repay its Coinbase credit facility in full, the company said Monday. The sale cuts its holdings by about 28% to 2,100 BTC. The coins went at an average of £34,184, or about $44,400, per bitcoin, near the bottom of a week in which the price fell toward $42,000 on Friday evening. That is about a third of the company’s net average purchase price of £99,270 per coin. Smarter Web said it holds more than £8 million ($10.4 million) in cash after the repayment. The Coinbase loan was secured against the company’s bitcoin. Smarter Web said the facility could only have forced a sale of the collateral with bitcoin near $15,000, a level it called “unlikely to be reached,” but the board chose to remove the risk anyway. Why the board sold The company cited three reasons for paying off a loan that was nowhere near its liquidation point: rising market volatility, the prospect of further selling, and weaker capital flows from both institutional and retail investors. Each of those showed up last week. Bitcoin crashed 15% on Dec. 3 after U.S. security agencies urged a fast move to post-quantum cryptography, then broke below $50,000 on Friday for the first time since 2024. Spot bitcoin ETFs shed $1.8 billion over the week, the second-largest outflow on record. “There is an important distinction between having conviction in an asset over the long term and exposing the Company to financial risks arising from its price movements over the short term,” CEO Andrew Webley said in the statement. “Sometimes that means accepting a reduction in the number of bitcoin we hold today to put the Company in a stronger position for tomorrow.” The sale locks in a steep loss. Across its history, Smarter Web has made £244.73 million in gross bitcoin purchases against £36.26 million in gross sales, for net purchases of £208.47 million. At $44,400 per coin, its remaining 2,100 BTC are worth about $93 million, or about a third of the $270 million or so it has spent on a net basis. Second sale to clear debt this year This is the second time Smarter Web has sold bitcoin to retire a borrowing. In July it sold 177.89 BTC at $65,762 to repay an $11.7 million convertible held by TOBAM ahead of schedule, a move it framed as choosing a cleaner balance sheet over issuing 7.7 million new shares. It held 2,700 BTC after that sale and had rebuilt to about 2,905 before Monday. The company said it now intends to grow its treasury through its ordinary shares and its preferred shares, which trade under the ticker MORE, rather than debt. Preferred stock will become its “principal source of permanent capital” for buying bitcoin, subject to market conditions, and the company set a long-term target of 35% “amplification,” or leverage on its bitcoin position, funded through preferred issuance. The structure echoes Strategy’s sh</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/02/Bitcoin-Treasury-The-Smarter-Web-Company-Listed-on-London-Stock-Exchange.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/02/Bitcoin-Treasury-The-Smarter-Web-Company-Listed-on-London-Stock-Exchange.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 14:10:09 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
-</item>
-<item>
-<title>Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot</title>
-<link>https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin</link>
-<guid isPermaLink="false">57c069f8c3749aee8e6f74793bd5be7ba208f959b00b9a1620f4104386faedd6</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 13:55:00 +0000</pubDate>
-<description>Bitcoin Magazine Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot Strive (ASST) bought 90 bitcoin during the week of Nov. 28 to Dec. 6 and followed it with a $30 million purchase of 667.85 BTC at $44,920 per coin after Friday’s crash, the company said in a Form 8-K filed Monday. Once the second trade settles on Dec. 7, Strive will hold 44,210.2 BTC, and it said the total makes it the second-largest public company holder of bitcoin in the world. The 90 coins bought during the reporting week came at an average of $51,050, including fees, and lifted holdings to 43,542 BTC as of Dec. 4. The larger buy came after the market closed for the week, as bitcoin fell toward $42,000 in a Friday evening liquidation cascade. The $44,920 average is the lowest price Strive has paid in any purchase it has disclosed since it began buying bitcoin in 2025. The filing came the same morning Strategy reported buying 500 BTC at $48,270, the smallest weekly purchase by the largest corporate holder since it resumed buying in November. Inside the filing Strive ended the week with $454.2 million in cash and cash equivalents, down $7.6 million from Nov. 27. It also holds 505,000 shares of Strategy’s STRC perpetual preferred, a position whose fair value fell $6 million to $44 million as the preferred traded below its $100 par. Strategy spent $292.7 million buying back STRC during the same week. Stock sales were small. Strive sold 2,421,749 Class A shares through its at-the-market program for about $2.4 million in gross proceeds and 4,066 shares of its 15% SATS preferred for $369,000. It sold no SATA preferred. Class A shares outstanding rose by 1.17 million while Class B shares fell by 1.02 million, which points to conversions by insiders rather than new issuance. Effective common shares rose by 157,300 to 127.85 million. The filing does not say how the $30 million post-week purchase was funded. With $454 million in cash on hand and little new stock sold, the company appears to have drawn on its balance sheet. Strive carries no debt, and CEO Matt Cole has said bitcoin could “go to a penny” and the company would survive because of that. A three-way race for second place The No. 2 spot has changed hands twice in four days. Twenty One Capital (XXI) passed Metaplanet on Friday with a $5 million buy that took its holdings to about 44,035 BTC, after Metaplanet said it may sell up to 15% of its roughly 44,000 coins and dropped its target of 100,000 BTC by year-end. Strive’s 44,210.2 BTC now edges past both, according to bitcointreasuries.net , though the margin over XXI is less than 200 coins and XXI said it plans to keep buying. Cole has made second place an explicit goal. After a $10 million purchase in November, he said the company aimed to become the second-largest corporate holder by the end of the year. Strive reached that position with three weeks to spare. The purchase also cuts against what Cole said a week ago. On Dec. 1 he wrote that, on th</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Holds-19864-BTC-With-No-New-Purchases-Last-Week-Balance-Sheet-Hits-141.7M-Cash-.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Holds-19864-BTC-With-No-New-Purchases-Last-Week-Balance-Sheet-Hits-141.7M-Cash-.jpg" medium="image"/>
-</item>
-<item>
 <title>Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'</title>
 <link>https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat</link>
 <guid isPermaLink="false">9e55806377f50486c660dbafb8c07236bebfab415dd2744ac97aca1ff7388e6f</guid>
@@ -431,17 +530,6 @@
 <description>The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" medium="image"/>
-</item>
-<item>
-<title>Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC</title>
-<link>https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270</link>
-<guid isPermaLink="false">6bb381a3795b93452740312a5abfdf379f2bb5dfcd49e95fc8e601572fd7ec2b</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 13:36:39 +0000</pubDate>
-<description>Bitcoin Magazine Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC Strategy (MSTR) bought 500 bitcoin for $24.1 million between Nov. 30 and Dec. 6, its smallest weekly purchase since the company resumed buying in November, while it spent $292.7 million to repurchase shares of its STRC perpetual preferred stock, according to a Form 8-K filed Monday. The purchase came at an average price of $48,270 per coin, the lowest entry price Strategy has reported since 2024, and lifts the company’s holdings to 853,000 BTC. Those coins were acquired for $64.32 billion at an average of $75,409 per bitcoin. The company also reported $4.5 billion in USD assets, split between a $3.70 billion USD reserve and $813.5 million in cash. “Strategy has acquired 500 $BTC and repurchased $293M of $STRC,” Executive Chairman Michael Saylor wrote on X. In a second post he said the week’s activity raised the company’s Net Reserve by $330 million and its Net BPS by 289 sats per share, and that “STRC’s BTC Credit tightened by 6 bps to 115 bps assuming 10% BTC ARR and 40% BTC Vol.” At the time of writing, the bitcoin price is near $48,000, after a week that took it from above $61,000 to below $41,000. A week spent buying back STRC instead of bitcoin Strategy sold 4,371,371 MSTR shares for $319.7 million in net proceeds under its at-the-market program during the week. More than 90% of that money went to buy back 3,033,157 STRC shares, with $24.1 million spent on bitcoin and $2.9 million added to the USD reserve. The company also paid $17.2 million in dividends from the reserve. The split marks a shift from the prior week, when Strategy added 1,195 BTC and repurchased $227 million of STRC. It leaves the company with $17.57 billion of remaining MSTR ATM capacity, $600.6 million of authorization to buy back its digital credit securities and a separate $1.0 billion common stock buyback authorization. The filing covers one of the worst weeks in bitcoin’s history. The price rebounded above $61,000 on Dec. 1 after MSCI removed Strategy from its USA Index without the forced selling some analysts expected. Two days later it crashed 15% after the NSA told national security system operators to move to post-quantum cryptography, and eight tech companies backed the call. It fell below $50,000 on Friday afternoon, then a liquidation cascade sent it toward $42,000 in under an hour that evening. Bitcoin rebounded above $47,000 on Saturday. MSTR closed Friday at $64.40, down 9.2% on the day and about 20% on the week, its first close below $70 since February 2024. The stock hit a fresh low alongside Strive and bitcoin miners as an AI selloff spread to crypto equities. What Saylor’s metrics say STRC is Strategy’s variable-rate perpetual preferred, which pays a monthly dividend the company adjusts to hold the stock near its $100 par. It reached $100 in November for the first time since its July launch. Buying STRC back below par retires a dividend obligation at a discount, which is why</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/03/Strategy-MSTR-is-About-to-Have-More-Bitcoin-Than-BlackRocks-IBIT-.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/03/Strategy-MSTR-is-About-to-Have-More-Bitcoin-Than-BlackRocks-IBIT-.jpg" medium="image"/>
 </item>
 <item>
 <title>Strategy buys 500 Bitcoin despite $24B in unrealized losses</title>
@@ -730,28 +818,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report</title>
-<link>https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report</link>
-<guid isPermaLink="false">2796ee4a15965d382d708b5623dd754a9622b05388d0101fa8e2def3f07fda8c</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Sat, 05 Dec 2026 07:46:00 +0000</pubDate>
-<description>The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg" medium="image"/>
-</item>
-<item>
-<title>Why Metaplanet might sell Bitcoin to buy back its stock</title>
-<link>https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock</link>
-<guid isPermaLink="false">f3df14fb263275785868768fe18cb7829fdb90010799863045b6c7c6ab193383</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 22:46:06 +0000</pubDate>
-<description>Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg" medium="image"/>
-</item>
-<item>
 <title>Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels</title>
 <link>https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation</link>
 <guid isPermaLink="false">fb8210f3a1d6653c514cd17b9180debd8ee1c2ab8799b9d885fe0e3bde969671</guid>
@@ -763,28 +829,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/trump-decrypt-style-01-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution</title>
-<link>https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution</link>
-<guid isPermaLink="false">6916e926327080827d50c9647f216d29a9d85d9a9cbf59e40323e0bee93c3f6c</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 21:48:33 +0000</pubDate>
-<description>The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png" medium="image"/>
-</item>
-<item>
-<title>Binance warns Chrome flaw could expose Android users’ saved passwords</title>
-<link>https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords</link>
-<guid isPermaLink="false">1976a8ce8b7dc72285e9fbe6394b3cb59177d99f1ceacb876bd16998d75983b2</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 21:18:52 +0000</pubDate>
-<description>Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png" medium="image"/>
-</item>
-<item>
 <title>CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule</title>
 <link>https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule</link>
 <guid isPermaLink="false">b25c2285158d875e327ef6c78fefc16886e8aac6cf0ed820db9cdf48704b7541</guid>
@@ -794,28 +838,6 @@
 <description>The final rule greenlights bets on game outcomes, scores and season stats as "unlikely" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-nfl-football-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-nfl-football-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec</title>
-<link>https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec</link>
-<guid isPermaLink="false">82551b5f095147f6563f7cf5a9aa1a26317180b207d55f2fe32570731626ceaf</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 20:39:45 +0000</pubDate>
-<description>Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin exchange inflows reach highest level since FTX collapse</title>
-<link>https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses</link>
-<guid isPermaLink="false">133592fd20012970c0c617cf12d23a17950397d0db692fef42f4ddbf25d4ff76</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 04 Dec 2026 20:15:03 +0000</pubDate>
-<description>Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg" medium="image"/>
 </item>
 <item>
 <title>Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes</title>
@@ -994,17 +1016,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>What Is Lattice-Based Cryptography? Inside Post-Quantum Security</title>
-<link>https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security</link>
-<guid isPermaLink="false">63ee0f0620b9400a6632d128bb37d566492eb0a6ba63bd1ce46b5f71f5542558</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 18:36:02 +0000</pubDate>
-<description>Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png" medium="image"/>
-</item>
-<item>
 <title>Warren wants OCC, FDIC, Fed to answer for Indiana bank failure</title>
 <link>https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303</link>
 <guid isPermaLink="false">8fb4c2e905305764cffd5ca78e94148f4e32911a1eb71206a39eb2111d4b6f74</guid>
@@ -1025,16 +1036,5 @@
 <description>The service member-focused bank aims to open four to five branches a year on military bases “for the foreseeable future,” an executive said.</description>
 <enclosure url="https://imgproxy.divecdn.com/T6WdFRVlPGwsiQfPsA1LCRpE5LbcyxRrs4T709hoM_E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9IT18tX0dsYXNzX0Rvb3JfRWFnbGUuanBn.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/T6WdFRVlPGwsiQfPsA1LCRpE5LbcyxRrs4T709hoM_E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9IT18tX0dsYXNzX0Rvb3JfRWFnbGUuanBn.webp" medium="image"/>
-</item>
-<item>
-<title>BCB Bancorp to exit cannabis business</title>
-<link>https://www.bankingdive.com/news/bcb-bancorp-exit-cannabis-business/876248</link>
-<guid isPermaLink="false">287538344fb34309b0ca8b9e5132bede0b9d247deffcbe15e1bf03956df828a6</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Thu, 03 Dec 2026 13:59:44 +0000</pubDate>
-<description>The New Jersey-based lender spent 12 years banking cannabis, but CEO Thomas O’Brien said it was “never able to achieve the scale needed” to make the segment “a core part” of the bank’s operation.</description>
-<enclosure url="https://imgproxy.divecdn.com/s8MVAcvgDC05xThymy1ILpM2PMRUBHOU-PbHZT-FJoU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yR2V0dHlJbWFnZXMtMTgxODQ4NzQ5MS5qcGc=.webp" type="image/jpeg"/>
-<media:content url="https://imgproxy.divecdn.com/s8MVAcvgDC05xThymy1ILpM2PMRUBHOU-PbHZT-FJoU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yR2V0dHlJbWFnZXMtMTgxODQ4NzQ5MS5qcGc=.webp" medium="image"/>
 </item>
 </channel></rss>
