@@ -4,35 +4,343 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>LIVE: Deadly shooting at Milwaukee Islamic center, mayor says</title>
+<title>Over 700 hundred injured after huge blast reported at explosives factory in Serbia</title>
+<link>https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932</link>
+<guid isPermaLink="false">29827a4c79ffb83acb5b84fae73c8a5c18fe6ddbb4f02cf4ee483383b2f1547b</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 11:00:17 +0000</pubDate>
+<description>An enormous explosion has been reported at an explosives factory some 18 miles southwest of the Serbian capital city of Belgrade.</description>
+<enclosure url="https://s.abcnews.com/images/International/serbia-explosion_1797067054028_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/International/serbia-explosion_1797067054028_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Women drivers love these autorickshaws. So does Prince William's Earthshot Prize</title>
+<link>https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws</link>
+<guid isPermaLink="false">9fc9160fae33ade0078a78530a2bac4ade40ff6cb45ec8523eebb1936bf2319d</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+<description>The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors. (Image credit: Andrew Parsons)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1366+0+0/resize/2048x1366!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1366+0+0/resize/2048x1366!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg" medium="image"/>
+</item>
+<item>
+<title>When people with eating disorders turn to AI chatbots, 'sick choices' can happen</title>
+<link>https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude</link>
+<guid isPermaLink="false">a72beea6482e1a861bc294324a9cea3d7bfb838d17de8a37627486cb3fb6e4ed</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+<description>A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits. (Image credit: Meredith Rizzo for NPR)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2625+0+0/resize/3500x2625!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2625+0+0/resize/3500x2625!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg" medium="image"/>
+</item>
+<item>
+<title>Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile</title>
+<link>https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile</link>
+<guid isPermaLink="false">513aefb7991979b21cd1ce9be125f3a5ec2a5952c4015da0220aa889f0981d5c</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:48:44 +0000</pubDate>
+<description>Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile, without facing arrest. His return follows last month's Spanish Supreme Court ruling that granted Puigdemont amnesty and shelved criminal charges against him.</description>
+<enclosure url="https://s.france24.com/media/display/5a7ce9ec-f60e-11f1-aaa6-efe0e62d6892/w:1024/p:16x9/AP26346270943161.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/5a7ce9ec-f60e-11f1-aaa6-efe0e62d6892/w:1024/p:16x9/AP26346270943161.jpg" medium="image"/>
+</item>
+<item>
+<title>Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile</title>
+<link>https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile</link>
+<guid isPermaLink="false">2e028370250d11b97b845811c6a0d08cbc45b6b8884c3f72346689e25c66a19e</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:27:35 +0000</pubDate>
+<description>Former Catalan leader Carles Puigdemont has returned to Barcelona, nearly a decade after fleeing Spain following the failed 2017 independence bid. He moved to Belgium to avoid arrest on rebellion charges, but an amnesty law has now paved the way for his return. Puigdemont is hoping to revive the push for Catalan independence, as his right-wing rivals prepare for a possible return to power in Madrid. Sarah Morris reports.</description>
+<enclosure url="https://s.france24.com/media/display/f05d2ece-f60c-11f1-920d-af8654021c81/w:1024/p:16x9/EN-20261212-101234-101352-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/f05d2ece-f60c-11f1-920d-af8654021c81/w:1024/p:16x9/EN-20261212-101234-101352-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>EU agrees 22nd sanctions package against Russia, targeting athletes and shipping</title>
+<link>https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping</link>
+<guid isPermaLink="false">6175a370a3f3eef96cd0cab4356874a6d6a99c2db5357cc6bdc4e2bed4dea1ac</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:25:36 +0000</pubDate>
+<description>The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.</description>
+<enclosure url="https://s.france24.com/media/display/b65062a0-f60c-11f1-85b5-2733bb4eb9ba/w:1024/p:16x9/EN-20261212-100533-100705-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/b65062a0-f60c-11f1-85b5-2733bb4eb9ba/w:1024/p:16x9/EN-20261212-100533-100705-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Narendra Modi to meet Carney on Saturday</title>
+<link>https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday</link>
+<guid isPermaLink="false">47d5e6afc48041b4309fa3a353ca84a73db0e67091bb72ae4ed2fb7fc2ea8ccf</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:23:15 +0000</pubDate>
+<description>Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on Friday, where he and Canadian Prime Minister Mark Carney are expected to finalise a new trade deal. The visit comes two years after both countries expelled each other’s diplomats amid allegations of murder and intimidation on Canadian soil. Eva Van Dam has more.</description>
+<enclosure url="https://s.france24.com/media/display/01bb07e6-f60c-11f1-839f-79671445f994/w:1024/p:16x9/EN-20261212-091410-091611-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/01bb07e6-f60c-11f1-839f-79671445f994/w:1024/p:16x9/EN-20261212-091410-091611-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Putin agrees to holiday ceasefire</title>
+<link>https://www.france24.com/en/putin-agrees-to-holiday-ceasefire</link>
+<guid isPermaLink="false">0da525b0a8be4525522df6d4f7d1b32b55bb340712965c07c06d10766c9bdc27</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:21:34 +0000</pubDate>
+<description>Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.</description>
+<enclosure url="https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1024/p:16x9/EN-20261212-090603-090746-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1024/p:16x9/EN-20261212-090603-090746-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Gadi Eisenkot moves to rein in settlers</title>
+<link>https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers</link>
+<guid isPermaLink="false">ed20ff7c21b22bd077cc181ae72d716a68af49e6f5d6885cc8b343d5d9bb16fb</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:18:46 +0000</pubDate>
+<description>Israel’s new Prime Minister, Gadi Eisenkot, has moved to curb violence in the West Bank by reinstating administrative detention for Israeli settlers, a measure announced on Friday. It allows suspects to be held indefinitely without trial and, under Benjamin Netanyahu’s government, had been used almost exclusively against Palestinians. Jack Pownall takes a closer look at how the new government’s approach to the West Bank could differ from its predecessor.</description>
+<enclosure url="https://s.france24.com/media/display/7bce8252-f60b-11f1-a9b3-250d84a13695/w:1024/p:16x9/EN-20261212-090924-091119-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/7bce8252-f60b-11f1-a9b3-250d84a13695/w:1024/p:16x9/EN-20261212-090924-091119-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>A huge blast at a Serbian explosives factory causes fatalities and injures hundreds</title>
+<link>https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds</link>
+<guid isPermaLink="false">2e2fea1f80d6c5d2012dddbdc1b7ac8c52c7ae533018d4600f5509a0a54bda2c</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 09:18:01 +0000</pubDate>
+<description>A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations. (Image credit: Darko Vojinovic)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x4667+0+0/resize/7000x4667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x4667+0+0/resize/7000x4667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg" medium="image"/>
+</item>
+<item>
+<title>Huge blast at a Serbian explosives factory causes fatalities and injures hundreds</title>
+<link>https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds</link>
+<guid isPermaLink="false">eb47e2b62672f86c19e802b6e392dca2067ff1076b45c955c4ea73e605380ad9</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 08:36:07 +0000</pubDate>
+<description>A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the evacuation of residents. At least one firefighter was killed and more than 600 people injured, according to Serbian officials. FRANCE 24's Laurent Rouy reports from Belgrade.</description>
+<enclosure url="https://s.france24.com/media/display/57532668-f605-11f1-8d91-af8654021c81/w:1024/p:16x9/EN-20261212-090152-090521-CS.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/57532668-f605-11f1-8d91-af8654021c81/w:1024/p:16x9/EN-20261212-090152-090521-CS.jpg" medium="image"/>
+</item>
+<item>
+<title>Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey</title>
+<link>https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey</link>
+<guid isPermaLink="false">f349594a06dc6387f3a0b36b23d0a7e8f133dd860303fd0eaba394fcc075116f</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 07:45:29 +0000</pubDate>
+<description>Punch, an orphaned baby monkey surviving the odds at Tokyo's Ichikawa zoo became a celebrity earlier this year with fans posting under the hashtag #HangInTherePunch. His sudden death sparked scenes of mourning on Saturday as Punch lovers laid flowers and offerings including apples and bananas on tables in front of his enclosure.</description>
+<enclosure url="https://s.france24.com/media/display/001ad116-f600-11f1-a724-79671445f994/w:1024/p:16x9/402e5eb3235165bd28e960bb026931c5d2cfd410.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/001ad116-f600-11f1-a724-79671445f994/w:1024/p:16x9/402e5eb3235165bd28e960bb026931c5d2cfd410.jpg" medium="image"/>
+</item>
+<item>
+<title>Massive blast at Serbian explosives factory causes fatalities, injures hundreds</title>
+<link>https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations</link>
+<guid isPermaLink="false">d36124b9b2aebd353245fb594bab0bf3747d5b095d89258eeda1bcb94f28aa28</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 07:26:13 +0000</pubDate>
+<description>A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the evacuation of residents. An interior ministry official confirmed fatalities, including one firefighter. More than 600 people received treatment at Belgrade hospitals, according to the health ministry.</description>
+<enclosure url="https://s.france24.com/media/display/a7e2932c-f608-11f1-aba6-efe0e62d6892/w:1024/p:16x9/AFP-20261212-E2B8866-v2-HighRes-SerbiaExplosionFactoryWeaponry.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/a7e2932c-f608-11f1-aba6-efe0e62d6892/w:1024/p:16x9/AFP-20261212-E2B8866-v2-HighRes-SerbiaExplosionFactoryWeaponry.jpg" medium="image"/>
+</item>
+<item>
+<title>Gunman with swastika conducts deadly ‘targeted attack’ at US mosque</title>
+<link>https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque</link>
+<guid isPermaLink="false">8ef074bbb2d245af54a518857efd1f7ae9d9cef7543bed45b9f1f69c89859d45</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 06:28:50 +0000</pubDate>
+<description>​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead by an observer. Police have called the shooting "a targeted attack on the Muslim community".</description>
+<enclosure url="https://s.france24.com/media/display/01361870-f5f2-11f1-94f5-79671445f994/w:1024/p:16x9/AP26345792323300-1.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/01361870-f5f2-11f1-94f5-79671445f994/w:1024/p:16x9/AP26345792323300-1.jpg" medium="image"/>
+</item>
+<item>
+<title>1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police</title>
+<link>https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329</link>
+<guid isPermaLink="false">bf629b7d8aa94f9407980491ae877f990052f0cf3c4534e8cd110d0cedfbfbe8</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 05:48:10 +0000</pubDate>
+<description>The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/muslim-center-ap-jt-261211_1797029600772_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/muslim-center-ap-jt-261211_1797029600772_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Made in America: Wiffle balls still made by same company in Connecticut</title>
+<link>https://abcnews.com/video/138863321</link>
+<guid isPermaLink="false">a28e01af2f5be6050ad462f6dba6141385314c769ddc8f9263269be78a03f481</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 03:02:46 +0000</pubDate>
+<description>In 1953, David Mullany invented the Wiffle ball. More than 70 years later, the same company still makes them in Connecticut. David Muir shares the home run gift.</description>
+<enclosure url="https://s.abcnews.com/images/WNT/261211_wn_ender_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/WNT/261211_wn_ender_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Punch the Monkey mourned around the world</title>
+<link>https://abcnews.com/video/138863639</link>
+<guid isPermaLink="false">bac917c5ebc829fa2841db9c5a5fc0d2b5513fc60efee4f23049f1a48406f5f0</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 02:58:13 +0000</pubDate>
+<description>The beloved monkey who captured the world’s heart when he clung to a stuffed orangutan at a zoo in Japan, has died at 16 months old. David Muir looks back at his story.</description>
+<enclosure url="https://s.abcnews.com/images/WNT/261211_wn_muir_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/WNT/261211_wn_muir_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>Senate passes funding bill to avert shutdown, sending measure to Trump</title>
+<link>https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823</link>
+<guid isPermaLink="false">ac356d8512148c670821ea4b33628887c7d3933970ae524fc2638c8829a6dabc</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 02:30:49 +0000</pubDate>
+<description>The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/capitol-rt-jef-261211_1797003840093_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/capitol-rt-jef-261211_1797003840093_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>US Senate passes stopgap funding bill to avert Christmas shutdown</title>
+<link>https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown</link>
+<guid isPermaLink="false">3d851e4d41e11eebae49975e3100244ead8c7019f41230e204a9be2a620a676e</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Sat, 12 Dec 2026 02:07:26 +0000</pubDate>
+<description>The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill, which will be signed into law by US President Donald Trump, will keep most federal agencies funded until March 19.</description>
+<enclosure url="https://s.france24.com/media/display/c69c2c34-f5d0-11f1-b241-f7e012e49acf/w:1024/p:16x9/ebe5fc63b5615b6af6ae8155f4781cf30bc8fdf3.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/c69c2c34-f5d0-11f1-b241-f7e012e49acf/w:1024/p:16x9/ebe5fc63b5615b6af6ae8155f4781cf30bc8fdf3.jpg" medium="image"/>
+</item>
+<item>
+<title>House passes farm bill that delays SNAP cuts for 2 years</title>
+<link>https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397</link>
+<guid isPermaLink="false">83d2b5044870b0509569304e699ecfca27c2ac7b4d4363489470527d8ae19034</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 23:27:06 +0000</pubDate>
+<description>The Senate supports it but could run out of time to vote before the break.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/snap-benefits-sign-gty-jt-261211_1797025321943_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/snap-benefits-sign-gty-jt-261211_1797025321943_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>WATCH: Tips for keeping your home germ-free this winter</title>
+<link>https://abcnews.com/video/138860155</link>
+<guid isPermaLink="false">032aa5d31b9ef1285bd09134e83f902ee2e8e4af39220275e586729e20c57ed0</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 23:22:19 +0000</pubDate>
+<description>ABC News contributor and pediatrician at Stanford Children's Health Dr. Alok Patel has more on the flu and a new study about food coloring and its impact on your heart.</description>
+<enclosure url="https://s.abcnews.com/images/Health/261211_abcnl_4p_patel_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Health/261211_abcnl_4p_patel_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>For nine days, millions of Americans have been locked out of their retirement accounts</title>
+<link>https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage</link>
+<guid isPermaLink="false">9fdfad7a6dc8675305918828bf0e9a101fd3c98e043374bd2ab8e793df9c698a</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 22:58:14 +0000</pubDate>
+<description>Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism. (Image credit: Jenny Kane)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg" medium="image"/>
+</item>
+<item>
+<title>LIVE: ABC News Live</title>
 <link>https://abcnews.com/video/41463246</link>
 <guid isPermaLink="false">c4dde2f9d4430a48432ef223ef2dea7731f9a2b9448e21ee003bf7e7734a1e77</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Fri, 11 Dec 2026 20:53:07 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 22:41:22 +0000</pubDate>
 <description>24/7 coverage of breaking news and live events</description>
 <enclosure url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>1 dead, 1 hurt in Islamic center shooting, gunman also believed to be dead: Officials</title>
-<link>https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329</link>
-<guid isPermaLink="false">bf629b7d8aa94f9407980491ae877f990052f0cf3c4534e8cd110d0cedfbfbe8</guid>
+<title>Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelans</title>
+<link>https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597</link>
+<guid isPermaLink="false">09866ba880ae1c3c12b21c462361da6f48d66417e5af15b3f10e86534215bf7d</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Fri, 11 Dec 2026 20:45:44 +0000</pubDate>
-<description>The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/milwaukee-shooting-ht-jt-261211_1797020313281_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/milwaukee-shooting-ht-jt-261211_1797020313281_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Fri, 11 Dec 2026 22:35:37 +0000</pubDate>
+<description>The Supreme Court has issued a stay of a lower court ruling that would reinstate temporary protected status for hundreds of thousands of Venezuelan immigrants.</description>
+<enclosure url="https://s.abcnews.com/images/US/tps-gty-er-261211_1797027239376_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/tps-gty-er-261211_1797027239376_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office</title>
+<title>Troops will see lower increase in housing benefits in 2027</title>
+<link>https://abcnews.com/Politics/troops-lower-increase-housing-benefits-2027/story?id=138848472</link>
+<guid isPermaLink="false">f9e7c5520c4c76deb6949f65c75dd8467157e71a76e327f44c55f5bee4f5630c</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 22:29:48 +0000</pubDate>
+<description>The Pentagon is increasing military housing allowances by an average of 2.3% next year, a modest boost to a key benefits for offsetting cost-of-living expenses.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/fort-meade-housing-20261211-dvids-jh_1797019213331_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/fort-meade-housing-20261211-dvids-jh_1797019213331_hpMain_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>U.S. draw sets up Sweden showdown at 2027 Women's World Cup</title>
+<link>https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027</link>
+<guid isPermaLink="false">e1e8fe515de75a3064c0bb73c9a38de981d813319a047fd497d7c63df282717f</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 22:05:31 +0000</pubDate>
+<description>The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead. (Image credit: Pablo Porciuncula)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg" medium="image"/>
+</item>
+<item>
+<title>Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'</title>
+<link>https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace</link>
+<guid isPermaLink="false">ba832fe5a51732db96c508f6a1ff5c5fe9d40eeceb501918dc050bae50c21ae6</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 21:50:24 +0000</pubDate>
+<description>Ukrainian President Volodymyr Zelensky on Friday said that he backed a pair of holiday ceasefires announced by the Kremlin and US President Donald Trump, marking a modest step forward in Trump’s attempts to wind down fighting in Ukraine. Zelensky added that the truce was "a good opportunity to stop the war and negotiate a lasting peace".</description>
+<enclosure url="https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg" medium="image"/>
+</item>
+<item>
+<title>Mississippi approves new House and Senate maps to boost Republican seats</title>
+<link>https://abcnews.com/Politics/wireStory/mississippi-approves-new-house-senate-maps-boost-republican-138859181</link>
+<guid isPermaLink="false">0e796ebdef9d74a960de59c6966258d8d438cd5904069dd6cb3b83baa96adccd</guid>
+<source>ABC News Top Stories</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 21:26:56 +0000</pubDate>
+<description>Mississippi lawmakers have approved new state House and Senate districts that could help Republicans gain seats in next year's elections</description>
+<enclosure url="https://s.abcnews.com/images/US/wirestory_305c7e5ac24bebab4dc706ccf0a0d244_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/wirestory_305c7e5ac24bebab4dc706ccf0a0d244_16x9_1600.jpg" medium="image"/>
+</item>
+<item>
+<title>HRW urges probe into alleged war crimes in Tigray</title>
+<link>https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray</link>
+<guid isPermaLink="false">d65fbec59379aa0464540fcd75e6e183bd20041d4cb343813a288f98529eeb75</guid>
+<source>France 24</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 21:21:54 +0000</pubDate>
+<description>First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. And, Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. A major concern in a country that imports more than 80% of its medical and surgical supplies.</description>
+<enclosure url="https://s.france24.com/media/display/9d4e99e0-f5a6-11f1-bd95-f11af202405b/w:1024/p:16x9/DL00006219-VOD-00023686-01.jpg" type="image/jpeg"/>
+<media:content url="https://s.france24.com/media/display/9d4e99e0-f5a6-11f1-bd95-f11af202405b/w:1024/p:16x9/DL00006219-VOD-00023686-01.jpg" medium="image"/>
+</item>
+<item>
+<title>Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say</title>
+<link>https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center</link>
+<guid isPermaLink="false">486ac34184116e0c4dfde211bc3f69940b742bbd973f4d1976fd2b63502cfc76</guid>
+<source>NPR News</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 20:51:10 +0000</pubDate>
+<description>Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and "ballistic armor with a swastika on it" belonging to the suspect at the scene. (Image credit: Andy Manis)</description>
+<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2c%2F3a262a34474c879e52557f7cc139%2Fgettyimages-2308850019.jpg" type="image/jpeg"/>
+<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2c%2F3a262a34474c879e52557f7cc139%2Fgettyimages-2308850019.jpg" medium="image"/>
+</item>
+<item>
+<title>Two people, including suspected shooter, reported dead at Milwaukee Islamic Center</title>
 <link>https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office</link>
 <guid isPermaLink="false">e92275a725e426d962bd041610e24d27881809dbb61bb61afd8d536ae2b60a75</guid>
 <source>France 24</source>
 <category>world</category>
 <pubDate>Fri, 11 Dec 2026 20:37:07 +0000</pubDate>
-<description>Police in Milwaukee were responding Friday to a shooting at the Islamic Dawa Center where there were possibly "multiple victims”, according to the mayor’s office. Police described the scene as active and said more information would be available soon.</description>
+<description>Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly "multiple victims”, according to the mayor’s office. So far, two people, including the suspected shooter, were reported dead while a third person was injured.</description>
 <enclosure url="https://s.france24.com/media/display/3c1693e0-f5a0-11f1-b6ae-f7e012e49acf/w:1024/p:16x9/AFP-20240716-AA-17072024-1777632-v1-HighRes-PoliceShootingNearRncPerimeterInMil.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/3c1693e0-f5a0-11f1-b6ae-f7e012e49acf/w:1024/p:16x9/AFP-20240716-AA-17072024-1777632-v1-HighRes-PoliceShootingNearRncPerimeterInMil.jpg" medium="image"/>
 </item>
@@ -48,15 +356,15 @@
 <media:content url="https://s.abcnews.com/images/GMA/261211_gma3_pop_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>'Multiple victims' feared in mass shooting at mosque in Milwaukee</title>
-<link>https://news.sky.com/story/multiple-victims-feared-in-mass-shooting-at-mosque-in-milwaukee-13622810</link>
-<guid isPermaLink="false">17a7df7e5e6905f316ca1a945b8541713d8cb52452769facbd67763819f3c9e4</guid>
-<source>Sky News Home</source>
+<title>Appeals court upholds ruling Hegseth can't punish Kelly for unlawful orders video</title>
+<link>https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147</link>
+<guid isPermaLink="false">fdeab2e65da0238ca0a2c37a6db5df7108072781e92b8a0af9ea181548a630e6</guid>
+<source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Fri, 11 Dec 2026 20:10:00 +0000</pubDate>
-<description>Police fear there are 'multiple victims' in a mass shooting at a mosque in Milwaukee.</description>
-<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-milwaukee-mass-shooting_7430777.jpg?20261211202110" type="image/jpeg"/>
-<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-milwaukee-mass-shooting_7430777.jpg?20261211202110" medium="image"/>
+<pubDate>Fri, 11 Dec 2026 20:20:23 +0000</pubDate>
+<description>Kelly and other lawmakers told service members they can refuse unlawful orders.</description>
+<enclosure url="https://s.abcnews.com/images/Politics/mark-kelly-gty-jef-261211_1797004974576_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/Politics/mark-kelly-gty-jef-261211_1797004974576_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>The growing might of the radical right, Putin’s “Blinkers” &amp; The Eisenkot Era.</title>
@@ -81,17 +389,6 @@
 <media:content url="https://s.france24.com/media/display/ff277b46-f59c-11f1-9f5d-af8654021c81/w:1024/p:16x9/vignette-YouTube-interview-simple-jaune-rouge-3.png" medium="image"/>
 </item>
 <item>
-<title>Senate easily advances government funding in key test vote</title>
-<link>https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823</link>
-<guid isPermaLink="false">ac356d8512148c670821ea4b33628887c7d3933970ae524fc2638c8829a6dabc</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 19:24:48 +0000</pubDate>
-<description>The Senate easily clears test vote on House-passed stopgap bill to fund the government until March 19 as a midnight deadline looms.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/capitol-rt-jef-261211_1797003840093_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/capitol-rt-jef-261211_1797003840093_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>Sports romance is scoring big right now — and real-life teams are trying to cash in</title>
 <link>https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books</link>
 <guid isPermaLink="false">763a04d1cb1a789052e666af177a6c6dc4747de91722fd75b2a809475a782687</guid>
@@ -103,7 +400,7 @@
 <media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6048x4024+0+0/resize/6048x4024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4d%2F72%2F0cd87cdc40fe9d2bdfe693bf6c03%2Fsyracuse-crunch-3.jpg" medium="image"/>
 </item>
 <item>
-<title>2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage</title>
+<title>2027 Women's World Cup: France to face Iceland, Jamaica and Cameroon in group stage</title>
 <link>https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage</link>
 <guid isPermaLink="false">f10211a4d0e48ef99b10e26f730045114469998c2cba8993755b39af4a4c3fd3</guid>
 <source>France 24</source>
@@ -114,13 +411,13 @@
 <media:content url="https://s.france24.com/media/display/a238e0d0-f580-11f1-a810-f11af202405b/w:1024/p:16x9/AFP-20260609-HL-BPAVAN-3190375-v1-HighRes-FranceIrelandGrenobleSportFootballWom.jpg" medium="image"/>
 </item>
 <item>
-<title>Half a million Ryanair customers victim of cyber attack</title>
+<title>Ryanair, Wizz Air and Jet2 customers among victims of cyber attacks</title>
 <link>https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764</link>
 <guid isPermaLink="false">5b2baa7f386f0684cedfd1742866c54b295cd25b12877f892b64dd714cedb44c</guid>
 <source>Sky News Home</source>
 <category>world</category>
 <pubDate>Fri, 11 Dec 2026 18:35:00 +0000</pubDate>
-<description>The personal details of 500,000 Ryanair passengers have been compromised following a data breach, the airline has announced.</description>
+<description>The personal details of more than 575,000 Ryanair, Wizz Air and Jet2 passengers have been compromised following a data breach, according to the airlines and media reports.</description>
 <enclosure url="https://e3.365dm.com/26/04/1920x1080/skynews-money-ryanair_7208558.jpg?20260401132328" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/04/1920x1080/skynews-money-ryanair_7208558.jpg?20260401132328" medium="image"/>
 </item>
@@ -145,6 +442,17 @@
 <description>Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.</description>
 <enclosure url="https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg" type="image/jpeg"/>
 <media:content url="https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg" medium="image"/>
+</item>
+<item>
+<title>World's oldest person, Ethel Caterham, dies</title>
+<link>https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752</link>
+<guid isPermaLink="false">cb764a6fe12d0cba702cecb77fca76342ce7780c410430fd368c47209920b60c</guid>
+<source>Sky News Home</source>
+<category>world</category>
+<pubDate>Fri, 11 Dec 2026 17:58:00 +0000</pubDate>
+<description>Ethel Caterham, the world's oldest person, who was also the oldest person in UK history, has died at the age of 117 years and 111 days.</description>
+<enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-ethel-caterham-worlds-oldest-woman_7430643.png?20261211175801" type="image/jpeg"/>
+<media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-ethel-caterham-worlds-oldest-woman_7430643.png?20261211175801" medium="image"/>
 </item>
 <item>
 <title>Public Square: How a story about an election became a series about community</title>
@@ -213,61 +521,6 @@
 <media:content url="https://s.france24.com/media/display/71fa9814-f580-11f1-a727-f7e012e49acf/w:1024/p:16x9/EN-20261211-141007-141743-CS.jpg" medium="image"/>
 </item>
 <item>
-<title>War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25</title>
-<link>https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25</link>
-<guid isPermaLink="false">545ec9fc0e66922317aacd9f8b0935d9362c848ac61987c7a66eb164dbe57c47</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 16:56:22 +0000</pubDate>
-<description>Russia struck two buses in the southern Ukrainian city of Zaporizhzhia on Friday, killing at least 25 people, Ukrainian officials said. The strikes came the same day a suspected Russian car bombing left four people in the Ukrainian capital Kyiv dead, among them senior military officials, according to Kyiv. Zelensky described the strike on the city bus as "absolutely insane, savage." FRANCE 24's Gulliver Cragg reports.</description>
-<enclosure url="https://s.france24.com/media/display/8101d060-f581-11f1-bdc4-79671445f994/w:1024/p:16x9/EN-20261211-160219-160534-CS-01.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/8101d060-f581-11f1-bdc4-79671445f994/w:1024/p:16x9/EN-20261211-160219-160534-CS-01.jpg" medium="image"/>
-</item>
-<item>
-<title>Punch the adorable monkey has died</title>
-<link>https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died</link>
-<guid isPermaLink="false">8a43ac46923e245f5cdf987b6180716cee2304b5e82d2ba2b1f7d2a4c9ef5e39</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 16:54:32 +0000</pubDate>
-<description>The little monkey had become a real star after being spotted at Ichikawa Zoo, near Tokyo, clutching a stuffed toy to his chest. His story melted hearts worldwide, after people learned that he was abandoned by his mother and was rejected by other macaques at the zoo.</description>
-<enclosure url="https://s.france24.com/media/display/dbcaf1ce-f582-11f1-8171-f11af202405b/w:1024/p:16x9/thumbnail-punch-V2.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/dbcaf1ce-f582-11f1-8171-f11af202405b/w:1024/p:16x9/thumbnail-punch-V2.jpg" medium="image"/>
-</item>
-<item>
-<title>FRANCE 24's 20th anniversary: Reporting from New York City</title>
-<link>https://www.france24.com/en/video/20261211-france-24-s-20th-anniversary-reporting-from-new-york-city</link>
-<guid isPermaLink="false">a3b964c93fcc7174198fd049159ca3813ed04754134ccdebb8df547a702f5616</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 16:54:17 +0000</pubDate>
-<description>On December 6, FRANCE 24 celebrated 20 years of international news coverage, bringing stories from around the world to audiences through a network of 200 correspondents. To mark the anniversary, we asked our journalists which events have left the deepest impression on them over the years. Here is what our New York correspondent, Jessica La Masurier, shares the moments that have shaped her career.</description>
-<enclosure url="https://s.france24.com/media/display/52c79502-f583-11f1-bc59-f11af202405b/w:1024/p:16x9/capture-3bc22945.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/52c79502-f583-11f1-bc59-f11af202405b/w:1024/p:16x9/capture-3bc22945.jpg" medium="image"/>
-</item>
-<item>
-<title>A moment of truth for the EU budget: Countries scramble to reach a deal</title>
-<link>https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal</link>
-<guid isPermaLink="false">ee47ca2c44e1a22185adc10cc74c3977deb901143c76b6f8f68f292008a59dbf</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 16:45:14 +0000</pubDate>
-<description>When it comes to the EU budget, there are two seemingly irreconcilable groups. On the one hand are the seven "frugals" – net payers into the EU budget who want to cut its overall size. On the other hand are the 17 "friends of cohesion", who say that the budget cuts currently on the table already go too far.</description>
-<enclosure url="https://s.france24.com/media/display/fb3d9b42-f4ba-11f1-87a3-f7e012e49acf/w:1024/p:16x9/PHOTO-DEBAT-EN-3.png" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/fb3d9b42-f4ba-11f1-87a3-f7e012e49acf/w:1024/p:16x9/PHOTO-DEBAT-EN-3.png" medium="image"/>
-</item>
-<item>
-<title>In Moldova, unequal access to water is exacerbated by climate change</title>
-<link>https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change</link>
-<guid isPermaLink="false">366bf923e7e543a64a1acf27a29f0d79509107a71e58960d91304f8872489fc0</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 16:39:34 +0000</pubDate>
-<description>In Moldova, efforts are underway to improve access to safe and running water, particularly in rural areas. In 2024, only 70 percent of households were connected to the public water system. By 2030, the government aims to provide 95 percent of the population with access to safe water. This target is also part of Moldova's EU accession strategy, which includes improving people's living conditions. Our correspondent Maria Gerth-Niculescu reports.</description>
-<enclosure url="https://s.france24.com/media/display/a7e06a58-f57b-11f1-b595-f7e012e49acf/w:1024/p:16x9/capture-31994766.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/a7e06a58-f57b-11f1-b595-f7e012e49acf/w:1024/p:16x9/capture-31994766.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: NYC, Amazon clash over delivery worker rules</title>
 <link>https://abcnews.com/video/138843009</link>
 <guid isPermaLink="false">31266489cb2d8fad25793860437229c4a3cb1bef2f130ea15cfb7d7e5760af37</guid>
@@ -288,116 +541,6 @@
 <description>ABC News’ Chris Connelly shares a refresher as fans await the release of the highly-anticipated “Avengers: Doomsday.”</description>
 <enclosure url="https://s.abcnews.com/images/GMA/261211_gma_avengers2_hpMain_16x9_1600.jpg" type="image/jpeg"/>
 <media:content url="https://s.abcnews.com/images/GMA/261211_gma_avengers2_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>More than a landmark: Guggenheim opens in Abu Dhabi</title>
-<link>https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi</link>
-<guid isPermaLink="false">c81499ec7a1e386b80538d3b2d533a1bba48a0c6ff81adcdc2256249de9f70ae</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:55:14 +0000</pubDate>
-<description>The spectacular curves of Frank Gehry's signature style are now part of the skyline on Saadiyat island in Abu Dhabi, as the emirate welcomes the newest branch of the Guggenheim. FRANCE 24's Eve Jackson takes us through this significant moment for Abu Dhabi's cultural landscape and tells us about the art and artists involved in this mammoth project.</description>
-<enclosure url="https://s.france24.com/media/display/1475618a-f56a-11f1-82f8-efe0e62d6892/w:1024/p:16x9/CULTURE-11-12-2026-11-00-ING26-CLEAN-A-frame-55321.jpeg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/1475618a-f56a-11f1-82f8-efe0e62d6892/w:1024/p:16x9/CULTURE-11-12-2026-11-00-ING26-CLEAN-A-frame-55321.jpeg" medium="image"/>
-</item>
-<item>
-<title>‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré</title>
-<link>https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9</link>
-<guid isPermaLink="false">6f732f36480339f5368bd57e26ede13158131cc813364f421430a5be4a070cd5</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:54:16 +0000</pubDate>
-<description>Michel Bosio, the man who slapped French billionaire Vincent Bollore, said that he had no regrets over the slap and explained why he did it. Bosio will be tried at the Paris criminal court in June for “premeditated assault.”</description>
-<enclosure url="https://s.france24.com/media/display/14384d22-f579-11f1-a0bd-efe0e62d6892/w:1024/p:16x9/slap-thumbnail.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/14384d22-f579-11f1-a0bd-efe0e62d6892/w:1024/p:16x9/slap-thumbnail.jpg" medium="image"/>
-</item>
-<item>
-<title>US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'</title>
-<link>https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects</link>
-<guid isPermaLink="false">a8dc240a05c14a0b326b933338439c3381157764ff6623328cfadd217d66ab44</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:49:36 +0000</pubDate>
-<description>Four senior US senators on Friday said they ​are opening an investigation into US President Donald Trump's decision to use at ​least $300 ‌million from a legal settlement ⁠with TikTok to pay for the construction ‌of "vanity projects", including a proposed triumphal arch in Washington.</description>
-<enclosure url="https://s.france24.com/media/display/3ba33086-d99d-11f1-8b82-695cb59fade5/w:1024/p:16x9/20b103876c41e92f277acb0a56147bacf9180fdc.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/3ba33086-d99d-11f1-8b82-695cb59fade5/w:1024/p:16x9/20b103876c41e92f277acb0a56147bacf9180fdc.jpg" medium="image"/>
-</item>
-<item>
-<title>More than 31 million Nutribullet blenders voluntarily recalled</title>
-<link>https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010</link>
-<guid isPermaLink="false">888d879e8701fea881a0743043fd3b83c4b3caa2c1e842ad1b386ab9aece7a5d</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:49:07 +0000</pubDate>
-<description>Two models of Nutribullet blenders have been recalled due to potential laceration and burn hazards.</description>
-<enclosure url="https://s.abcnews.com/images/GMA/nutribullet-ht-jef-261211_1796998412049_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/GMA/nutribullet-ht-jef-261211_1796998412049_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>'We can breathe': Tel Aviv party celebrates Netanyahu fall</title>
-<link>https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall</link>
-<guid isPermaLink="false">bff5a59d4948bdceedf1db2b220192ec525decb9ca02ac169c4b490ea00e2c37</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:37:57 +0000</pubDate>
-<description>Hundreds of liberal Israelis danced and cracked open bottles of champagne on Thursday in Tel Aviv as they rejoiced at the fall of their longtime nemesis, Benjamin Netanyahu, after he was ousted as prime minister. Netanyahu, who has been in and out of power for three decades, had governed since December 2022 with the far right. He left office on Thursday, weeks after elections, as new Prime Minister Gadi Eisenkot cobbled together a diverse coalition that includes both the left and right.</description>
-<enclosure url="https://s.france24.com/media/display/1b6750da-f569-11f1-8447-79671445f994/w:1024/p:16x9/EN-20261211-140825-141006-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/1b6750da-f569-11f1-8447-79671445f994/w:1024/p:16x9/EN-20261211-140825-141006-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever</title>
-<link>https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever</link>
-<guid isPermaLink="false">ac7ecccd083aa35db02a272f1e5ed793a3ebeeaa1b86c13da10e712542168263</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:37:07 +0000</pubDate>
-<description>Benjamin Netanyahu, one of the world's most polarising leaders, has managed to bulldoze his way to the top of Israeli politics repeatedly over three decades. Losing power again, he is unlikely to go far from the scene, although his path to another return could be more difficult this time. Netanyahu, 77, has already vowed to wage "a daily battle" against Eisenkot's government, calling on Israelis to demonstrate on Saturday evening to bring it down.</description>
-<enclosure url="https://s.france24.com/media/display/bfab29ea-f56a-11f1-a611-f11af202405b/w:1024/p:16x9/EN-20261211-143504-143706-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/bfab29ea-f56a-11f1-a611-f11af202405b/w:1024/p:16x9/EN-20261211-143504-143706-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Fight against Haitian gangs causes hundreds to flee their homes</title>
-<link>https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes</link>
-<guid isPermaLink="false">24ad85795b32ca65429254c95471f5df8805f24baf572154c344f7206e763ebe</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:36:19 +0000</pubDate>
-<description>Hundreds of residents of a municipality near Haiti's capital Port-au-Prince have fled in recent days as security forces go on the offensive against gangs that have long controlled the area, according to UN agencies and residents. Locals said gangs have terrorized Carrefour, cutting the town off from food supplies and water for a week and forcing residents to either stay locked in their homes or flee.</description>
-<enclosure url="https://s.france24.com/media/display/189a7ebe-f56d-11f1-9122-af8654021c81/w:1024/p:16x9/EN-20261211-143824-143941-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/189a7ebe-f56d-11f1-9122-af8654021c81/w:1024/p:16x9/EN-20261211-143824-143941-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Author Salman Rushdie’s attacker gets 10 extra years prison time</title>
-<link>https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time</link>
-<guid isPermaLink="false">8a7c78346af699278825ad4681dbd060ad3176444221143a9888c24e96cb77e6</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:32:35 +0000</pubDate>
-<description>The man who stabbed author Salman Rushdie onstage at a western New York cultural center in 2022 will serve an additional 10 years in federal prison after his 25-year state sentence ends, a federal judge said Thursday. Before he was sentenced, Matar — an admirer of the Iran-backed militant group Hezbollah — told the judge he was being punished for exercising his freedom of speech.auth</description>
-<enclosure url="https://s.france24.com/media/display/1981870e-f56e-11f1-9b55-f11af202405b/w:1024/p:16x9/EN-20261211-144013-144157-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/1981870e-f56e-11f1-9b55-f11af202405b/w:1024/p:16x9/EN-20261211-144013-144157-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger</title>
-<link>https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger</link>
-<guid isPermaLink="false">d4448392c8565fa30057b939407b71fccf78351a7aed84fcd22ab878b0d53fe3</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:30:53 +0000</pubDate>
-<description>Embattled Nvidia CEO Jensen Huang apologised Thursday for exercising “poor judgment about security,” but did little to ease the mounting anger and outrage on Capitol Hill from lawmakers investigating how his company’s most high-end chips made their way to China. The House Intelligence Committee's Republican chairman, Rick Crawford of Arkansas, said he was “disappointed” at Huang's inability to answer their questions during a nearly three-hour closed-door session. The ranking Democrat, Jim Himes of Connecticut, called the Nvidia situation a “counterintelligence catastrophe.”</description>
-<enclosure url="https://s.france24.com/media/display/2b0cdb1c-f56f-11f1-a59e-79671445f994/w:1024/p:16x9/EN-20261211-144223-144404-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/2b0cdb1c-f56f-11f1-a59e-79671445f994/w:1024/p:16x9/EN-20261211-144223-144404-CS.jpg" medium="image"/>
-</item>
-<item>
-<title>Sword Napoleon carried into battle on his path to emperor sells for $3.4 million in Paris</title>
-<link>https://www.france24.com/en/video/20261211-sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-3-4-million-in-paris</link>
-<guid isPermaLink="false">d36466db13361adcf363764d8c5986d8c752c3de329ae03ffc9cab5e818b2ae3</guid>
-<source>France 24</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 15:29:13 +0000</pubDate>
-<description>A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction in Paris on Thursday, Sotheby’s said. The price of 3.155 million euros, including fees, was about a third less than the 4.8 million euros the saber fetched in 2007, when Countess Viviane de Witt bought it to keep it in the Bonaparte family.</description>
-<enclosure url="https://s.france24.com/media/display/a181bfc4-f56f-11f1-8a2c-79671445f994/w:1024/p:16x9/EN-20261211-144843-145006-CS.jpg" type="image/jpeg"/>
-<media:content url="https://s.france24.com/media/display/a181bfc4-f56f-11f1-8a2c-79671445f994/w:1024/p:16x9/EN-20261211-144843-145006-CS.jpg" medium="image"/>
 </item>
 <item>
 <title>Man City accountants and audit firm under investigation by watchdog</title>
@@ -433,28 +576,6 @@
 <media:content url="https://s.abcnews.com/images/US/261210_abc_nwo_franzen_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Senate Majority Leader John Thune signals government shutdown is all but averted</title>
-<link>https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147</link>
-<guid isPermaLink="false">7017c78829afe31dd1baa94e7521257db2b51beb0cb425ad8671ec7ebb946dcd</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 12:41:01 +0000</pubDate>
-<description>Thune told reporters he'll try to send the House-passed bill to Trump's desk.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/thune-1-gty-er-261210_1796924787049_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/thune-1-gty-er-261210_1796924787049_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Don McLean, singer-songwriter behind 'American Pie,' dies at 81</title>
-<link>https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81</link>
-<guid isPermaLink="false">de4e1eac311071261eed56096079985e262f4a6a1d4d42f81b5a331bc40ab58e</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 11:39:40 +0000</pubDate>
-<description>McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence "American Pie." (Image credit: AP)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg" medium="image"/>
-</item>
-<item>
 <title>WATCH: Town names sandwich grand marshal of Christmas parade</title>
 <link>https://abcnews.com/video/138841497</link>
 <guid isPermaLink="false">94878edd69b5492edbdeafbc1b872d9b13ba38079b73a221f3143709107e2310</guid>
@@ -477,28 +598,6 @@
 <media:content url="https://s.abcnews.com/images/Politics/huang-1-gty-jef-261210_1796928186641_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Life-changing advice from NPR's most popular self-help stories of 2026</title>
-<link>https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026</link>
-<guid isPermaLink="false">809070a824a351597eef0726c7ebed541c689a92f2f1e42ecf9c8da3b491198e</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 10:01:00 +0000</pubDate>
-<description>Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid "forever chemicals" and more.</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5333x3000+0+0/resize/5333x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fb0%2F47bee3ee42fead770807a73267cc%2F261207-lk-top10-16x9.png" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5333x3000+0+0/resize/5333x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fb0%2F47bee3ee42fead770807a73267cc%2F261207-lk-top10-16x9.png" medium="image"/>
-</item>
-<item>
-<title>Hundreds of immigrants join in detention center hunger strikes</title>
-<link>https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes</link>
-<guid isPermaLink="false">ff5206f6c4bec7bfa90908e24287188199eb9c72ba6f07e959590e308789bc40</guid>
-<source>NPR News</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
-<description>Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists. (Image credit: Michael M. Santiago)</description>
-<enclosure url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5866x3911+0+0/resize/5866x3911!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff1%2F46%2F893e0ecc4736b9a4a78ee78eb7af%2Fgettyimages-2281323626.jpg" type="image/jpeg"/>
-<media:content url="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5866x3911+0+0/resize/5866x3911!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff1%2F46%2F893e0ecc4736b9a4a78ee78eb7af%2Fgettyimages-2281323626.jpg" medium="image"/>
-</item>
-<item>
 <title>Nvidia to stop selling AI chips to some customers in 'stunning' change</title>
 <link>https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634</link>
 <guid isPermaLink="false">396bc75112156950ae850ac46968fa1e6b79f1ff03a2f0cca26096bcdfd22fa0</guid>
@@ -508,17 +607,6 @@
 <description>Nvidia's boss says the company will stop selling its high-powered AI chips to some international cloud computing providers amid fears of possible smuggling to China.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang_7424720.jpg?20261205072746" medium="image"/>
-</item>
-<item>
-<title>Judge halts enforcement of transgender sports ban passed by Colorado voters</title>
-<link>https://abcnews.com/Politics/wireStory/judge-halts-enforcement-transgender-sports-ban-passed-colorado-138834625</link>
-<guid isPermaLink="false">6c6d0c76f1fbfde8d2250c0b81b0536512ea0ecb6529596ae754290dffb22017</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 08:24:43 +0000</pubDate>
-<description>A Colorado judge has temporarily blocked new restrictions on transgender athletes, just weeks before they were set to take effect</description>
-<enclosure url="https://s.abcnews.com/images/US/wirestory_03dae0e36cd23e43ac04dae8a1ccd682_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/US/wirestory_03dae0e36cd23e43ac04dae8a1ccd682_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Democrats ran on affordability. How much can they do to actually bring costs down?</title>
@@ -543,17 +631,6 @@
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-meghan-markle-prince-harry_7430396.jpg?20261211112840" medium="image"/>
 </item>
 <item>
-<title>Democrats slam proposed USDA change to SNAP benefits</title>
-<link>https://abcnews.com/Politics/democrats-push-back-usda-proposed-rule-change-erode/story?id=138648378</link>
-<guid isPermaLink="false">cba3c706ce5a4b5db801603f5cdfa8ea1cd5bbd8983216fe2c8b12dda77c0335</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 04:05:28 +0000</pubDate>
-<description>Over 6 million Americans could lose their benefits if the proposed rule changes go into effect, the USDA said.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/snap-ap-jef-261210_1796931968547_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/snap-ap-jef-261210_1796931968547_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
 <title>More than £9bn of COVID fraud and errors still not recovered, MPs say</title>
 <link>https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571</link>
 <guid isPermaLink="false">93e900c4c4bde32bc9d1041b6ec45eda01c12cf1696cb7d0bb897bf55b21ab87</guid>
@@ -574,17 +651,6 @@
 <description>A £3.85bn investment to maintain Britain's fighter jets will help to make war "less likely" amid growing security threats to Europe, Defence Secretary Wes Streeting has said.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-wes-streeting-defence_7430201.jpg?20261211034239" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-wes-streeting-defence_7430201.jpg?20261211034239" medium="image"/>
-</item>
-<item>
-<title>Rubio's plans for early 2027 leave door open for presidential run: Sources</title>
-<link>https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341</link>
-<guid isPermaLink="false">7acc9267c1119b9649467af7750c8c39b73bfa0be11cc08bcad06d07bc607566</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Fri, 11 Dec 2026 01:04:22 +0000</pubDate>
-<description>Multiple sources said Rubio's plans are being designed around the possibility he'll exit in the first few months of the new year to launch his presidential campaign.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/rubio-1-gty-er-261210_1796943612355_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/rubio-1-gty-er-261210_1796943612355_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Tech and government leaders meet on keeping AI under human control</title>
@@ -620,37 +686,15 @@
 <media:content url="https://s.abcnews.com/images/GMA/261210_abcnl_searched_spiral_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
-<title>Pentagon weighs cuts to tuition program used by 300,000 troops</title>
-<link>https://abcnews.com/Politics/pentagon-weighs-cuts-tuition-program-300000-troops/story?id=138819352</link>
-<guid isPermaLink="false">4fe22ceb6120296faa0b974a15814d5cacd21668e77263e71670de7932ee04ad</guid>
+<title>Justices divided over Trump policy of rapid deportations to 3rd countries</title>
+<link>https://abcnews.com/Politics/justices-divided-trump-policy-rapid-deportations-3rd-countries/story?id=138793697</link>
+<guid isPermaLink="false">3c2582c4385e1467ec63dba2002576d5db5ef0ec374e5fb54201be8c0c621e07</guid>
 <source>ABC News Top Stories</source>
 <category>world</category>
-<pubDate>Thu, 10 Dec 2026 21:50:25 +0000</pubDate>
-<description>The Pentagon is weighing cuts to Tuition Assistance, a key military education benefit used by some 300,000 troops annually.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/tuition-assistance-ht-jt-261210_1796925383557_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/tuition-assistance-ht-jt-261210_1796925383557_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>Trump made honorary FBI agent as he visits Quantico</title>
-<link>https://abcnews.com/Politics/trump-named-honorary-fbi-agent-visits-quantico-source/story?id=138811509</link>
-<guid isPermaLink="false">0cedf6cf2e0be567dead9d8f5ab02ad66e637ec2147bc6478c600114c735deb9</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 10 Dec 2026 18:52:38 +0000</pubDate>
-<description>The designation is ceremonial in nature.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/trump-fbi-gty-jt-261210_1796927414411_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/trump-fbi-gty-jt-261210_1796927414411_hpMain_16x9_1600.jpg" medium="image"/>
-</item>
-<item>
-<title>WATCH: Top questions about looming government shutdown answered</title>
-<link>https://abcnews.com/video/138819778</link>
-<guid isPermaLink="false">f126b18e5f4c4f10cd83384b46869b4d1c8362eba7a2e686158efbeb5f1d05b1</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 10 Dec 2026 17:00:06 +0000</pubDate>
-<description>ABC News' Sam Sweeney, Steven Portnoy and Alex Presha answer some of the biggest questions people are searching for regarding a potential government shutdown.</description>
-<enclosure url="https://s.abcnews.com/images/Politics/261210_abcnl_10a_shutdown_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/Politics/261210_abcnl_10a_shutdown_hpMain_16x9_1600.jpg" medium="image"/>
+<pubDate>Thu, 10 Dec 2026 16:01:35 +0000</pubDate>
+<description>The Supreme Court is considering a challenge to Trump administration deportations to so-called third countries often without notice or opportunity to challenge the move.</description>
+<enclosure url="https://s.abcnews.com/images/US/deportation-ht-gmh-260818_1787084576470_hpMain_16x9_1600.jpg" type="image/jpeg"/>
+<media:content url="https://s.abcnews.com/images/US/deportation-ht-gmh-260818_1787084576470_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>Meghan's father enters pleas over child sex abuse material charges</title>
@@ -684,17 +728,6 @@
 <description>Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.</description>
 <enclosure url="https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610" medium="image"/>
-</item>
-<item>
-<title>WATCH: Texas deputy injured after suspect set liquid on fire and throws it, police say</title>
-<link>https://abcnews.com/video/138799758</link>
-<guid isPermaLink="false">b2e105630d5b664524d7f43371a763639e4997dcec2e950037351712dc537b17</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Thu, 10 Dec 2026 00:58:03 +0000</pubDate>
-<description>The suspect fled the scene, was taken into custody the next day and is now facing charges.</description>
-<enclosure url="https://s.abcnews.com/images/WNT/261209_wn_ault_deputy_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/WNT/261209_wn_ault_deputy_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>WATCH: Nicky Hilton’s lobster salad comment sparks online etiquette debate &amp; other stories</title>
@@ -772,17 +805,6 @@
 <description>Donald Trump's net worth has fallen to its lowest level this year following a sell-off in cryptocurrency and a drop in the value of his investments.</description>
 <enclosure url="https://e3.365dm.com/25/05/1920x1080/skynews-trump-meme-coin-crypto_6924709.jpg?20250523033958" type="image/jpeg"/>
 <media:content url="https://e3.365dm.com/25/05/1920x1080/skynews-trump-meme-coin-crypto_6924709.jpg?20250523033958" medium="image"/>
-</item>
-<item>
-<title>WATCH: Ceiling collapses on firefighters inside burning home, and still rescue animals</title>
-<link>https://abcnews.com/video/138770484</link>
-<guid isPermaLink="false">bac330a5ba9bedc0146307d64fe637e3da043fc56d2f76212ede1c7ecc9157ed</guid>
-<source>ABC News Top Stories</source>
-<category>world</category>
-<pubDate>Wed, 09 Dec 2026 01:32:05 +0000</pubDate>
-<description>Firefighters saved three people, six dogs and four cats from the Fresno, California, home.</description>
-<enclosure url="https://s.abcnews.com/images/WNT/261208_wn_ceiling_collapses21_hpMain_16x9_1600.jpg" type="image/jpeg"/>
-<media:content url="https://s.abcnews.com/images/WNT/261208_wn_ceiling_collapses21_hpMain_16x9_1600.jpg" medium="image"/>
 </item>
 <item>
 <title>British troops dig trenches on Estonia's border to counter possible Russian attacks</title>
