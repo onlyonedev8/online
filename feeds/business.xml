@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix</title>
+<link>https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix</link>
+<guid isPermaLink="false">283d313c70b3620c481041d5e71bbb5caec88f3b19092cdd55409b34ddfd99b3</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Sun, 13 Dec 2026 15:01:03 +0000</pubDate>
+<description>Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png" medium="image"/>
+</item>
+<item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 13 Dec 2026 14:25:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Sports betting reportedly linked to increases in US bankruptcy, suicide</title>
+<link>https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide</link>
+<guid isPermaLink="false">befae43d60ed91a257d5547b175aa974e172e4e38ff09cb64772e268163d4132</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 13 Dec 2026 12:15:00 +0000</pubDate>
+<description>“For the average citizen, online sports betting is inescapable,” the report said.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Australian PM to discuss wave of cyberattacks with AI chiefs at G-20</title>
+<link>https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20</link>
+<guid isPermaLink="false">0cbf7f04e7cf19e89689da3726ded2ffc9e022e4d0ceee7a4ea5898da8ad048d</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 13 Dec 2026 10:11:00 +0000</pubDate>
+<description>Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</title>
+<link>https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit</link>
+<guid isPermaLink="false">4ab5c3039cbcaa967394705eb3393f0907816a11dd37e7b45ac17f2852675883</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 13 Dec 2026 07:07:00 +0000</pubDate>
+<description>The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" medium="image"/>
+</item>
+<item>
 <title>How AI Is Hunting Bugs in Crypto Code and Cryptography</title>
 <link>https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography</link>
 <guid isPermaLink="false">1f0e104b5c89d33079a5d0510728a187ad2b14a4eb9a2577ac837bee6451f12a</guid>
@@ -35,17 +90,6 @@
 <description>Every leader also wears the "chief repetition officer" hat, like it or not. But there are a number of reasons why that's a good thing.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-repeating-yourself-1226_g666002514.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-repeating-yourself-1226_g666002514.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Sat, 12 Dec 2026 13:19:00 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Coinbase chief Armstrong says crypto will become preferred currency of AI</title>
@@ -241,7 +285,7 @@
 <source>Banking Dive</source>
 <category>business</category>
 <pubDate>Fri, 11 Dec 2026 17:36:00 +0000</pubDate>
-<description>The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.</description>
+<description>The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to a sustainability report issued Thursday.</description>
 <enclosure url="https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp" medium="image"/>
 </item>
@@ -741,28 +785,6 @@
 <media:content url="https://imgproxy.divecdn.com/eVCgDlDD0W8OK2jsvKfiX3c8HxwSkipSNCmIG_qG_6I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NjcwNzM4MzcuanBn.webp" medium="image"/>
 </item>
 <item>
-<title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
-<link>https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets</link>
-<guid isPermaLink="false">3fe554b9ebcb17df3ae92956bf772a44de631e82e66f252101d025c4e5d8b6ce</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
-<description>Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" medium="image"/>
-</item>
-<item>
-<title>Aptos Labs names new CTO to lead post-quantum push</title>
-<link>https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push</link>
-<guid isPermaLink="false">2e390a6158408a2cb55fafc8a2319d646f58e0a9bd49c50c1d62a52b6a4a77c8</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
-<description>The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" medium="image"/>
-</item>
-<item>
 <title>Morning Minute: The Fed Hikes, Provides Forward Guidance</title>
 <link>https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance</link>
 <guid isPermaLink="false">f4a5a11102803bd30aa5e4afe9db62eb11c8373b0ef302a429f50e522feef07e</guid>
@@ -794,17 +816,6 @@
 <description>An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/bitcoin-whale-decrypt-style-03-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/bitcoin-whale-decrypt-style-03-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Ethereum Foundation sets first Kernel funding review for Q2 2027</title>
-<link>https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure</link>
-<guid isPermaLink="false">f3b014467a1b206c214292494496d1a8f430ee957746e18456d5776e53a279e0</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 13:20:33 +0000</pubDate>
-<description>The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg" medium="image"/>
 </item>
 <item>
 <title>BofA’s Moynihan: ‘We’re doing what we said we’d do’</title>
@@ -1036,16 +1047,5 @@
 <description>Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-2-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-2-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect</title>
-<link>https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect</link>
-<guid isPermaLink="false">c6a658e62ae2342e197927ce520cf2ebd0654949ed8af2c8d69d83d435db1d01</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 08 Dec 2026 19:16:03 +0000</pubDate>
-<description>Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg" medium="image"/>
 </item>
 </channel></rss>
