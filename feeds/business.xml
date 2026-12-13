@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>How AI Is Hunting Bugs in Crypto Code and Cryptography</title>
+<link>https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography</link>
+<guid isPermaLink="false">1f0e104b5c89d33079a5d0510728a187ad2b14a4eb9a2577ac837bee6451f12a</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Sat, 12 Dec 2026 15:01:03 +0000</pubDate>
+<description>AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_5-pID_4.png" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_5-pID_4.png" medium="image"/>
+</item>
+<item>
+<title>Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose</title>
+<link>https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose</link>
+<guid isPermaLink="false">cc639a28076ea30a9f01d56e910a35776e7138b6f21aede1e9644f4b62765b1a</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Sat, 12 Dec 2026 15:00:16 +0000</pubDate>
+<description>▶ Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers’ post-quantum design includes a “tripwire” that could switch off elliptic curve spending. Shinobi, who first called the design “coercive,” explains exactly what he means, why he wants the tripwire removed or made optional, and why users should get maximal optionality while there’s still zero information on what a quantum attack actually costs. Thanks to Plaud for sponsoring BMTV! Get 20% off the Plaud Note Pin S through November 30 → https://plaud.ai/BMTV Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 0:00 Shinobi on the Core Developers’ Post-Quantum Proposal 0:45 What the Tripwire Is and Why It’s Included 2:31 No XPUB: The Trade-Offs of SHRINCS Signatures 4:39 Zero Information on the Cost of a Quantum Attack 7:35 The Case for Making the Tripwire Optional 10:23 Why Shinobi Calls the Design Coercive 15:19 Hybrid Signatures and the “Triple-Bagged” Option 17:24 The HOLD Act and the Risk of a Chain Split 19:08 How the Upgrade Affects Multisig and Custody 23:02 Leaf Version vs. Opcode and the Tripwire DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
+<enclosure url="https://img.youtube.com/vi/XPUGbtlr7UU/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/XPUGbtlr7UU/hqdefault.jpg" medium="image"/>
+</item>
+<item>
+<title>Stop Getting Frustrated When You Have to Repeat Yourself — Here’s Why the Greatest Leaders Do It</title>
+<link>https://www.entrepreneur.com/building-a-business/stop-getting-frustrated-when-you-have-to-repeat-yourself-heres-why-the-greatest-leaders-do-it</link>
+<guid isPermaLink="false">8ed886a97f52cc00442bb319b431b5355407b5859c60e48b20364a7a5ff9ab37</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+<description>Every leader also wears the "chief repetition officer" hat, like it or not. But there are a number of reasons why that's a good thing.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-repeating-yourself-1226_g666002514.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leadership-repeating-yourself-1226_g666002514.jpg" medium="image"/>
+</item>
+<item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sat, 12 Dec 2026 13:19:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Coinbase chief Armstrong says crypto will become preferred currency of AI</title>
+<link>https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai</link>
+<guid isPermaLink="false">07ec827dff0c21fd3803ce5b58b82a9fdde54ef897c4d889230d195a2035b609</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sat, 12 Dec 2026 12:02:00 +0000</pubDate>
+<description>Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" medium="image"/>
+</item>
+<item>
 <title>Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report</title>
 <link>https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report</link>
 <guid isPermaLink="false">c204a499d244404d5fac6daeda66bba109ab7bc1922fc6cc1a57506afa93d60c</guid>
@@ -68,17 +123,6 @@
 <description>B2B deals take months to close, but five early signals can show whether your PR is reaching buyers long before your pipeline does.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/is-your-pr-working-1226_g2302411361.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/is-your-pr-working-1226_g2302411361.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 11 Dec 2026 21:57:21 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>US lawmaker moves to block CFTC’s prediction market framework</title>
@@ -197,7 +241,7 @@
 <source>Banking Dive</source>
 <category>business</category>
 <pubDate>Fri, 11 Dec 2026 17:36:00 +0000</pubDate>
-<description>The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to a sustainability report issued Thursday.</description>
+<description>The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.</description>
 <enclosure url="https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/DnMl27nlq3YJxEw_XDKWtCMp1m5s9L4JQrSTnMwToek/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMDUxMTA5LmpwZw==.webp" medium="image"/>
 </item>
@@ -299,17 +343,6 @@
 <description>Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>There’s a Diagnostic Gap in Business. Here’s Why Capable Leaders Keep Solving the Wrong Problem.</title>
-<link>https://www.entrepreneur.com/business-news/theres-a-diagnostic-gap-in-business-heres-why-capable-leaders-keep-solving-the-wrong-problem</link>
-<guid isPermaLink="false">fc388f313004ddd33f434f3a638414c151eeb2044e9bae5c07617beb34f78072</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
-<description>Even capable leaders can solve the wrong problem when they misread what's happening. Diagnostic Leadership addresses the gap between what leaders believe is happening and what's actually going on.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leaders-solving-wrong-problem-1226-g-85861509.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/leaders-solving-wrong-problem-1226-g-85861509.jpg" medium="image"/>
 </item>
 <item>
 <title>Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design</title>
@@ -587,17 +620,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do</title>
-<link>https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden</link>
-<guid isPermaLink="false">1571201188aa148ca9377f25ca6abe3f4d6ff0960e86c1dfd09beeee272d5ba0</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 21:03:11 +0000</pubDate>
-<description>Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Energy and finance newsletter writer Doomberg said Thursday that bitcoin could harden itself against quantum computing and AI codebreaking before banks and other “lazy institutions” do, in an interview on Bitcoin Magazine TV , days after fears about AI and cryptography drove the bitcoin price to its lowest level since 2024. The selloff began after the NSA, CISA and the White House Office of the National Cyber Director warned on Dec. 2 that AI advances affect “the security of some cryptography currently in use.” The bitcoin price fell toward $42,000 on Friday evening, Dec. 4. “Bitcoin could harden itself before all the other lazy institutions do and you could end up being the cleanest shirt in the closet, so to speak,” Doomberg said. A belief system under challenge Doomberg said he and his colleagues wrote about the subject before it went mainstream, in a newsletter piece called “Race to Zero” published Dec. 1. The piece responded to a 167-page investor letter from Leopold Aschenbrenner of Situational Awareness that went viral on X and, Doomberg said, “flippantly” suggested that mining gold from asteroids could send gold to zero. “Both gold and Bitcoin acquire their value because of the belief of humans,” Doomberg said. Bitcoin’s digital nature puts it on the front line, he said. “Bitcoin is digital. Gold is physical. The digital aspects of Bitcoin are under assault.” “The underlying reality is the belief system itself was challenged last weekend,” Doomberg said. “And a durable and effective confrontation of that challenge is what the Bitcoin community needs. Full stop.” Doomberg said another factor made the weekend worse. “I think the situation was made worse in hindsight by what appears to have been a margin call on a Trump-affiliated stack of Bitcoin that had been pledged for some debt,” he said. On Friday, Trump Media paid $25 million to cover a margin call on its $200 million bitcoin-backed loan from Blockchain.com. He pointed to politics as a further hurdle, saying the president’s embrace of bitcoin and crypto before the election “brings with it a certain, let’s say, certain baggage that is going to be confronted when the Democrats take over Congress in January.” “You are who you keep company with,” he said. Still, Doomberg said the panic was not new. He has been “in and around the Bitcoin space since the mid-20 teens,” he said, and “it isn’t the first panic cycle, sell-off, Bitcoin is over narrative that we’ve seen.” Why bitcoin could move first When asked what the coming months look like for banks and brokerages facing a costly move to post-quantum security, Doomberg said, “In a world where Bitcoin is cracked, I mean, I like to say we’ll be standing in a long line of other problems society needs to address, including antiquated banks, planes that fly on floppy drives.” He warned that the U.S. could not stop the race on its own. “The Chinese aren’t th</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Doomberg-Says-Bitcoin-Could-Harden-Itself-Against-Quantum-Before-Banks-Do.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Doomberg-Says-Bitcoin-Could-Harden-Itself-Against-Quantum-Before-Banks-Do.jpg" medium="image"/>
-</item>
-<item>
 <title>Ethereum weighs greater power for large validators to counter quantum threats</title>
 <link>https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats</link>
 <guid isPermaLink="false">9aa0e862e77125a5eb7b6cb39b7fdb91f3e5fb313af0b45f1e53050d6e42071d</guid>
@@ -794,17 +816,6 @@
 <description>The longtime CEO, speaking Wednesday at a Goldman conference, didn’t address a recent report of investor dissatisfaction but said his eventual successor must possess the ability to juggle all that comes with the role.</description>
 <enclosure url="https://imgproxy.divecdn.com/V90ewVaBD7uFy7NCaj2JadQxBG5vbjUq-17Q5mr__U4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg0Mzc1OTg1LmpwZw==.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/V90ewVaBD7uFy7NCaj2JadQxBG5vbjUq-17Q5mr__U4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg0Mzc1OTg1LmpwZw==.webp" medium="image"/>
-</item>
-<item>
-<title>Dolomite’s USD1 pool has less than a cent available for withdrawals</title>
-<link>https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch</link>
-<guid isPermaLink="false">3cf1ee942bca4478dbebcf090abe4f94b20a6fb950ddf1b48c472f3c2e2a9b02</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 12:49:50 +0000</pubDate>
-<description>World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg" medium="image"/>
 </item>
 <item>
 <title>EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs</title>
@@ -1036,16 +1047,5 @@
 <description>Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Microsoft Wants Governments to Put Legal Limits on AI Development</title>
-<link>https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development</link>
-<guid isPermaLink="false">551779b1c550febcef88b3d198c63e1ea63af60d49f092e4787526efce01b69b</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 08 Dec 2026 18:36:03 +0000</pubDate>
-<description>Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/microsoft-decrypt-style-01-gID_7.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/microsoft-decrypt-style-01-gID_7.png" medium="image"/>
 </item>
 </channel></rss>
