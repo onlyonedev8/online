@@ -4,15 +4,323 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>What the little 'N' icon means on your Android device</title>
-<link>https://www.engadget.com/2338810/android-device-n-icon-meaning-explained</link>
-<guid isPermaLink="false">390f72ed2bab3292290efded96173343ec31a7499f4c59c830fdbc6be4daceaa</guid>
+<title>How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK</title>
+<link>https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict</link>
+<guid isPermaLink="false">71c29b77c60a5d661885ba484c5849e56b50d9c48be79b7acb6285ebb120f25b</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 07:41:12 +0000</pubDate>
+<description>Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thwarted. The UK government’s announcement that Russia – through a group named FSB Centre 16 – was almost certainly behind a cyber-attack on a British energy target in June is the first time Moscow has been officially blamed for a cyber-attack of that kind. But it is just the latest twist in an ongoing hybrid conflict involving what strategists call “sub-threshold” acts. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=02c28030f9fda4ac083e50b08146a330" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=02c28030f9fda4ac083e50b08146a330" medium="image"/>
+</item>
+<item>
+<title>Consultant replaced flying toasters screensaver with flying password humiliation</title>
+<link>https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010</link>
+<guid isPermaLink="false">1691c8ba316f9a593695b245628214224774e6f6145a77ab85f39fe0c1e2ae45</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 06:29:00 +0000</pubDate>
+<description>Welcome to another working week, which The Register likes to open by asking the question " Who, Me? " – which is also the name of this very column in which we share your stories of workplace mistakes, japes, and escapes. This week, we meet a reader we'll Regomize as "Sherman," who told us that in the late 1990s he worked for a US-based consultancy that was growing so fast its recruitment processes became a bit hit and miss. "They hired people who may have had some of the technical skills but lacked management skills... and all people skills for that matter," Sherman told The Register. On one job, Sherman was sent out of state to perform a massive project moving a Novell Netware and Groupwise ship to Windows NT and Exchange. Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. "Upon arrival, I found him overbearing," Sherman wrote. "He treated everyone else on the team as his kids – in a deprecating way." This leader also liked to brag about his amazing technical and security skills, and how he was born to do this job. Those who worked with him quickly found many reasons to dispute the manager's self-assessment. "It was quickly apparent that he was one of those hires the firm had made because they needed a skill set at any cost, regardless of the personality baggage that was dragged along with it," Sherman suggested. The team working on the project settled into a routine. Each morning they would set up their laptops around a large U-shaped desk and the project lead would brag about his work on other gigs, before turning to the state of the project. The consultants would then get a coffee and get to work. After about a week of watching the project lead preen, Sherman's residual annoyance got the better of him and he decided to have some fun. His weapon of choice was the Windows screensaver, which at the time could be deactivated with its own password – a credential that back in the day was unique and was not required to log onto a PC or network. Sherman told us that Windows stored the screensaver password in a known location, with weak encryption that a well-known utility quickly defeated. The consultancy's security was also a little shabby because the asset sticker on each company laptop included the machine's hostname. That piece of information and some lax permission settings meant Sherman could access the folder containing the screensaver password, which he then decrypted. During a moment when the project leader left his laptop unattended, Sherman used the password and changed the screensaver from the iconic Flying Toasters animation to an endlessly scrolling string of text: the stolen password. Sherman got this all set up before the next meeting around the U-shaped table, in anticipation of his fellow consultants appreciating the prank "I watched him out of the corner of my eye, to catch his reaction, and it was almost immediate," Sherman confessed. "I enjoyed watching him look around a lit</description>
+<enclosure url="https://image.theregister.com/?imageId=247949&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=247949&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>AI tripled our hardware bills in a year, wails Wikimedia Foundation</title>
+<link>https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307</link>
+<guid isPermaLink="false">3ff53a9f70a6d72f0ec909e8fd34ebde06b0d7efa7d8ec1ad64d0bea561a5ffa</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 06:12:56 +0000</pubDate>
+<description>The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year and that it sees “no sign of easing in the near future.” The foundation operates 13 open knowledge projects, among them Wikipedia, Wiktionary, the Wikimedia Commons image library and the open source data repository Wikidata. Those projects attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10 th or 11 th most visited in the world. The foundation proudly points out it is the only non-profit to operate such popular sites. Wikimedia hosts its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy. But it’s not cheap. “Hardware prices have skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers,” the org wrote in a post published last Friday. “For the last couple of years, we have spent $4 to $5 million annually on hardware purchases alone, now rising to $13 million this fiscal year, with costs likely increasing further in the future.” “We now face a new reality,” the post continues. “In a world where even large, for-profit companies are struggling to compete with global tech giants for hardware components, the Wikimedia Foundation is also having to allocate a greater proportion of our budget toward infrastructure.” Some of that spending goes on hardware to serve the AI bots and other scrapers that visit the foundation’s sites and have “driven up costs over the last two years.” “Even with improved filtering to block abusive traffic, we still see periodic spikes in automated traffic that threaten to consume a disproportionate share of resources,” the post states. The org isn’t opposed to all forms of AI: its post reveals that it’s working on self-hosted LLMs it will offer to “trusted community developers … to support the responsible use of AI .” One such use is a tool called AI Source Verifier that can check if sources cited in Wikipedia articles accurately describe claims on the page. “We want to make the platform available to more community members for similar projects – but again, all of this will require more server capacity and hence more hardware (in this case also including GPUs),” the post notes. To make this all happen, the foundation has started using various ways to cut costs, including “adding other suppliers and streamlining server configurations to allow us to buy more in bulk.” “We have purchased equipment up front to secure pricing ahead of further increases, and substituted alternative components that are less constrained in supply,” the post adds. Another tactic is considering if the foundation can use some equipment for longer, and considering “which servers are best retired earlier.” “We are also exploring potential strategies to use hardware to support mission-critical tasks within the first few years of implementation and th</description>
+<enclosure url="https://image.theregister.com/?imageId=5316312&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316312&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses</title>
+<link>https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks</link>
+<guid isPermaLink="false">4ccba151aa3759f5fdbfec54908a4157aa9ae89a3c844c2f42c9d16bba37e650</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 05:10:05 +0000</pubDate>
+<description>Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2376ecb7e702a31d75f9d805e6571359" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2376ecb7e702a31d75f9d805e6571359" medium="image"/>
+</item>
+<item>
+<title>Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17</title>
+<link>https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299</link>
+<guid isPermaLink="false">6d0b55d3f1f9619aefc70453fd50636e2fe05abb87c672dfb3409ff84868b03b</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 04:50:21 +0000</pubDate>
+<description>Cisco has followed Cloudflare and decided to stop offering DNS services in Belgium. A brief knowledge base article dated December 10 delivered the news. “Effective December 17, 2026: Due to a court order in Belgium requiring the implementation of blocking measures to prevent access within Belgium to certain domains, the OpenDNS service will not be available to users in Belgium,” the document reads. “Cisco has appealed this decision, and the legal proceedings remain ongoing.” As The Register reported last week, the proceedings involve DAZN and The 12th Player, which have secured a court order that allows them to request DNS-level blocks on entities that facilitate access to online content that infringes copyright. DAZN is a streaming platform that pays billions for the rights to show football and other sports. The 12 th Player is its Belgian partner. Both want to prevent access to pirate sites that illegally stream sports and last year convinced a Belgian court that DNS resolvers – service providers that map website addresses to IP addresses – must act to block access to pirate sites whenever asked. DNS providers argue it’s not their job to police the web by blocking access to sites that DAZN or anyone else says is dodgy. Cloudflare quit Belgium rather than take on the role of content regulator and now Cisco has done likewise. Both Cloudflare and Cisco offer free DNS services for consumers and some businesses. Cisco offers its OpenDNS service – accessible at 208.67.222.222 and 208.67.220.220 – as an important adjunct to some of its other security offerings. Quitting Belgium therefore makes life a little harder for Cisco’s security sales force. David Huberman, a Technical Engagement Director in the office of the CTO and ICANN, used his personal LinkedIn page to lament the situation. “Each of these decisions is an outcome of ill-considered court orders that require recursive resolver operators to change DNS answers whenever an intellectual property rights holder asks,” he wrote on Sunday. “Each exit leaves fewer resolver choices in Europe.” Huberman also thinks the bans are futile. “Pirated streams, meanwhile, are still available at the source, and EU users only need change a few settings to access them,” he wrote, before offering an alternative course of action. “The stability and resilience of the DNS continue to be weakened by EU courts bowing to the enforcement choices of intellectual property rights holders. Enforcement needs to happen closer to the source, via the infrastructure elements that have contracts with operators of pirated streams.” That passes the problem to entities such as hosting companies and carriers – ICANN recently strengthened its policies around DNS abuse – which it defines as facilitating malware, botnets, pharming, phishing, or spam – but explicitly rules out acting as a content regulator because it feels that’s a role other institutions already have a mandate to perform. Sorting out the Belgian situation is therefore a j</description>
+<enclosure url="https://image.theregister.com/?imageId=5316304&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316304&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone</title>
+<link>https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone</link>
+<guid isPermaLink="false">2d60965df42c780d152ecd68cdd6f4da4647688c5810183daef0797568a8494e</guid>
 <source>Engadget</source>
 <category>technology</category>
-<pubDate>Sun, 13 Dec 2026 17:45:00 +0000</pubDate>
-<description>If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg" medium="image"/>
+<pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+<description>A hidden tool can help you locate spots your network doesn't reach.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg" medium="image"/>
+</item>
+<item>
+<title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
+<link>https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</link>
+<guid isPermaLink="false">4293f371b708f6d108b3a5a53a8214fdf3385ffd3375fcbb05f902bcfb433bea</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
+<description>Australian retail giant Woolworths says cyberattacks have left it reliant on “a combination of system-driven and manual procedures to ensure stock continues to flow into stores.” In a Monday stock market filing [PDF], the company makes it clear that it’s suffered two cyberattacks, one on December 4 and another on December 8 . The first saw the retailer take down its loyalty program, the second saw it temporarily shutter e-commerce operations. The December 8 incident also caused what Woolworths described as “disruption to distribution centre and store operations” and a subsequent “impact on availability across stores “in Australia and New Zealand.” That’s compliance speak for “we can’t get all products into supermarkets right now.” Which is no small matter given Woolworths has at least 35 percent of the Australian grocery market. “All distribution centres remain open, stock is flowing into stores and we are leveraging our network to adjust source of supply and progressively address availability by product category and state,” the statement reveals. The chain hasn’t offered any details about the incidents and says it is “not yet able to provide a timeline on when all services and systems will be restored but is working as quickly as possible to restore systems and e-commerce operations in a staged, safe and secure way.” Until then, manual processes – reportedly Google Sheets – are helping to keep food flowing in the run-up to Christmas. Search for MH370 resumes The search for missing Malaysian Airlines flight MH370 has resumed. The Boeing 777 disappeared in March 2014, sparking extensive searches of the Indian Ocean that failed to find the plane and its 239 passengers and crew. The government of Malaysia authorized further searches and the nation’s Ministry of Transport last week announced the resumption of the effort to find the plane. Marine robotics outfit Ocean Infinity is again conducting the search, in an area south and west of Australia. A search that ended in January 2026 covered around half of the planned search area without finding the plane. It’s thought that the plane suffered a failure of some sort that left its crew incapacitated and saw the 777 fly until its fuel ran out and then crash into the ocean. Analysis of pings to satellites informed decisions about the search zones in the Indian Ocean. Parts of the plane washed up in Africa and analysis of drift patterns from the suspected crash site reinforced theories of the location where the plane’s journey ended. But searches of the sea floor have never found the plane. Malaysia’s government has vowed to find the 777 and solve the riddle of the flight’s fate. Korean giants back local AI chipmaker Rebellions South Korea’s SK Telecom last week announced it had racked and stacked 40 servers running the Rebell 100 NPU developed by local company rebellions.ai which offers rack-scale systems for inferencing workloads. Deputy Minister for Information and Communication Policy Lee Do-kyu hailed</description>
+<enclosure url="https://image.theregister.com/?imageId=5316296&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5316296&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>What personal computers looked like in the '80s vs. today</title>
+<link>https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today</link>
+<guid isPermaLink="false">5cff7f3831911aa03d26bc34b71864c9891f1177feb4547f51f4cd2b8bb6486e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
+<description>PC pricing, power and aesthetics have changed drastically since the 1980s.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg" medium="image"/>
+</item>
+<item>
+<title>One leftover folder could be hogging gigabytes after a Windows 11 update</title>
+<link>https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update</link>
+<guid isPermaLink="false">22596b131265fb9243547bb6b8cc8a1a52d2e8dd2be00aeda07f93bf2a364ceb</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:45:00 +0000</pubDate>
+<description>Windows.old is likely the culprit.</description>
+<enclosure url="https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg" medium="image"/>
+</item>
+<item>
+<title>The clever way you can turn any smartphone into a pocket-sized thermal camera</title>
+<link>https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera</link>
+<guid isPermaLink="false">dd21f0cb04790b4d915d3ce29e11cb15677deb42d98d1299ba8f30701dd2e79a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:30:00 +0000</pubDate>
+<description>Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg" medium="image"/>
+</item>
+<item>
+<title>Never do these 10 things while on public Wi-Fi</title>
+<link>https://www.engadget.com/2337722/never-do-these-things-on-public-wifi</link>
+<guid isPermaLink="false">b1191de5560030bd7b9084ef41b669cdf20ff7a14b4c903e0b102d07b08c6ffc</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:15:00 +0000</pubDate>
+<description>Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.</description>
+<enclosure url="https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg" medium="image"/>
+</item>
+<item>
+<title>What happens when you plug too many things into your USB ports</title>
+<link>https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things</link>
+<guid isPermaLink="false">64481ce3fb8056327e30498d8a3cfef832a9022b22bed230a0316c8f48ac6cf3</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<description>You'll want to use powered USB hubs if you have a lot of devices to connect.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg" medium="image"/>
+</item>
+<item>
+<title>Why you need to stop blindly scanning public QR codes (and what to check first)</title>
+<link>https://www.engadget.com/2339150/stop-blindly-scanning-qr-codes</link>
+<guid isPermaLink="false">172fb8f0254c35e281a4b4ac84b74324384661f8a6349641390b93e2b851d993</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 23:45:00 +0000</pubDate>
+<description>Tempted to scan a mystery QR code you spot in the wild? Maybe don't.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-you-need-to-stop-blindly-scanning-public-qr-codes-and-what-to-check-first/l-intro-1796722871.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-you-need-to-stop-blindly-scanning-public-qr-codes-and-what-to-check-first/l-intro-1796722871.jpg" medium="image"/>
+</item>
+<item>
+<title>5 downsides of switching from Google to Microsoft</title>
+<link>https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft</link>
+<guid isPermaLink="false">88b3129b8f8b95b5ef1eec4a18c14891cf4b8f1f582c484cbc65716b651271ad</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 23:30:00 +0000</pubDate>
+<description>Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg" medium="image"/>
+</item>
+<item>
+<title>The useful food apps you probably never knew were available on Apple CarPlay</title>
+<link>https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay</link>
+<guid isPermaLink="false">480561bcf01eb7acb50262141ee410f3417b275eedb606e0f422beb47266e37e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 23:00:00 +0000</pubDate>
+<description>If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg" medium="image"/>
+</item>
+<item>
+<title>What to consider when using a portable projector in your home theater</title>
+<link>https://www.engadget.com/2338827/portable-projector-home-theater-considerations</link>
+<guid isPermaLink="false">bbb81b80e806c5dfa0c4f43f1531c184570cd481d07edeacd0695e680ca338e4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 22:30:00 +0000</pubDate>
+<description>There's more to setting up a portable home theater than finding a blank wall and pressing play.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-to-consider-when-using-a-portable-projector-in-your-home-theater/l-intro-1796636972.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-to-consider-when-using-a-portable-projector-in-your-home-theater/l-intro-1796636972.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services</title>
+<link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
+<guid isPermaLink="false">658406b11d0646afeb65a30b818ff61408c18a37713d900fff365f7e87b76a9a</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 22:22:10 +0000</pubDate>
+<description>Microsoft’s Azure storage service is in trouble and causing widespread failures for some users. Redmond’s status page reveals that “Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources.” That’s a bit of an understatement, because at the time of writing, 22:00 UTC, Microsoft’s status page reports at least a dozen services that are currently inaccessible: Azure Backup, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, Azure SQL Database, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machines, Virtual Machine Scale Sets, and Web Apps. Outages have hit all Azure locations other than China. Microsoft says the cause is likely failures in a Host Agent, called “RDAgent,” which manages the servers that support Azure Storage. “This component … is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests,” Microsoft explained. Microsoft has spotted “indications of memory corruption within the Host Agent” and thinks a recent software or configuration change included a bug that caused the problem. The company is yet to nail down the cause of the incident but when it stopped deploying updates, “confirmed that the rate of new server failures has stabilized.” Or in other words: “We broke our own cloud while trying to upgrade it.” In its latest status update, Microsoft says it’s validated a recovery procedure that fixes the host agent and allows servers to resume proper operations without a reboot. “These servers have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.” But Redmond says full recovery for all customers will take at least three hours. “This remains a preliminary estimate, not a confirmed restoration time,” Microsoft warned. “Individual recovery timelines will vary depending on the affected infrastructure, and some customers may recover sooner.” This incident comes a month after Microsoft’s Office 365 took the weekend off , again because of a code change that included bugs . An October code change broke Exchange Admin Center and in September another bad update broke Microsoft’s hybrid clouds in late September. We’ve reported Redmond using the same excuse for service disruptions impacting Outlook and GitHub . We’ve also spotted AWS and Google pushing disruptively bad code into production. Hyperscale cloud operators claim they’re masters of resilience and will therefore deliver greater reliability and uptime than users can achieve themselves. This incident, and other previous outages, shows they don’t always live up to those promises. One saving grace in this incident is that Microsoft’s initial analysis has found n</description>
+<enclosure url="https://image.theregister.com/?imageId=257741&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=257741&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>We’ve tried everything to get off our phones. These 15 things work (and make great gifts)</title>
+<link>https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas</link>
+<guid isPermaLink="false">e658fc86b9d87f233077b0a27f3d349d95f9927f197742b672a39600ac8a140f</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 22:15:47 +0000</pubDate>
+<description>Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts – obsessively tested Logging off is en vogue. From touting analog bags to playing vinyl records , many of us are tired of living life behind a screen. So 2026 may be the ideal year to gift some low-tech entertainment instead of the newest iPhone. These days, we’re all trying to connect with the “real world” more, and the latest string of tech outages has been a good nudge to buy stuff that won’t glitch. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/39315886bd6d22fce36c1249c9ce152e0d5d9375/66_0_2359_1887/master/2359.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bd83c1838c01797f7edb5606e48454c" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/39315886bd6d22fce36c1249c9ce152e0d5d9375/66_0_2359_1887/master/2359.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bd83c1838c01797f7edb5606e48454c" medium="image"/>
+</item>
+<item>
+<title>How to get better results from Claude</title>
+<link>https://www.engadget.com/2338825/how-get-better-results-claude</link>
+<guid isPermaLink="false">ba9c66d0c40d65bff84b9a409ac139f9c3146f3d0376b675eec9adc80fd88f6b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 22:15:00 +0000</pubDate>
+<description>With these tips, you'll be a Claude pro before long.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-get-better-results-from-claude/l-intro-1796670324.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-get-better-results-from-claude/l-intro-1796670324.jpg" medium="image"/>
+</item>
+<item>
+<title>5 Android phones with more RAM than the Samsung Galaxy S26</title>
+<link>https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26</link>
+<guid isPermaLink="false">77b43a88ef9fbff62cd1595e3cbe8496155bfceaa5b7ecfdd775abf42abe7e8f</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 22:00:00 +0000</pubDate>
+<description>The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more. If so, these are some phones to consider.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-android-phones-with-more-ram-than-the-samsung-galaxy-s26/l-intro-1796367858.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-android-phones-with-more-ram-than-the-samsung-galaxy-s26/l-intro-1796367858.jpg" medium="image"/>
+</item>
+<item>
+<title>Is Amazon down or is it just your network? Here's how to check</title>
+<link>https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues</link>
+<guid isPermaLink="false">8fe57676e74f0bbc2df206f1616736573cb440b57579caab93db507edf252d4b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 21:45:00 +0000</pubDate>
+<description>Find out if an Amazon outage is behind your loading errors by checking user reports and official status pages, then work through simple fixes for your setup.</description>
+<enclosure url="https://www.engadget.com/img/gallery/is-amazon-down-or-is-it-just-your-network-heres-how-to-check/l-intro-1796739618.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/is-amazon-down-or-is-it-just-your-network-heres-how-to-check/l-intro-1796739618.jpg" medium="image"/>
+</item>
+<item>
+<title>What to do if your Samsung Weather app is showing the wrong location</title>
+<link>https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do</link>
+<guid isPermaLink="false">46d3e67a944e8efd6b2bebc452020f5f559640e452595a6cef2450c3e836f94c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 21:30:00 +0000</pubDate>
+<description>Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-to-do-if-your-samsung-weather-app-is-showing-the-wrong-location/l-intro-1796738934.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-to-do-if-your-samsung-weather-app-is-showing-the-wrong-location/l-intro-1796738934.jpg" medium="image"/>
+</item>
+<item>
+<title>Don't overspend on an expensive PC case when a cheaper one works just as well</title>
+<link>https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well</link>
+<guid isPermaLink="false">8020e31be0b24d83270b46d0f647e3d6554bc0ee1a22ee1a3e8b75cc6973f33e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 21:15:00 +0000</pubDate>
+<description>Don't let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.</description>
+<enclosure url="https://www.engadget.com/img/gallery/dont-overspend-on-an-expensive-pc-case-when-a-cheaper-one-works-just-as-well/l-intro-1796731233.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/dont-overspend-on-an-expensive-pc-case-when-a-cheaper-one-works-just-as-well/l-intro-1796731233.jpg" medium="image"/>
+</item>
+<item>
+<title>What is Apple's iCloud Activation Lock and can it be removed?</title>
+<link>https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock</link>
+<guid isPermaLink="false">a540ef2250b5cb7dd56af90640b86604fe525629b1dedebc71953ef2e200df22</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
+<description>Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-is-apples-icloud-activation-lock-and-can-it-be-removed/l-intro-1796584447.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-is-apples-icloud-activation-lock-and-can-it-be-removed/l-intro-1796584447.jpg" medium="image"/>
+</item>
+<item>
+<title>5 Android Auto apps for listening to music and podcasts</title>
+<link>https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts</link>
+<guid isPermaLink="false">8f1f6eb163baff3dad5d11a1bb7ce31f4ad874280df4ab3351089221c41c395f</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 20:45:00 +0000</pubDate>
+<description>If you're looking for something to listen to on your next drive, there's more to Android Auto than just Spotify and YouTube Music.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-android-auto-apps-for-listening-to-music-and-podcasts/l-intro-1796414742.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-android-auto-apps-for-listening-to-music-and-podcasts/l-intro-1796414742.jpg" medium="image"/>
+</item>
+<item>
+<title>How far can Bluetooth actually reach? The real answer might surprise you</title>
+<link>https://www.engadget.com/2338820/how-far-can-bluetooth-reach</link>
+<guid isPermaLink="false">eec27b0707c95f1b1c2edf1833e9bc6d16f96b0ed9d93681b212a0ab36277eea</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 20:30:00 +0000</pubDate>
+<description>Bluetooth as it exists in most consumer electronics have an approximate range of 33 feet, but thick walls and other wireless devices nearby can hinder it.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg" medium="image"/>
+</item>
+<item>
+<title>How to listen to music on your Roku TV with the screen off</title>
+<link>https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off</link>
+<guid isPermaLink="false">0b77a0ad5bb0963ec677bf04296f69ddcdb9403c9508cc4221fbe457e57c1156</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 20:15:00 +0000</pubDate>
+<description>Don't waste electricity lighting up your TV just to play a playlist. Learn how to turn off your Roku TV screen during audio playback - even from standby.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-listen-to-music-on-your-roku-tv-with-the-screen-off/l-intro-1796720227.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-listen-to-music-on-your-roku-tv-with-the-screen-off/l-intro-1796720227.jpg" medium="image"/>
+</item>
+<item>
+<title>What's the difference between malware, spyware and ransomware?</title>
+<link>https://www.engadget.com/2338989/malware-spyware-ransomware-differences</link>
+<guid isPermaLink="false">5ae7f6992354eb7cefc1debd514cf23fd8c02331070d58479289869aa795f2df</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 20:00:00 +0000</pubDate>
+<description>Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device.</description>
+<enclosure url="https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg" medium="image"/>
+</item>
+<item>
+<title>Justice made more music for GTA VI than the rest of their albums combined</title>
+<link>https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview</link>
+<guid isPermaLink="false">f39ba0158385aaf494c59da56ef5468384a5af2963c1d86536d6b3901464e3a7</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 19:43:13 +0000</pubDate>
+<description>Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about it. The process of recording the score took about two years, and Justice joked that they recorded more music for the game than they have throughout the rest of their 25-year career. But they also said it was probably impossible to know for sure, since the score is largely modular, consisting of loops and sequences that could be recombined as … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>A very tiny gift guide: 19 little things that we’re not calling stocking stuffers</title>
@@ -26,103 +334,15 @@
 <media:content url="https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c14bcb2f372f2271649dbf711087aec" medium="image"/>
 </item>
 <item>
-<title>4 ways to improve the audio quality on your Apple TV 4K</title>
-<link>https://www.engadget.com/2338808/ways-to-improve-audio-quality-apple-tv-4k</link>
-<guid isPermaLink="false">dee6efe75c030c882096a9106a5f8430333ebd54e21129e4d4e311a7b08e0bd3</guid>
-<source>Engadget</source>
+<title>Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment</title>
+<link>https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say</link>
+<guid isPermaLink="false">c82afa0ae6df1fb6cd0e9f37c5208e3e667b666139101044bffcfe3dcdd6cba5</guid>
+<source>The Guardian Technology</source>
 <category>technology</category>
-<pubDate>Sun, 13 Dec 2026 17:30:00 +0000</pubDate>
-<description>The Apple TV streaming box makes watching stuff simpler, but there are still a few settings that could make movies and shows sound a bit better.</description>
-<enclosure url="https://www.engadget.com/img/gallery/4-ways-to-improve-the-audio-quality-on-your-apple-tv-4k/l-intro-1796415627.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/4-ways-to-improve-the-audio-quality-on-your-apple-tv-4k/l-intro-1796415627.jpg" medium="image"/>
-</item>
-<item>
-<title>10 Samsung Galaxy tablet widgets you probably didn't realize existed</title>
-<link>https://www.engadget.com/2337720/samsung-galaxy-tablet-widgets-didnt-realize-existed</link>
-<guid isPermaLink="false">ef133c3f68859e07008d42bbebff69fed1874c057f60e6199defa6dbe0453f02</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 17:15:00 +0000</pubDate>
-<description>Aside from the obvious favorites, your Galaxy tablet has lots of widgets to make your home screen come alive with useful info and toggles.</description>
-<enclosure url="https://www.engadget.com/img/gallery/10-samsung-galaxy-tablet-widgets-you-probably-didnt-realize-existed/l-intro-1796398255.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/10-samsung-galaxy-tablet-widgets-you-probably-didnt-realize-existed/l-intro-1796398255.jpg" medium="image"/>
-</item>
-<item>
-<title>Why your CarPlay GPS is showing the wrong location (and how to fix it)</title>
-<link>https://www.engadget.com/2338807/apple-carplay-fix-wrong-gps-location</link>
-<guid isPermaLink="false">44aec4a0ffe9006056c7c40b6ebf001356a7d6b5c480033bf1c1fed8c20005b8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 17:15:00 +0000</pubDate>
-<description>Find out why Apple CarPlay shows the wrong GPS location on your car screen, and learn what you can do to get your directions back on course for the next drive.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-carplay-gps-is-showing-the-wrong-location-and-how-to-fix-it/l-intro-1796412534.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-carplay-gps-is-showing-the-wrong-location-and-how-to-fix-it/l-intro-1796412534.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple spent years saying Macs didn't need touchscreens. So what changed?</title>
-<link>https://www.engadget.com/2338804/apple-said-macs-dont-need-touchscreens-what-changed</link>
-<guid isPermaLink="false">db0635efcbbc3036214aa6af5f60e524b830d26af9f666a9726a8f462c0c2bd6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
-<description>Looks like Apple is in its experimental era.</description>
-<enclosure url="https://www.engadget.com/img/gallery/apple-spent-years-saying-macs-didnt-need-touchscreens-so-what-changed/l-intro-1796679001.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/apple-spent-years-saying-macs-didnt-need-touchscreens-so-what-changed/l-intro-1796679001.jpg" medium="image"/>
-</item>
-<item>
-<title>How much does it cost to replace an out-of-warranty Samsung Galaxy S25 battery?</title>
-<link>https://www.engadget.com/2338801/samsung-galaxy-s25-out-of-warranty-battery-replacement-cost</link>
-<guid isPermaLink="false">14029a8e272db085eabd9cf7f76077d9377d6d84c50262c9b9cd3e043376d799</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 16:45:00 +0000</pubDate>
-<description>A tired Galaxy S25 battery doesn't mean it's time for a new phone. Here's what a replacement runs once the warranty is over and what to know first.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-samsung-galaxy-s25-battery/l-intro-1796419648.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-samsung-galaxy-s25-battery/l-intro-1796419648.jpg" medium="image"/>
-</item>
-<item>
-<title>The pros and cons to consider before installing smart home gadgets</title>
-<link>https://www.engadget.com/2338800/consider-before-installing-smart-home-gadgets-pros-cons</link>
-<guid isPermaLink="false">b422d2f135279d844afe52a6fddc5dec717516bb1d07a04df87bca6cf1c976f9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 16:30:00 +0000</pubDate>
-<description>Before you fill your home with connected lights, cameras and thermostats, here are the smart home pros and cons worth weighing so you spend your money wisely.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-pros-and-cons-to-consider-before-installing-smart-home-gadgets/l-intro-1796403701.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-pros-and-cons-to-consider-before-installing-smart-home-gadgets/l-intro-1796403701.jpg" medium="image"/>
-</item>
-<item>
-<title>What the flashing orange light on your Ethernet port means</title>
-<link>https://www.engadget.com/2338798/ethernet-port-orange-flashing-light-meaning</link>
-<guid isPermaLink="false">55e7aaf44979970a843e2b92b388c126c55650b6978f59a306f290f41f947289</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 16:15:00 +0000</pubDate>
-<description>Your Ethernet port's blinking orange light isn't always a sign of trouble. Here's how to read the lights and check your real connection speed.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-the-flashing-orange-light-on-your-ethernet-port-means/l-intro-1796410125.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-the-flashing-orange-light-on-your-ethernet-port-means/l-intro-1796410125.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's how many security cameras you'll typically need for your home</title>
-<link>https://www.engadget.com/2338796/amount-of-security-cameras-needed-for-home</link>
-<guid isPermaLink="false">53bab7a75cd1845e97c1fecbf216a88ffa0ec1a1d98eda2102a40878be9aeb21</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
-<description>There's no one-size-fits-all answer, but here's what to consider.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-how-many-security-cameras-youll-typically-need-for-your-home/l-intro-1796592710.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-how-many-security-cameras-youll-typically-need-for-your-home/l-intro-1796592710.jpg" medium="image"/>
-</item>
-<item>
-<title>6 unexpected ways companies and organizations are collecting your data</title>
-<link>https://www.engadget.com/2338795/unexpected-ways-companies-and-organizations-collect-data</link>
-<guid isPermaLink="false">7dec8ac20357ad7abc948b47253ecc9e5330680f2459c53f2e8c4291f99f5173</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 15:45:00 +0000</pubDate>
-<description>Think clearing browser cookies keeps you private? Your smart TV, car and grocery card are quietly logging your habits - here's how to limit it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/6-unexpected-ways-companies-and-organizations-are-collecting-your-data/l-intro-1796640223.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/6-unexpected-ways-companies-and-organizations-are-collecting-your-data/l-intro-1796640223.jpg" medium="image"/>
+<pubDate>Sun, 13 Dec 2026 15:54:09 +0000</pubDate>
+<description>FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa). The FCC in its approval dismissed that claim, in part stating that space is not US territory. It granted a 15-year permit. Jeff Bezos’s Blue Origin and others are also seeking similar FCC authorization amid the early stages of a boom in the commercial space industry. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/c73e8082de267e924dff4cc25ce35251dec32145/394_0_3035_2429/master/3035.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=445cb91e3da0d820a390de4b5eee9481" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/c73e8082de267e924dff4cc25ce35251dec32145/394_0_3035_2429/master/3035.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=445cb91e3da0d820a390de4b5eee9481" medium="image"/>
 </item>
 <item>
 <title>My favorite albums of 2026</title>
@@ -134,28 +354,6 @@
 <description>Every year I sit down and put together a list of my personal favorite albums . It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely dominated by more electronic-leaning and dancier albums for me. Though, I found space for at least a few guitar bands and some singer-songwriter material. I've written about some of these previously, and some are consensus favorites, but here are the albums that I fell in love with this year. underscores: U View Link I am a sucker for expertly … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>How much faster is an Apple TV over your smart TV's built-in hardware?</title>
-<link>https://www.engadget.com/2338792/how-much-faster-apple-tv-vs-smart-tv-built-in-hardware</link>
-<guid isPermaLink="false">50806d5d8a1a2eeb8502fde1d278875bdc812ec2de3d123edd6c80c483610dfe</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 15:30:00 +0000</pubDate>
-<description>Now retailing for $299, the Apple TV is very often faster and nicer to use than the software that came with your smart TV - but how much faster is it exactly?</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-much-faster-is-an-apple-tv-over-your-smart-tvs-built-in-hardware/l-intro-1796408847.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-much-faster-is-an-apple-tv-over-your-smart-tvs-built-in-hardware/l-intro-1796408847.jpg" medium="image"/>
-</item>
-<item>
-<title>The common mistake that's filling your iPhone's storage (and how to fix it)</title>
-<link>https://www.engadget.com/2338787/common-mistake-filling-iphone-storage</link>
-<guid isPermaLink="false">de8527e26572b4bd99962181d60d1dbbf3e53c12388aecc0b1a97d3a8f9951f2</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 15:15:00 +0000</pubDate>
-<description>There are some obvious storage hogs on any iPhone, like photos and apps, but you might be forgetting one major source of storage-related headaches.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-common-mistake-thats-filling-your-iphones-storage-and-how-to-fix-it/l-intro-1796458186.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-common-mistake-thats-filling-your-iphones-storage-and-how-to-fix-it/l-intro-1796458186.jpg" medium="image"/>
 </item>
 <item>
 <title>AI keeps stranding hikers in the wilderness: ‘Talk to a human’</title>
@@ -180,61 +378,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>What the small water drop icon means on your Samsung Galaxy phone</title>
-<link>https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning</link>
-<guid isPermaLink="false">ed598cbc750bd6c9d375dfa43f1a0ef4091e24ac2c0451ea03f3c72070e80fd4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
-<description>Here's how to fix the problem.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-the-small-water-drop-icon-means-on-your-samsung-galaxy-phone/l-intro-1796508943.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-the-small-water-drop-icon-means-on-your-samsung-galaxy-phone/l-intro-1796508943.jpg" medium="image"/>
-</item>
-<item>
-<title>4 limited-time perks you can get when you purchase a new Googlebook</title>
-<link>https://www.engadget.com/2338783/googlebook-limited-time-perks-buying-new</link>
-<guid isPermaLink="false">07a507a3f76020141017943c62128a9182a96cd3e2eae5b29e9c00eff8404d89</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 14:45:00 +0000</pubDate>
-<description>Googlebook OS still has a long way to go to become a good laptop OS, but the devices come with perks that may remove some of the sting for early adopters.</description>
-<enclosure url="https://www.engadget.com/img/gallery/4-limited-time-perks-you-can-get-when-you-purchase-a-new-googlebook/l-intro-1796630371.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/4-limited-time-perks-you-can-get-when-you-purchase-a-new-googlebook/l-intro-1796630371.jpg" medium="image"/>
-</item>
-<item>
-<title>Why iPhones sold in the US don't have a SIM card slot anymore (but European ones do)</title>
-<link>https://www.engadget.com/2339154/iphones-sold-in-us-no-sim-card-reasons-why</link>
-<guid isPermaLink="false">5a8386b8c33911b0a68c0318f57da3fcbb1bf6d06a329fe2658a0def9d5db8d4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 14:45:00 +0000</pubDate>
-<description>Although Apple removed the SIM tray in the iPhone Duo globally, it's been gone from US models since the iPhone 14.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-iphones-sold-in-the-us-dont-have-a-sim-card-slot-anymore-but-european-ones-do/l-intro-1796720910.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-iphones-sold-in-the-us-dont-have-a-sim-card-slot-anymore-but-european-ones-do/l-intro-1796720910.jpg" medium="image"/>
-</item>
-<item>
-<title>How cold is too cold for your iPhone?</title>
-<link>https://www.engadget.com/2338777/iphone-too-cold-more-fragile-than-you-think</link>
-<guid isPermaLink="false">e8c900ad59b93925ecf9d11dcd2b5b2169f61dbb822241c8d2140c2e598af6a4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 14:30:00 +0000</pubDate>
-<description>Using your iPhone in the freezing cold once or twice probably won't break it, but repeated exposure could mean premature battery replacement.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-your-iphone/l-intro-1796417349.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-your-iphone/l-intro-1796417349.jpg" medium="image"/>
-</item>
-<item>
-<title>Don't throw away your old Fire TV stick — use it for travel instead</title>
-<link>https://www.engadget.com/2338773/dont-throw-away-old-fire-tv-stick-use-for-travel</link>
-<guid isPermaLink="false">a9d9d73918dc9f248acd74021a50a9d4e07cfa687d557815bd3b9a5e1ad809d7</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 14:15:00 +0000</pubDate>
-<description>Don't sit around watching basic cable on your next trip.</description>
-<enclosure url="https://www.engadget.com/img/gallery/dont-throw-away-your-old-fire-tv-stick-use-it-for-travel-instead/l-intro-1796580981.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/dont-throw-away-your-old-fire-tv-stick-use-it-for-travel-instead/l-intro-1796580981.jpg" medium="image"/>
-</item>
-<item>
 <title>Why I’m returning the hottest cameras of the year</title>
 <link>https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins</link>
 <guid isPermaLink="false">1ffbb9cf19a6205565edec56442942c541c3bfe7b992336ea73ec307abd03fe6</guid>
@@ -244,39 +387,6 @@
 <description>From left to right: The DJI Osmo Pocket 4P, DJI Osmo Pocket 3, and Insta360 Luna Ultra. Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since most seats are too far away from the dancers, and too many other parents' heads are in the way. Usually, my wife gets the best footage by rushing the stage with her iPhone. But with the new zoom lenses, low-light performance, and face-tracking prowess of the new DJI Osmo Pocket 4P and Insta360 Luna Ultra , I figured one of these two c … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>How to clear your browser cache and cookies for just one website</title>
-<link>https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website</link>
-<guid isPermaLink="false">66faeb028380e54fcd024dc7a33b17d92660407027a49690616f83fb9d3bc653</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
-<description>You can clear the cache and cookies for a single site without wiping out your entire browser.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg" medium="image"/>
-</item>
-<item>
-<title>Change these 5 Samsung camera settings to get better quality photos</title>
-<link>https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos</link>
-<guid isPermaLink="false">afbe44b975a263ca9e061924c2c431decc94feb43f422298bfb67e1141c39e53</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 13:45:00 +0000</pubDate>
-<description>Samsung smartphones take decent photos by default, but there are several settings you can tweak to get even more out of the camera hardware.</description>
-<enclosure url="https://www.engadget.com/img/gallery/change-these-5-samsung-camera-settings-to-get-better-quality-photos/l-intro-1796615748.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/change-these-5-samsung-camera-settings-to-get-better-quality-photos/l-intro-1796615748.jpg" medium="image"/>
-</item>
-<item>
-<title>You can give your iPad an iPhone Duo-like experience with this update</title>
-<link>https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update</link>
-<guid isPermaLink="false">76745ef82faa4be46955584ddc87ee26f79c29fe03f540a665068cf87787baa4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 13:30:00 +0000</pubDate>
-<description>A small change in iPadOS 27.2 brings iPhone Duo-style multitasking to your iPad. Find out how it works and which iPad sizes get the most out of it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/you-can-give-your-ipad-an-iphone-duo-like-experience-with-this-update/l-intro-1796681726.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/you-can-give-your-ipad-an-iphone-duo-like-experience-with-this-update/l-intro-1796681726.jpg" medium="image"/>
 </item>
 <item>
 <title>Dune vs. Avengers is a fight for the soul of blockbuster movies</title>
@@ -367,17 +477,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Ledger tells Taproot users to move funds</title>
-<link>https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds</link>
-<guid isPermaLink="false">7fd62c39afadbcc3f8d35af1becef9215a26e5478bd3f7d33f285497e89aa3cd</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 12 Dec 2026 17:20:14 +0000</pubDate>
-<description>Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X , the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today. Your secret recovery phrase is not affected. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Par for the course: Burnham swings into Miami to discuss priorities at G20</title>
 <link>https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai</link>
 <guid isPermaLink="false">134abf89b2731b31bf66724d1c2ffdb2ade309ca5944c0114d878dc8e729a0a2</guid>
@@ -409,17 +508,6 @@
 <description>Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case. Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, including bringing in Howard Lutnick, US commerce secretary, to testify on 17 December in front of the Senate banking committee. The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=948243d0e5f8989b9685b5d8ef50c0ad" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=948243d0e5f8989b9685b5d8ef50c0ad" medium="image"/>
-</item>
-<item>
-<title>Silent deliveries and sodden packages: tales from Britain’s parcel frontline</title>
-<link>https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline</link>
-<guid isPermaLink="false">01538e117f07f52f7d3a70cd706c245458b169b559a0156002003d45351a9bf0</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 12 Dec 2026 12:00:34 +0000</pubDate>
-<description>As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/5d846a3f46298f2a41ea445483977c96c84308b9/480_0_4982_3985/master/4982.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b3fe307283a7272e62c9e3ddb7869786" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/5d846a3f46298f2a41ea445483977c96c84308b9/480_0_4982_3985/master/4982.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b3fe307283a7272e62c9e3ddb7869786" medium="image"/>
 </item>
 <item>
 <title>Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks</title>
@@ -730,17 +818,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1000x648.jpeg" medium="image"/>
 </item>
 <item>
-<title>Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space</title>
-<link>https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution</link>
-<guid isPermaLink="false">1349a0415224ea4c278f60067175f9a846d3b18d00e4e40c196fb61892da1118</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 16:07:57 +0000</pubDate>
-<description>SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f0f5ff4eb015e10fd6ec6b58c395028" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f0f5ff4eb015e10fd6ec6b58c395028" medium="image"/>
-</item>
-<item>
 <title>‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?</title>
 <link>https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori</link>
 <guid isPermaLink="false">33d6291b8b77f06de05c26ec2a77c85e514eeb4e35a4d7f04e42404c4caa6259</guid>
@@ -857,7 +934,7 @@
 <source>The Guardian Technology</source>
 <category>technology</category>
 <pubDate>Fri, 11 Dec 2026 11:14:40 +0000</pubDate>
-<description>Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner’s at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...</description>
+<description>Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/89937696d47d4abc649849ac5d9afb4594c6c660/21_0_1781_1425/master/1781.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45796faa09dd2f78f297a674119346b1" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/89937696d47d4abc649849ac5d9afb4594c6c660/21_0_1781_1425/master/1781.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45796faa09dd2f78f297a674119346b1" medium="image"/>
 </item>
@@ -1170,17 +1247,6 @@
 <media:content url="https://image.theregister.com/?imageId=5238106&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Labour party confirms its systems were hit by ‘cyber incident’</title>
-<link>https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems</link>
-<guid isPermaLink="false">bd07a4e72ff44e9d49470a10d6e12c92f5a75b040c5695353f775a8b1f4dc222</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 11:01:11 +0000</pubDate>
-<description>Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft service The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/267d1653eb3db1b6889df9caeff4d4dbd268dc77/1705_0_8599_6880/master/8599.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4231f2582ce2748f431fd045c7441238" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/267d1653eb3db1b6889df9caeff4d4dbd268dc77/1705_0_8599_6880/master/8599.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4231f2582ce2748f431fd045c7441238" medium="image"/>
-</item>
-<item>
 <title>Proton launches Lumo Code, an open-source coding agent – but can you trust it?</title>
 <link>https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent</link>
 <guid isPermaLink="false">d3f1320711b9ee003fba10f8cbe19f2a6296c4a7474e725c847b14b9287b4fa5</guid>
@@ -1291,17 +1357,6 @@
 <media:content url="https://image.theregister.com/?imageId=5315719&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Amazon trials step-climbing robot delivery dog in Texas</title>
-<link>https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas</link>
-<guid isPermaLink="false">37719358c5a49ce5e79bc1e6c6b74214ed197aab917d74a05743913ecfda5dfe</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 22:39:12 +0000</pubDate>
-<description>Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial drones It has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside human couriers, and unlike existing trundling delivery systems, can also climb stairs. The new addition to Amazon’s push to get parcels to its customers ever more quickly was spotted on Monday clambering out of the back of a van in a residential suburb of Austin, Texas, being chaperoned, for now at least, by a human delivery worker. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=422459e2213f212239b81fa5e96a9d8c" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=422459e2213f212239b81fa5e96a9d8c" medium="image"/>
-</item>
-<item>
 <title>Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure</title>
 <link>https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</link>
 <guid isPermaLink="false">a8bb76cdcee8d7172e74cf1da7c9c4124fb8d6ac8bce4259047522ecf53aaa07</guid>
@@ -1410,61 +1465,6 @@
 <description>Android Auto users can finally ditch annoying workarounds for native YouTube support, but not for every make and model.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09977.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09977.jpg" medium="image"/>
-</item>
-<item>
-<title>Kodak brings microfilm back into the picture</title>
-<link>https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609</link>
-<guid isPermaLink="false">9880334fd9f028740c51231938f9d7cb47831d6fe63ccdd6d6c8327f44fba33a</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 16:10:32 +0000</pubDate>
-<description>Kodak is returning to microfilm manufacturing, pitching the analog format as a long-term backup for digital archives vulnerable to cyberattacks and data loss. The company announced that the technology "provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries." Pages of text and images are shrunk to fit on a strip of microfilm, requiring specialist equipment to read and write them. Kodak was one of the pioneers almost a century ago, although the idea predates the company's involvement by several decades. It was a hugely popular medium. Libraries could make rare and fragile books available without worrying about borrowers damaging the originals, designs and blueprints could be stored in far less space and made easily available for reference, documents could be preserved and archived, and so on. However, it also had downsides – retrieval of information was a cumbersome process and specialist equipment was needed to record and conveniently view material. The coming of the digital age signaled a fall in the medium's popularity. As digital storage densities increased and costs fell, the need for microfilm declined. According to Kodak, "the industry's last remaining major supplier exited in 2025." Kodak says its new range will go on sale worldwide in 2027 through UK-based microfilm specialist Genus . The move is a response to organizations pondering hybrid archive strategies that combine both the analog approach of microfilm and digital technologies. Kodak says its microfilm is designed to last 500 years when processed and stored to archival standards. Its images can be read optically without relying on a particular file format or software package, making it ideal for long-term record archival. Paul Negus, managing director at Genus, said: "The future of preservation is a hybrid approach, and it's built in part on a technology trusted for generations. We and our customers applaud the return of Kodak microfilm." Those archival standards matter. Film can degrade, and long-term preservation requires controlled storage conditions and suitable containers . Microfilm avoids some digital archiving headaches, but it isn't a case of putting a reel in a cupboard and forgetting it for five centuries. The challenge of preserving data is not new – ask anyone having to deal with the reams of paper and magnetic tape from decades ago , or even relatively modern optical media. This writer had to dump a database's contents to paper for long-term storage many years ago, amid fears that the digital format would not be readable in a few decades. Combine that with concerns about cyberattacks on digital data, and microfilm becomes a more attractive option. A technology whose time has come. Again. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=262007&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=262007&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Scale Across the New Era of AI Networking</title>
-<link>https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742</link>
-<guid isPermaLink="false">da77e2d360fb640fed4b03b4fadc8418cdb1a2085bdeb4cd4d9334bb13c893c5</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<description>Linking data centers is not new. Data center interconnect, or DCI, has carried traffic between sites for years, and the industry has long treated it as a solved problem. What is new is the job it is being asked to do. The largest AI clusters now need more power than one site can supply, Cisco argues, so a single training run has to span several sites at once. Cisco calls the network that joins them Scale-Across and describes it as a new category of routing. In The Register’s Hot Seat, Tim Phillips asked Rakesh Chopra, SVP, Silicon and Systems Architecture, Cisco Fellow, whether that is genuinely new or “just a data center interconnect with an AI rebrand.” In this clip, Chopra answers. Why AI traffic changes the rules Chopra starts with what each network carries. Traditional DCI connects general-purpose computing, “where you send lots of small asynchronous lossy flows together.” Scale-Across carries traffic from GPUs, “which sends huge synchronous lossless flows.” The two connect, as he puts it, “different things with radically different profiles.” The difference matters because GPUs in a training run work in lockstep. “If you drop a packet, the entire training job has to stop, restore, and restart,” Chopra says. “Because these AI jobs are actually synchronous, one GPU stalling means that all the GPUs stall.” That leaves no room for the occasional lost packet that general-purpose traffic shrugs off. The network between sites has to be, in Chopra’s words, “deterministic and reliable,” and Cisco’s goal is “to make the physical distance between these sites completely disappear, so cluster spanning sites behave as one single deterministic machine.” In the full Hot Seat interview, Chopra goes on to explain how Cisco sets out to do that, from Silicon One’s deep on-chip buffers to coherent optics, and what it means for power and security. Watch the full interview here. Sponsored by Cisco.</description>
-<enclosure url="https://image.theregister.com/?imageId=5314745&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314745&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>SMS blaster operator busted after phishing texts hit the cops who pulled him over</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603</link>
-<guid isPermaLink="false">ba2f1e18098711e817079ad36c2e07b50a865bf5f0230d776dcbfbd459684571</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 15:49:04 +0000</pubDate>
-<description>A fraudster whose SMS blaster sent phishing texts to the police officers stopping his car received a 28-month prison sentence, suspended for two years, on Tuesday. Officers from the City of London's Dedicated Card and Payment Crime Unit (DCPCU) stopped Theodotus Theodotou, 47, of Leyland Avenue, St Albans, in Waltham Cross in March. Inside the car, officers found multiple mobile phones and electronic equipment, including an SMS blaster used to ping SMS messages to nearby phones. Officers began receiving the messages on their own phones after stopping Theodotou's car, confirming the equipment was running at the time. SMS blasters are devices that act as mobile base stations. Sometimes referred to as cell site simulators, they imitate genuine mobile networks, tricking nearby devices into connecting to them by emitting a stronger signal. In many cases, once a phone connects, the blaster downgrades the cell service to 2G and exploits weaknesses in the older network standard. Not every current handset supports 2G connections , so not every smartphone in range is affected, but those that do are vulnerable. Unlike newer mobile standards, 2G doesn't require the network to prove its identity to the handset. Attackers can exploit that weakness to disable encryption and inject fraudulent texts directly, bypassing the legitimate operator's SMS filtering. In Theodotou's case, police said the messages purportedly represented trusted brands with the end goal of tricking recipients into disclosing personal and sensitive information that could be monetized via follow-on frauds. Officials did not comment on the number of victims or devices, but evidence found on Theodotou's phone suggested he was working with at least one accomplice, together planning to drive the blaster around London, Hertfordshire, and the Thames Valley. Police believe the planned operation could have generated more than £100,000 through fraud using the harvested personal data. Theodotou pleaded guilty to conspiracy to commit fraud and possessing articles for use in fraud. He was sentenced at Inner London Crown Court on December 8. "Theodotou admitted his role in trying to deceive innocent members of the public and will now have a criminal record as a result of his own greed," said detective chief inspector Andrew Little, of the DCPCU. "We will continue to help prevent others from being targeted by criminals by closely working with partners across the banking and telecommunications industries to identify, pursue, and bring those responsible for committing fraud to justice." SMS blasters are relatively new technology for scammers. The technology itself isn't novel, and is somewhat similar to IMSI catchers, or Stingrays , although these are used to transmit spam instead of collect data for surveillance. The first publicly reported UK SMS blaster case came in 2024, when police arrested two individuals, one in London – Huayong Xu, 32, from Croydon, and another unidentified person in Manchester. The</description>
-<enclosure url="https://image.theregister.com/?imageId=5309719&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5309719&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>US satellites sneak a peek inside China's secretive spaceplane</title>
-<link>https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575</link>
-<guid isPermaLink="false">af1d6c36a4886ded83039e97761f81fa3f19202cc10f4f0ed3a1f9248509fb46</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 14:45:00 +0000</pubDate>
-<description>China's secretive spaceplane has been photographed with its payload bay open, giving a rare glimpse inside – although the hardware on show remains unidentified. Vantor satellites collected the images on November 23 and November 30, 2026, showing the spaceplane with its payload bay doors open and a solar array deployed. They follow other images published by the US Defense Intelligence Agency (DIA) in October, which were captured in 2024. WorldView-2 photographed the craft from a distance of 196 km on November 23. WorldView-3 captured it from 121 km on November 30. Vantor estimates the payload bay is about 1 meter deep and 2.5 meters long, with an unidentified component inside. The deployed solar array measures about 2.8 meters square and appears designed to fold into the bay. As with the 2024 images, the spaceplane bears a distinct resemblance to the similarly secretive US Space Force's X-37B, which can spend years in orbit conducting classified activities. Vantor also released a sequence of images showing China's SHIYAN-33 satellite in motion. According to Vantor, the vehicle was " reportedly involved in a weapons test in October." Vantor, formerly Maxar Intelligence, specializes in satellite imagery and spatial intelligence. The images were shared as part of the launch of the company's Space Sentry platform, which allows government and commercial users to keep a continuous eye on objects in space (such as China's vehicles). Will Cocos, executive veep and general manager of Vantor's US government business, said: "Space is getting more crowded, and we're seeing increasingly concerning behavior from adversaries. China tested a weapon in space, and a Russian satellite came within a kilometer of a U.S. commercial satellite. "One image only tells you so much. You need to understand how a spacecraft is behaving over time. Space Sentry connects those observations and automates much of the analysis so operators can assess potential threats faster and focus on what to do next." That doesn't mean keeping a camera trained on each target continuously. The system combines tracking information, images of other spacecraft, and additional sensor data to identify changes and plan follow-up observations. As for what the spaceplane, Shenlong, might be doing in orbit, it's hard to tell. Vantor reported that the vehicle released an object on both its 2024 and 2026 missions, suggesting it may be testing spacecraft deployment and close maneuvering. Vantor says its May 2024 images also show the spaceplane attached to another satellite. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5316204&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316204&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Cloudflare hikes R2 storage prices 23%, keeps egress free</title>
-<link>https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545</link>
-<guid isPermaLink="false">e53e8eb3ed3eeafb8e055adc9199631a3d50351769d91057ec450e0a4614ee8d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 14:03:00 +0000</pubDate>
-<description>Cloudflare is raising R2 Standard storage prices by 23 percent in 2027, blaming rising hardware costs while keeping egress free. Rates will rise from $0.015 to $0.0185 per GB per month. New or restarted pay-as-you-go subscriptions will pay the higher rate from January 1, 2027, with existing subscribers following in March. Contract rates will stay the same until renewal time. The increases only apply to Standard storage. Everything else, which includes Infrequent Access storage, Class A operations, and Class B operations, remains unchanged. New options include reserved bandwidth over dedicated links in 100 Gbps increments and higher limits on Cloudflare's shared network. The default upload and download limits remain 100 Gbps each. Cloudflare's R2 Storage is an S3-compatible object store. Customers can use it for unstructured storage without worrying about egress bandwidth fees. This contrasts with some hyperscalers, where outbound data usually incurs a cost. The new rate remains below AWS S3 Standard's $0.023 per GB per month for the first 50 TB in US East (Northern Virginia), although AWS pricing varies by region. Cloudflare blamed the increase on rising hardware costs – it is hardly the only company feeling the squeeze as storage and memory prices surge – saying: "This change lets Cloudflare keep offering R2 without egress fees, delivered over Cloudflare's global network." Unlike other companies hiking prices due to rising hardware costs, such as Raspberry Pi , Cloudflare did not mention the possibility of future reductions as constraints ease. Commenting on cloud storage pricing more broadly, Jos Poortvliet, co-founder of open source collaboration platform Nextcloud, told The Register: "The costs of storage you see charged by big tech firms is a good example of monopoly power pushing prices up. They can only set prices this high because customers are locked in. Egress fees are of course part of how they maintain these high margins." Last year, the CEO of French cloud vendor OVH, Octave Klaba, predicted that demand for storage hardware would result in significant price increases. In the second half of 2026, the company began rolling out hikes for dedicated servers. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=253889&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=253889&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings</title>

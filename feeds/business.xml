@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Bitcoin ETFs draw $571M in first weekly inflows in seven weeks</title>
+<link>https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks</link>
+<guid isPermaLink="false">779a80e39808bfba073dff7b181d1d15e7f1936a6a9dbc52e971b524ba032b3f</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 14 Dec 2026 07:36:02 +0000</pubDate>
+<description>US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg" medium="image"/>
+</item>
+<item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 14 Dec 2026 05:54:37 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week</title>
+<link>https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week</link>
+<guid isPermaLink="false">99b6a48d349dcdc323fe2823f94086b8045c044a8b7d4fcf88295611d848a858</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 14 Dec 2026 02:25:13 +0000</pubDate>
+<description>Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin snaps 9-week losing streak with nearly 3% gain</title>
+<link>https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain</link>
+<guid isPermaLink="false">e1c2f941cadb51c8d7223470f0b8fa5ee276bb1c0399ba7be52da225d42df3da</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 14 Dec 2026 00:02:43 +0000</pubDate>
+<description>The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg" medium="image"/>
+</item>
+<item>
+<title>Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest</title>
+<link>https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest</link>
+<guid isPermaLink="false">0598ad9c3a6c228e01bb760172198594166f1b2a4c9c2c50b6d87a3e23b62496</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 13 Dec 2026 23:16:27 +0000</pubDate>
+<description>Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" medium="image"/>
+</item>
+<item>
 <title>What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix</title>
 <link>https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix</link>
 <guid isPermaLink="false">283d313c70b3620c481041d5e71bbb5caec88f3b19092cdd55409b34ddfd99b3</guid>
@@ -13,17 +68,6 @@
 <description>Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Sun, 13 Dec 2026 14:25:00 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Sports betting reportedly linked to increases in US bankruptcy, suicide</title>
@@ -664,17 +708,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Ethereum weighs greater power for large validators to counter quantum threats</title>
-<link>https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats</link>
-<guid isPermaLink="false">9aa0e862e77125a5eb7b6cb39b7fdb91f3e5fb313af0b45f1e53050d6e42071d</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 20:52:35 +0000</pubDate>
-<description>Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png" medium="image"/>
-</item>
-<item>
 <title>Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January</title>
 <link>https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january</link>
 <guid isPermaLink="false">d5d1934495743e0873fe6dd7c54ac7a68db1afe2b2554d2b1f59e9f7e938ceae</guid>
@@ -697,17 +730,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>AmericanFortress pitches free quantum shield for Bitcoin, with blind spots</title>
-<link>https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots</link>
-<guid isPermaLink="false">328103c7a29331d806e17be3a4650ef5e16789599d4dc2cef1cbccf6067c129d</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 19:01:26 +0000</pubDate>
-<description>The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" medium="image"/>
-</item>
-<item>
 <title>The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat</title>
 <link>https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat</link>
 <guid isPermaLink="false">e7fd39aa054ce1907e7f74afd9215903e3296f8e142d1cb38d9df1253603ca44</guid>
@@ -719,17 +741,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Nasdaq steps up tokenization push with plans for 2027 stock trading venue</title>
-<link>https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue</link>
-<guid isPermaLink="false">fc5ebaaf498baba35985159ff43470fb915021e58cd64702db4edd5f8a9ac6b2</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 17:56:41 +0000</pubDate>
-<description>The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" medium="image"/>
-</item>
-<item>
 <title>Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets</title>
 <link>https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation</link>
 <guid isPermaLink="false">9efdcd500521ec143a6049d98080d6ff6a7d7895a4bfa4139437e13c5b4c541d</guid>
@@ -739,17 +750,6 @@
 <description>Bitcoin, stocks, and other risk assets fell Thursday as November's inflation figures reinforced expectations that the Federal Reserve will continue raising interest rates in 2027, despite some relief at the pump.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/01/nyse-decrypt-style-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/01/nyse-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>US inflation holds at 3.7%, offers little relief for battered crypto markets</title>
-<link>https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets</link>
-<guid isPermaLink="false">d05d095f50bef829e4c2f5bbb4e2e2731742b0de6ef1aeb77e99b987ae3fa801</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 10 Dec 2026 17:30:39 +0000</pubDate>
-<description>US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" medium="image"/>
 </item>
 <item>
 <title>Fed finalizes Basel, G-SIB surcharge rules</title>
