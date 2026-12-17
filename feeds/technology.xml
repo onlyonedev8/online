@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Kids' card details caught up in HyperJar payment processor breach</title>
+<link>https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049</link>
+<guid isPermaLink="false">375185eb1650619ed501c72e07fb297599eb2ebaf31c7aa54b5beec2203c0716</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
+<description>HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and "some card details." The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. "Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child," the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. "Money in HyperJar accounts is held with a regulated e-money company and is unaffected," it said. "Any unauthorized payments made on a customer card are refunded in full. "We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. "HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams." It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX . Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsy</description>
+<enclosure url="https://image.theregister.com/?imageId=5317056&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317056&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Signs of the times: how AI tools are taking takeaway posters into the uncanny valley</title>
+<link>https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs</link>
+<guid isPermaLink="false">9895fb33177b38e85bc15e19a630fc59a68472b691ef38ea079b0c590dc145de</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 08:36:01 +0000</pubDate>
+<description>Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways, corner shops or pizza places have new signs in their windows, new flyers on their counters, new menus on their walls, all with the exact same aesthetic? How about in your schools or workplaces or pubs – have the flyers for Bonfire Nights, pub quizzes and Christmas raffles all started to look identical? That’ll be AI’s doing. And you’ll know it when you see it. Big, bold, brushstroke fonts, always in whites, yellows and reds against black backgrounds, with perfectly lit, hyperreal images of burgers and pizzas and fireworks. The colours are so warm, the messaging so clear, the imagery so perfect – it’s so right, so familiar, that it feels somehow unreal. They’re too perfect, so good they immediately signal to every viewer that no human would have made this. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a4b77b0987b22350b741b706f110c2c2" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a4b77b0987b22350b741b706f110c2c2" medium="image"/>
+</item>
+<item>
+<title>Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern</title>
+<link>https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia</link>
+<guid isPermaLink="false">f13cd29cb1cd63251ce37a38621a43c362d7e8793c6bb8e2df8c28532d9501e9</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 06:00:05 +0000</pubDate>
+<description>The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the only person who can run my company. And two, I have no idea how that company works … like many of the smartest men in the world I am one of the dumbest men in the world.” The careless genius cut a hapless figure on Capitol Hill, where he was questioned on whether he had helped China get hold of precious GPU chips and unwittingly shared goodness knows what other tech secrets with his lover, Alice Huang, alleged to be a Chinese intelligence asset. Just yesterday, he reportedly admitted to having more affairs with foreign nationals . The world’s greatest business leader was also the world’s biggest billion-dollar schmuck. This should be a useful lesson, disabusing more credulous onlookers about the supposedly superhuman powers of certain chief executives. (The publishers of Time magazine are keeping the faith, for now, naming Anthropic’s CEO, Dario Amodei, as its “ person of the year ”.) Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=013781c467d9f9d1747ab0a307e67281" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=013781c467d9f9d1747ab0a307e67281" medium="image"/>
+</item>
+<item>
+<title>Redis recovering after attackers creamed creds, boosted backups</title>
+<link>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</link>
+<guid isPermaLink="false">ceddae29be074b6675be6dcc6ee0aa0a58884ab3e8d63ea682e9b0bb6fd54240</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
+<description>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=1624827&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1624827&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>US Senate approves ban on cars made by Chinese automakers</title>
+<link>https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers</link>
+<guid isPermaLink="false">dd134258a9e9f140a6b6dd4cc3d2c348ed9f78542e2d2093dc95ccd61df4723d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:41:54 +0000</pubDate>
+<description>The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.</description>
+<enclosure url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" medium="image"/>
+</item>
+<item>
 <title>The Justice Department was targeted in an AI-powered cyberattack</title>
 <link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
 <guid isPermaLink="false">62873862dff143502773c9f50931acea0c4b682faa484921709b70ee742348ff</guid>
@@ -178,6 +233,28 @@
 <description>That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.</description>
 <enclosure url="https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg" medium="image"/>
+</item>
+<item>
+<title>Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal</title>
+<link>https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools</link>
+<guid isPermaLink="false">511237dd3721b97376282b41c203b4cb0b55fc63c8a8c66393371b2c94cf2ffb</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 19:09:31 +0000</pubDate>
+<description>Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fcd9ee4dbdd7c0976435d082e4a1b889" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fcd9ee4dbdd7c0976435d082e4a1b889" medium="image"/>
+</item>
+<item>
+<title>Over $200m worth of stolen Nvidia chips found in two trucks in California</title>
+<link>https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california</link>
+<guid isPermaLink="false">f80b7ea8dde3f6eb5dcdba462599cebb900aebe595091ebf6e0055ca39dbca8b</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 18:58:28 +0000</pubDate>
+<description>Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8bfaf49b34c21c00955d17b4114dffec" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8bfaf49b34c21c00955d17b4114dffec" medium="image"/>
 </item>
 <item>
 <title>Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools</title>
@@ -620,28 +697,6 @@
 <media:content url="https://image.theregister.com/?imageId=259272&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language</title>
-<link>https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language</link>
-<guid isPermaLink="false">f967697d04752a5a0e5c6e20b33d401d9e13fb35cf98b8835a90fb7d2dedff5f</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
-<description>Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae13a32e57461150641b7ac004573929" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae13a32e57461150641b7ac004573929" medium="image"/>
-</item>
-<item>
-<title>New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds</title>
-<link>https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany</link>
-<guid isPermaLink="false">879e498867b7e4cb44589ad03bc90e1d3b8619aa50bf094052f054248124d6e0</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:01:36 +0000</pubDate>
-<description>At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fa13521e355a2510e931dbbfb1eaa661" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fa13521e355a2510e931dbbfb1eaa661" medium="image"/>
-</item>
-<item>
 <title>UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs</title>
 <link>https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757</link>
 <guid isPermaLink="false">e1a5081b6487ccecb582af3e5faf41ca989831fd9c81944d4d5044f7c21fbc02</guid>
@@ -662,17 +717,6 @@
 <description>Downing Street has described a Russian cyberattack on Britain's energy sector as the first of its kind – leaving an awkward question about the previous Russian intrusions the government itself has publicly documented. The UK and Poland announced the attribution on Monday. Downing Street described it as "the first-known offensive cyber-attack against Britain by the Russian state." The announcement did not identify the target organization in the UK's energy sector, and assured the public that the impact was "limited," and in no way threatened the country's energy supply. Burnham said the FSB's Center 16 offensive cyber unit was "almost certainly" responsible for the attack, the same outfit that carried out an attack on Poland's energy grid last year – an incident the UK and EU formally attributed to Russia. "Russian aggression doesn't stop at Ukraine's borders," said Burnham as he arrived for the G20 summit this week. "This cyberattack on our energy sector shows the lengths the Kremlin is willing to go to. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies. "Today I'm making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price." The announcement was accompanied by UK sanctions [PDF] on FSB Center 16. Downing Street's "first-known" framing is difficult to reconcile with previous official accounts without a clearer explanation of what makes this attack different. This is not the first Russian cyber activity against British targets that the UK has publicly attributed to Moscow. The possible distinction lies in Downing Street's use of "offensive" – whether it means an operation intended to disrupt systems, rather than steal information or establish access. The announcement does not explain. "Russia's FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK " Downing Street said. A familiar foe If this was indeed a novel case, as Number 10 said, former foreign secretary Boris Johnson must have been referring to different types of cyberattack when he said the UK was prepared to retaliate against Russia nearly a decade ago . The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the energy sector . A government factsheet first published in 2022 and updated in 2023 explicitly attributes malicious cyber activity against UK companies associated with the energy sector in April 2017 to FSB Center 16. In that case, it must have been a different Russia, or a different energy sector, then? Nor were previous Russian operations entirely without destructive consequences in Britain. In 2018, the government publicly attributed NotPetya to the Russian military and confirmed that it had affected UK companies . Its pri</description>
 <enclosure url="https://image.theregister.com/?imageId=225484&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=225484&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’</title>
-<link>https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports</link>
-<guid isPermaLink="false">9fc5b4e2c7921fbabe09b281ddea533c1980b3e455cf03663e1989fefef81d0a</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 09:47:16 +0000</pubDate>
-<description>Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e150da8243c18e8431b5abd1f651de52" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e150da8243c18e8431b5abd1f651de52" medium="image"/>
 </item>
 <item>
 <title>Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive</title>
@@ -730,15 +774,15 @@
 <media:content url="https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=478b1a107001be9f824bc15ab9745974" medium="image"/>
 </item>
 <item>
-<title>Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations</title>
-<link>https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy</link>
-<guid isPermaLink="false">85816acd2d2a5bdb14a1f97c9a6ad9863ebb0a0bb21b5c10cb4608c72c334746</guid>
+<title>Betting on rage: the rogue gambling website making millions off toxic online content</title>
+<link>https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls</link>
+<guid isPermaLink="false">0167d9b4476a6d8cc848c2c6abdcb2d8364054b7a02f02c27f68518ac1fcdf49</guid>
 <source>The Guardian Technology</source>
 <category>technology</category>
-<pubDate>Wed, 16 Dec 2026 05:21:33 +0000</pubDate>
-<description>‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns. Earlier this year, Apple unveiled plans to allow owners of its Watch Series 12 and Watch Ultra 4 products to use “audio intelligence” to have its AI assistant Siri listen to conversations in the immediate vicinity of a watch wearer, and recap those conversations in the Siri app in the form of an AI-generated high-level summary. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18bd0f36f4040d136c12f9c6ccaad404" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18bd0f36f4040d136c12f9c6ccaad404" medium="image"/>
+<pubDate>Wed, 16 Dec 2026 06:00:30 +0000</pubDate>
+<description>Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited fellow influencers to face off in a boxing ring in Kilkenny, Ireland. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=205938cd7eed7b7a5fab44db8f44ae30" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=205938cd7eed7b7a5fab44db8f44ae30" medium="image"/>
 </item>
 <item>
 <title>Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20</title>
@@ -838,17 +882,6 @@
 <description>The Food and Drug Administration on Tuesday announced the approval of a blood test for detecting dozens of types of cancer in people age 50 and older—despite the fact that the test failed in one large clinical trial to find cancers early and missed 65 percent of cancers in a smaller trial. The approval is the first for a multi-cancer detection test (MCD) from the regulator. "Today’s approval is a landmark moment for cancer screening," Michelle Tarver, FDA's director of the Center for Devices and Radiological Health, said in announcing the approval. "For the first time, patients and their doctors have an FDA-approved option that can screen for cancer signals across dozens of cancer types, including many cancers that do not have a recommended screening test and might otherwise go undetected." Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)</title>
-<link>https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off</link>
-<guid isPermaLink="false">7ff37b6dc89b78bc43f113f0927a5b69f7a0005e2a3f0dbd09d1035dcc3fe9b4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
-<description>Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" medium="image"/>
 </item>
 <item>
 <title>Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets</title>
@@ -1102,17 +1135,6 @@
 <description>Backblaze says hyperscaler demand for smaller capacity hard drives is pushing it toward larger models, with units of 20 TB or more accounting for 96 percent of its third-quarter deployments. In its Drive Stats report for Q3 2026, the California-based cloud storage firm analyzed the performance of the 369,682 drives under its management, saying it continues to expand its fleet without adding any new drive models, due to availability constraints. Western Digital and Seagate have both indicated their 2026 production is sold out, and hard drive prices have risen sharply since late 2025. In fact, the pair had already flogged all of their manufacturing output for this year back in February, as The Register reported at the time. Hyperscale operators are the largest customers for traditional rotating hard drives , as these provide high storage capacity at lower cost per gigabyte than flash SSDs. But AI demand doesn't automatically mean demand for bigger drives, Backblaze says. Many AI workloads involve large numbers of small files, and for these, how fast a system can fetch the data matters more than raw capacity. We assumed that this would be handled by a flash storage layer acting as a cache for a bank of hard drives, but the industry is still working out where that balance lands, according to Backblaze. It says that flash is scarce because of the memory crisis , so hard drives remain the affordable layer for bulk storage, citing one industry index that found 30 TB of SSD capacity cost more than 20 times as much as the same capacity in hard drives. So right now, hyperscalers still prize 14-16 TB drives for workloads where I/O performance per terabyte matters more than capacity per drive, even as manufacturers ship 40 TB drives and plan 100 TB drives by the end of the decade, it says. The result is that the firm has qualified no new drive models for two straight quarters because the available models have already passed its qualification process. This has advantages and disadvantages for the cloud and backup storage operator. Higher capacities mean more terabytes per square foot and better power efficiency, which is good when datacenter leases are priced by the megawatt. On the downside, Backblaze says that rebuilds take longer on larger drives, and they need more parity to keep data durable, so it moves from a 17+3 data-to-parity scheme on smaller drives to 15+5 on its largest capacities. I/O performance per terabyte can also be lower (hence the hyperscale preference for smaller drives) unless the software layer is able to compensate. When it comes to the actual drive stats, the firm says its fleet's annualized failure rate (AFR) for Q3 fell to 1.30 percent after hitting a temporary high of 1.73 percent in Q2. Backblaze says it is too early to tell how larger drives will hold up. While its 20 TB and above units showed an AFR of 0.94 percent, close to that of 14-18 TB drives and well below the figure of 2.70 percent for drives of 12 TB and smaller, they</description>
 <enclosure url="https://image.theregister.com/?imageId=225298&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=225298&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics</title>
-<link>https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic</link>
-<guid isPermaLink="false">a5e2a2ff23ca9d2392014a9edc705548d062c52d1d9e7454fbcb746a5ea5d236</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 14:00:03 +0000</pubDate>
-<description>Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c852a1a9dff8f4feec49f740a6029294" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c852a1a9dff8f4feec49f740a6029294" medium="image"/>
 </item>
 <item>
 <title>Ars is looking to hire a senior AI reporter—apply if that's you!</title>
@@ -1399,28 +1421,6 @@
 <description>Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg" medium="image"/>
-</item>
-<item>
-<title>Memory price relief could arrive in early 2027 as device demand slumps</title>
-<link>https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466</link>
-<guid isPermaLink="false">f23ee62743934a4c44d888fcb2d1bc6408e55e5584a6e46e12b73f54317541b8</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:40:00 +0000</pubDate>
-<description>Commodity memory prices could start falling in early 2027 as weak PC and smartphone demand leaves distribution channels piled with unsold devices, according to Kiwoom Securities . In a December 14 research note seen by The Register , the South Korean financial services firm forecasts NAND flash price declines in the first quarter, followed by DRAM in the second. "Due to a sharp surge in inventory within PC and smartphone distribution channels, the downgrading of specifications for new products, and sluggish demand from Chinese cloud service providers (CSPs), the transition toward price declines for commodity memory is expected to occur sooner than previously anticipated," the note by analyst and senior research fellow Park Yu-ak says, according to a Google Translate rendering. Taiwanese market intelligence firm TrendForce had already predicted that NAND flash prices might fall in early 2027, due to large cutbacks in enterprise SSD orders from those China-based CSPs, but hadn't forecast the same for DRAM. Kiwoom's outlook contrasts with IDC's forecast of constrained supplies and further price rises through 2027, albeit at a slower pace. But Kiwoom says that demand for PCs and smartphones has proven weaker than its already conservative estimates, leading the firm to conclude that contract prices for commodity memory are set to fall below earlier projections. IDC forecasts that PC shipments will fall 13.9 percent to 255 million units in 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink further in 2027. Cheaper chips would not necessarily mean cheaper devices straight away. Kiwoom says inventories in many PC distribution channels exceed six months' worth, while smartphone inventories have reached about two months. Existing stock could delay any benefit reaching buyers. As a result of the prediction, Kiwoom has cut its share-price target for Samsung Electronics from ₩290,000 ($219) to ₩270,000 ($204). forecasting fourth-quarter earnings below market expectations as contract prices for some memory products weaken. High-bandwidth memory (HBM) used in AI systems is forecast to account for 63 percent of the company's total operating profit by 2028, up from 7 percent this year, according to Kiwoom. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5316503&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316503&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>NASA explains how to stop Mars Odyssey coming back from the dead</title>
-<link>https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342</link>
-<guid isPermaLink="false">9722ba33e1aca0e7993bdeaffbe70e49f494427a0db64f8341052c4e71295746</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:29:00 +0000</pubDate>
-<description>NASA ended Mars Odyssey's mission last week after more than 25 years orbiting the Red Planet. A reaction wheel failure had forced engineers to rely on fuel-hungry thrusters, leaving the spacecraft with only days of propellant. But retiring an orbiter isn't simply a matter of switching it off. Odyssey program scientist Dr David Smith told The Register how the team made sure the spacecraft would stay off. The shutdown begins by disabling the spacecraft's automatic safeguards. "The first step in the sequence is disabling all fault protection mechanisms, which normally prevent critical systems, like the radio, from being switched off," Smith explained. "Once fault protection and the radio are off, we next open the propellant tank valves to vent all remaining pressure and fuel. Finally, we turn on some heaters to drain the batteries." It seems extreme, but there are good reasons to send the spacecraft past the point of no return. "The purpose of an end-of-mission command sequence is to 'passivate' a spacecraft," Smith explained. "That is, ensure all energy sources are dissipated so that, if the spacecraft is tumbling, it can't inadvertently recharge in sunlight, turn back on and try to phone home." "Future spacecraft may want to use the specific radio frequency Odyssey was using. For the safety of spacecraft currently at Mars as well as future ones, it's best to make sure Odyssey will be quiet." The team had long since developed the end-of-mission sequence and tweaked it in November after the reaction wheel malfunctioned. Odyssey's orbit was not raised before shutdown. Smith told us: "It has low drag, so Odyssey will stay in its current orbit for many decades. The engineering requirement was at least 50 years from launch. We will meet that and then some. The spacecraft's orbit will likely outlive its team and is well beyond the 50-year orbital stability requirement for planetary protection." The remaining NASA and ESA orbiters will handle Mars Relay Network duties in Odyssey's absence. Asked about longer-term plans, a NASA spokesperson pointed to Blue Origin's selection as Mars Telecommunications Network provider . The contract calls for delivery of a new telecommunications orbiter by December 31, 2028, with operations at Mars expected by 2030. "However, please note there is pending litigation," the spokesperson added. "As required by law, NASA has currently suspended performance of the Mars Telecommunications Network contract until the protest is resolved. NASA will comply with all legal requirements regarding suspension of performance." A source close to the matter told The Register that a similar fate awaited ESA's veteran orbiter. As with Odyssey, the spacecraft will likely be left in orbit (there isn’t enough propellant to do much else) and will require a software update to stop it turning itself back on in safe mode after the mission finally ends. Our source told us that the software was written and (as far as they were aware) needed to be uploa</description>
-<enclosure url="https://image.theregister.com/?imageId=5315882&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5315882&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know</title>
