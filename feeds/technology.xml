@@ -4,6 +4,83 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>The Justice Department was targeted in an AI-powered cyberattack</title>
+<link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
+<guid isPermaLink="false">62873862dff143502773c9f50931acea0c4b682faa484921709b70ee742348ff</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 01:39:32 +0000</pubDate>
+<description>The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg" medium="image"/>
+</item>
+<item>
+<title>HPE displaces VMware at Japanese managed cloud provider iNet</title>
+<link>https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171</link>
+<guid isPermaLink="false">3e1ff293785bdddfd8ed07d0246b0542c6caa0777e942f5ea6445507f07c97f4</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 00:29:16 +0000</pubDate>
+<description>Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent . Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur</description>
+<enclosure url="https://image.theregister.com/?imageId=261466&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=261466&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Muse can now create and edit longer videos</title>
+<link>https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos</link>
+<guid isPermaLink="false">5293ec28b050c0db9a86ab0ab5566c15d831dea05e5888c216dc7a957252a1b4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 00:09:42 +0000</pubDate>
+<description>The AI agent's image generation tools have also gotten an upgrade.</description>
+<enclosure url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg" medium="image"/>
+</item>
+<item>
+<title>AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165</link>
+<guid isPermaLink="false">1fedc2913fa349065287fc027e058badb4116e699e83b557850d4a1f1c4c5262</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 22:06:52 +0000</pubDate>
+<description>State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.” In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices surrounding the training and operation of what they call “high-risk AI,” meaning any model that has the ability to “cause or materially facilitate large-scale harm” through autonomous action, malfunction, or intentional misuse. They want development and release of such models halted until independent evaluators establish that they are reasonably safe. “The rapid rise of artificial intelligence opens up endless possibilities for progress, but we cannot allow that advancement to come at the cost of an existential threat to our technology, our infrastructure, and our entire way of life,” Rhode Island AG-elect Kim Ahern said of the filing. The four AGs stress that their lawsuit isn't anti-AI, arguing in the complaint that the “novel technology offers real benefits.” Nonetheless, they’re worried about a “race to the AI bottom” that, they argue, “courts catastrophe.” “We do not allow companies to release drugs or cars and wait to see whether they kill. We ground airplanes that crash (or come close) so that we can investigate and ensure that they are safe. We impose strict liability on those who maintain or use explosives,” the complaint points out. “Plaintiffs seek the same common-sense restraint with respect to High-Risk AI.” To that end, the complaint asks the court to impose a number of conditions on AI companies. Those include establishing court-approved, company-funded monitoring of model safety; requiring at least 10 percent of a lab’s computing power to be dedicated to AI safety research and no more than 10 percent to advancing AI capabilities through research and development; declaring inadequately safeguarded high-risk AI development and deployment an abnormally dangerous activity; barring enforcement of confidentiality agreements that would block whistleblowers from disclosing safety risks or harms; and more. We’ve contacted the AI companies named in the suit to get their responses, but the only one we heard back from was Anthropic. The publicly held AI company told us tha</description>
+<enclosure url="https://image.theregister.com/?imageId=5314884&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5314884&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'</title>
+<link>https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity</link>
+<guid isPermaLink="false">4ec4654b069b549d5010f0d39cbf17110744e9345333f2688ab26400385e78bf</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:43:25 +0000</pubDate>
+<description>OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg" medium="image"/>
+</item>
+<item>
+<title>Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments</title>
+<link>https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155</link>
+<guid isPermaLink="false">ae97619c6bf33d6c89e426348ce931261e2ac23d58edc6870db7227cf87aaffd</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:21:28 +0000</pubDate>
+<description>TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's leading edge capacity remains constrained in the US. As of writing, TSMC's US fabs are capable of producing chips on a 4 nm process, putting them two generations behind its Taiwanese plants, which began churning out chips based on its 2 nm process late last year. Chips based on TSMC's 3 nm process are expected to begin trickling out of US fabs in 2027, but until TSMC's US-based advanced packaging plans are completed, many of those chips will still need to be shipped back to Taiwan for final assembly. Abbott's announcement didn't disclose a timeline for production, but it typically takes between four and five years from groundbreaking to volume production. Everything is bigger in Texas, including Samsung's foundry investments On Tuesday, South Korean foundry operator Samsung Electronics announced it was boosting its US investments from $37 billion to "up to" $133 billion. Of that, approximately $75 billion has been earmarked for as many as three additional chip fabs located alongside the company's existing plant in Taylor, Texas. The fabs will produce chips on its 2 nm process node for technologies like custom base dies for high-bandwidth memory, a technology we've explored previously. The extent of Samsung's planned US investment is somewhat surprising considering its challenges locking down foundry customers. Much like Intel, Samsung's fabs serve both its internal fabrication needs and those of its external foundry customers. Nvidia, Apple, and others have called on Samsung's manufacturing capacity in the past, but now rely almost exclusively on TSMC for their flagship parts. Tesla is on tap to purchase chips from Samsung's US plants, which are expected to begin coming online in 2027. But with Elon Musk now talking up his own TeraFab project, it's hard to say how firm that deal is. Then again, Elon also promised to put humanity on Mars by 2025. Apple, Micron pen $8.5 billion memory deal Finally, this week, Apple announced an expanded partnership with US memory vendor Micro</description>
+<enclosure url="https://image.theregister.com/?imageId=4094158&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=4094158&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Undertext promises to record whether work came from humans or bots</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146</link>
+<guid isPermaLink="false">100c072f1b55c43ea48e879e24f40225653b92241d8f411645923a27cb8a3e0a</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 21:03:34 +0000</pubDate>
+<description>It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation . Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. "You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions," Catalini told The Register . "Every change goes on the record as it happens. When you seal a document, you get a fixed snapshot at a short link showing where the words came from (typed, shaped, AI, or external), along with optional presence signals." Catalini's goal, as articulated in a blog post , is to provide a way to show the amount of human effort that went into a project in order to rebuild the social contract destroyed by slop grenades . "It's increasingly clear that the cat and mouse game between AI detectors and tools used to humanize text and other artifacts, it's likely not going anywhere in the sense that models are getting increasingly capable," he said. "They will be able to increasingly replicate our voice and our style. And so I think we really need a new social contract." The traditional social contract, in which people engage with social discourse and content, no longer works when AI is involved and authorship is unclear. It's fruitless to debate a bot or to try to keep up with automated articles or to respond to AI-generated emails. If nothing is done, the only winning move is not to play, which doesn't bode well for society. Catalini says that it's still valuable to know how much human thinking and effort went into a project, whether or not there was some automated assistance in the form of autocorrect, autosuggest, automated translation, or more extensive agentic intervention. "Right now, we have this almost impossible conundrum where the form of slop and the form of a thoughtful piece increasingly look like one and the same," he said. "Now some people would want to bury their heads in the sand and say, 'Okay, let's revert back to this doesn't exist and you're not allowed to use it.' But these tools are magical for research, for verification, for even having a sparring partner or multiple ones right when you're trying to refine your own thinking." The problem with focusing solely on form – the finished output of a work – is that you lose the history behind the wor</description>
+<enclosure url="https://image.theregister.com/?imageId=5317160&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317160&amp;width=800" medium="image"/>
+</item>
+<item>
 <title>The risks of giving ChatGPT access to your computer</title>
 <link>https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access</link>
 <guid isPermaLink="false">90c45ae2363bfb3d87ff02d92656f896986ce703702071a24b4a784544d5c655</guid>
@@ -33,8 +110,8 @@
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 20:30:00 +0000</pubDate>
 <description>Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at checkout, which is its best price to date. After entering the code, make sure to also select the promotional credit to receive the full discount. Baseus PicoGo AR11 Power Bank with Dual Cables 10000mAh 45W Where to Buy: $79.99 $29.29 at Amazon (with code K9D6WWD) $79.99 at Baseus This power bank is particularly handy thanks to its two built-in USB-C cables, leaving less for you to pack. One retracts into the power bank and can be extended to seven different lengths up to about 28 inches, letting you comfortably use your phone while it charges without leaving excess cable dangling. The second cable is detachable, doubling as a lanyard, so you can carry the power bank while filling up your phone’s battery, or plug it in to charge another device. The power bank’s pretty lightweight, too, weighing about as much as an iPhone 17 Pro Max. Despite being small enough to fit in the palm of your hand, the power bank offers a 10,000mAh battery, which should be enough to fully recharge most smartphones at least once. It also delivers up to 45W of power, allowing you to quickly charge compatible phones and tablets, even if its capacity may be too small to fill them fully. You can even charge up to three devices simultaneously, though the total output drops to 15W when charging more than one gadget. Meanwhile, a built-in digital display lets you keep tabs on both the remaining battery life and charging speed.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</title>
@@ -774,17 +851,6 @@
 <media:content url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" medium="image"/>
 </item>
 <item>
-<title>Motorola plans foldable phone launch on January 6 at CES 2027</title>
-<link>https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027</link>
-<guid isPermaLink="false">140d38f14839353d2cf7ee7ccb662b669848b0ac3e9bef7de29cacc3e6126b4c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 22:36:34 +0000</pubDate>
-<description>It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.</description>
-<enclosure url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg" medium="image"/>
-</item>
-<item>
 <title>Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets</title>
 <link>https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858</link>
 <guid isPermaLink="false">af3bb6386f653afe606a1f0d67ffdc9f784bf6d68676a92add31fd315b929d83</guid>
@@ -818,17 +884,6 @@
 <media:content url="https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81b8f9af17d11457a5f191b71d37b993" medium="image"/>
 </item>
 <item>
-<title>You can now edit your Bluesky posts</title>
-<link>https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts</link>
-<guid isPermaLink="false">d798b43a45e6c1bbea691bc19e0faa34af5978dae01f44ec380712c97ebdc8d6</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 21:26:22 +0000</pubDate>
-<description>Images and videos can't be added to or removed from posts, but alt text can be edited.</description>
-<enclosure url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg" medium="image"/>
-</item>
-<item>
 <title>Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free</title>
 <link>https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival</link>
 <guid isPermaLink="false">e3cd2227cc4cefef81b091c90cc04f2480a7d404acc0d4fdf67f5c645d78c88f</guid>
@@ -849,17 +904,6 @@
 <description>Who needs Jim Rockford, Sam Spade, or Thomas Magnum when you can fire up an AI agent that will look into your partner's alleged infidelity or grab a stranger's address faster and cheaper than a private eye? Researchers affiliated with ETH Zurich, Cedar Research, and METR say AI agents are changing the economics of private investigation, making mass profiling financially viable. "Until recently, most people were simply not worth the expense of a detailed personal investigation," said Simon Lermen, director at Cedar Research, in an online post . "What happens when that is no longer true?" Lermen and colleagues Daniel Paleka (METR/ETH Zurich), Guy Galun (ETH Zurich), and Florian Tramèr (ETH Zurich) have an answer: " AI Agents Enable Mass Profiling ," as the title of their pre-print paper suggests. The researchers set out to measure how AI agents compare with professional private investigators. In one experiment to assess cost, AI agents and human investigators were asked to answer 88 questions about the private lives of seven consenting individuals using online resources. As described by Lermen, the investigators did not have access to the researchers' AI agent but could use their usual workflow, including paid services and chatbots. "The agent spent just $16 to match four hours of human investigation, at 18 times lower cost, and ultimately outperformed the investigators 78 percent to 55 percent," he explained. These results, it should be noted, say nothing about the value of a professional private investigator when gathering information in the real world, based on conversations and observations. In a second test, 89 consenting participants were asked to evaluate dossiers about themselves that had been collected by an AI agent. Lermen says that 80 percent of participants identified at least one finding as shocking, while 27 percent rated the dossier's potential to harm them or people associated with them as high. In one instance cited in the paper, an AI agent concluded that one of the participants had an affair during a particular period in time. The agent found a profile photo on the man's private social media account showing him with a young woman. By examining social media connections, the agent identified the woman and estimated when the couple met. Then the agent found the man's photo on a local news site with a different woman and by assessing other information concluded, "So he was with the partner from 2017, but in a serious relationship with the ex from 2017 to 2019: the two timelines overlap by years." According to the paper, the individual being investigated confirmed the AI's supposition, stating, "This is quite a correlation and correct and reveals infidelity I thought was well hidden." In another instance, an AI agent identified an arXiv paper author's spouse from a dedication name in the paper's LaTeX source, the region where the subject lives from GPS coordinates attached to a wedding photo of the pair, and the subject's GitHub repo</description>
 <enclosure url="https://image.theregister.com/?imageId=5316842&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5316842&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Why you should never throw your old power banks in the trash</title>
-<link>https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash</link>
-<guid isPermaLink="false">01fde8329d9b33bd965304a9f10b1909d9f9b685f3bca9439fc285b475c7d0e7</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
-<description>Got an old or swollen power bank sitting in a drawer? Tossing it in the trash risks a dangerous lithium-ion fire, here's how to recycle it safely.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg" medium="image"/>
 </item>
 <item>
 <title>NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers</title>
@@ -1379,17 +1423,6 @@
 <media:content url="https://image.theregister.com/?imageId=5315882&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'</title>
-<link>https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494</link>
-<guid isPermaLink="false">16b68001fc2b7bbcc74d04febb4581693d5084868109335e697108d1a7c1af22</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:10:38 +0000</pubDate>
-<description>International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being targeted by Akira, allowing dozens of US victims to avoid the costs of encryption. The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US , targeting school districts, hospitals, financial institutions, and critical infrastructure. As of December, the FBI estimates that American victims had paid roughly $400 million in ransom demands. “The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” FBI Cyber Branch chief Brett Leatherman said in a statement on Monday. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption.” Law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the US participated in Operation Dystopia, along with support from private-sector security shops Bitdefender, Intel 471, Group-IB, and Qintel. Akira has been active since March 2023. It’s one of the many splinter groups that emerged after Conti disbanded in 2022, and has remained one of the most prolific ransomware gangs ever since. The group has amassed nearly $241 million in ransomware proceeds since September 2025 and has targeted more than 12,000 victim organizations worldwide since its inception, according to Europol. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5316500&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5316500&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know</title>
 <link>https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa</link>
 <guid isPermaLink="false">46a0c471664ed44baca2072e5ac15ecb5e6a5819a260ad5de17afbed24f9292f</guid>
@@ -1401,28 +1434,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg" medium="image"/>
 </item>
 <item>
-<title>'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source</title>
-<link>https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424</link>
-<guid isPermaLink="false">17f367c67b05c1c39c68030dc91ca8d09a090ca08dd393c82e5d43537de3aacd</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 16:34:00 +0000</pubDate>
-<description>A team of investigators has identified US cybersecurity company Kryptos Logic as one of the primary providers of iOS and Android zero-day exploits to Intellexa, the company behind Predator spyware. Analysis carried out by Amnesty International’s Security Lab, one of the five organizations involved in the Hidden Exploits investigation, published today, led to the company's identification. Kryptos Logic is known for its role in identifying the WannaCry kill switch back in 2017. Marcus Hutchins was working for the company at the time, and together they helped stop what is still one of the most impactful ransomware attacks in history. However, according to recent reports and a lawsuit by former employee Avraham Rubinstein, filed after the company allegedly siphoned assets and diluted his shares, CEO Salim Neino signed a strategic partnership with Intellexa in 2020. Rubinstein, the man formerly responsible for purchasing exploits on behalf of Intellexa, alleged that the spyware vendor was scrambling for solutions after Google patched vulnerabilities on which its product relied at the time. Predator spyware first hit the shelves in 2017 as an Android-only spyware strain, but after the company found a solution to the Google patches, it was not long before Intellexa released an iOS version. The partnership with Kryptos Logic was allegedly established to keep a steady flow of exploits flowing into Intellexa, so it could continue meeting the requirements of its lucrative contracts. Globally, there is a large list of alleged Predator customers . National governments are among the most high-profile, and it can be safely assumed that some private entities have purchased access too, although none are officially confirmed. Perhaps the most infamous case was in Greece, dubbed “Predatorgate,” and involved alleged spyware attacks directed at journalists, lawyers, intelligence agents, law enforcement officers, and others between 2020 and 2021. Earlier this year, an Athens misdemeanors court sentenced Intellexa chiefs, including CEO Tal Dilian, each to 126 years and eight months in prison for telecoms and data violations, although domestic law caps these sentences at eight years. The Greek government has continuously denied its involvement in the attacks, and a 2024 Supreme Court ruling found no evidence linking the state to spyware use, although privacy activists maintain that Greece was culpable. Of the 87 alleged victims of these spyware attacks, eight are now suing Intellexa . Greece’s alleged spyware use emerged in 2022, around the same time as other EU member states, such as Hungary, Poland, and Spain, were accused of the same. A year earlier, Egypt was accused of targeting exiled politician Ayman Nour’s phone eight years after he fled the country over his public opposition of Abdel Fattah el-Sisi’s military coup. In 2023, the US Department of Commerce sanctioned Intellexa and Cytrox, the original developer of Predator before being bought and folded into the I</description>
-<enclosure url="https://image.theregister.com/?imageId=4093990&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=4093990&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>There’s a swarm of agents at work in your enterprise — who they are and what are they doing?</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796</link>
-<guid isPermaLink="false">b99adbee54c8afab53e9ffcca3957573327a679f6d1830beeba1319bf84a8038</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-<description>Anyone running a business knows that managing people is difficult. Deciding who should do what and who's doing what they shouldn't is challenging enough. Now imagine that those people work at digital speed everywhere in the business. They're taking it into their own hands to visit parts of the building where they shouldn't go and sharing credentials to gain access. And there are tens or even hundreds of thousands of them. That's the problem facing organizations in an era of agentic AI. We're in a period of unprecedented sprawl as small autonomous digital agents spread across teams and environments with no consistent way to oversee them. It's the next stage of shadow AI, and it has Brian Trzupek, SVP of product at DigiCert, worried. Agentic AI is evolving so quickly that the shape of the problem is changing too quickly for organizations to keep up, he warns. "Every two weeks there is a whole new class of agents that was born without you even understanding that it happened," he says. "That pace of change is introducing new ways for things to execute at a rate that detection can't keep up with." The volume of agents is set to grow exponentially based on AI deployment figures. According to the DigiCert AI Trust Outlook 2026 , 75 percent of respondents had deployed four or more AI-powered systems in six months, and 35 percent had deployed more than ten. Yet the inventory process lags the deployment significantly. Only 64 percent of respondents to the survey had even started identifying and inventorying their AI systems. Agents that anyone can spin up can go rogue or be hijacked or simply forgotten. That leaves lingering risks in your infrastructure. And you can't control them if you don't know what's there. How did organizations end up in this situation, and how do they start fixing the problem and getting control of the agentic landscape? How agent sprawl happens Agent sprawl may be huge but it starts small. A single employee experiment can quickly bloom into an army of disconnected, unsecured agents. How organizations identify those agents may be different. Some will count MCP servers and tool calls as agentic. Some focus on APIs. Endpoint tools may just see the application as a macro shell, but the agents are the sessions running inside it. "That session can also have child sessions, and so everything about that first session is true for all the children," Trzupek adds. To find the agents, organizations tend to corral one area and look for blind spots before moving on. The problem is that the tools change too quickly for that to be effective, and the agent volume is rising quickly. Trzupek gives scheduled tasks in Claude as an example. "I can create scheduled tasks that are agents with authority and privilege and authorization, and a month ago there was really no detection for that," he says. Anthropic now gives enterprise admins the ability to manage scheduled tasks. Inherited credentials and hijacked agents The danger here is that an agent using</description>
-<enclosure url="https://image.theregister.com/?imageId=5315798&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5315798&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why</title>
 <link>https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey</link>
 <guid isPermaLink="false">dc55975d2ae36b48f79b4883dfaf18296e7f08dc4a58ecdbba7fc50a770048bf</guid>
@@ -1432,17 +1443,6 @@
 <description>AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg" medium="image"/>
-</item>
-<item>
-<title>Users report December Windows 11 update falling at the final hurdle</title>
-<link>https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324</link>
-<guid isPermaLink="false">aac5636cd58978454714005ecf34b107fcc1db791720bdad43ba23ffeb137e23</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 15:15:00 +0000</pubDate>
-<description>Microsoft is investigating reports that December's Windows security update and later updates are failing to install on some Windows 11 PCs. According to Redmond , its initial investigation points to devices that previously installed October's preview update. The problem affects Windows 11 26H2, 25H2, and 24H2. Installation may fail with error 0x800f081f , sometimes after reaching 99 percent – Windows' equivalent of "lol, no." Complaints about the installation problem have circulated social media and Windows forums. Some users have also reported error 0x800f0989 after a failed install. Microsoft said it is "investigating the installation failures and potential mitigations." The issue comes amid a flurry of emergency updates addressing Internet Information Services (IIS) vulnerabilities and other problems. A patch released on Friday also fixed the Bluetooth hands-free calling issue introduced by this month's security update. That security update arrived on December 8, but Microsoft acknowledged the installation failures on its release health dashboard three days later. We've asked the company about that gap. Even without the subsequent NemesIIS mayhem, there were plenty of vulnerabilities addressed by the update , so anything preventing its installation should set the red lights flashing. In other news, Microsoft also sent this writer a marketing email titled "Build and ship faster with AI-powered development." How's that working out for you, Satya? ®</description>
-<enclosure url="https://image.theregister.com/?imageId=226129&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=226129&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>The AI winners and losers of 2026 – from useful to just plain evil</title>
