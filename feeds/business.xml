@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</title>
+<link>https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade</link>
+<guid isPermaLink="false">2c580829c5cdc4c5c6dd4e852d7ab0a3bc7e0f01ab648f08803b24719c426c45</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 04:43:46 +0000</pubDate>
+<description>Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" medium="image"/>
+</item>
+<item>
+<title>Coinbase joins OKX in offering retail perpetual futures in Australia</title>
+<link>https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia</link>
+<guid isPermaLink="false">3ca05f948d5e7f229317ba1aa664622c85f7461f0d5ec745b8c026374de4755d</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 01:45:14 +0000</pubDate>
+<description>The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" medium="image"/>
+</item>
+<item>
 <title>Block agrees to $964M penalty over Cash App anti-money laundering failures</title>
 <link>https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures</link>
 <guid isPermaLink="false">0bb14b75c8bac81aff382ca3ebda22585750ac340f1ab52d583e2e954a2bfc7f</guid>
@@ -79,17 +112,6 @@
 <description>Use these steps to get your team using AI, starting with one problem they already want solved.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-rollouts-stall-get-team-to-use-1226-g-2286516043.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-rollouts-stall-get-team-to-use-1226-g-2286516043.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 21:59:21 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Base forms quantum security group with Coinbase, Ledger and Uniswap</title>
@@ -794,28 +816,6 @@
 <description>Accountability and judgment remain critical skills for engineers as their roles evolve toward managing AI outputs.</description>
 <enclosure url="https://imgproxy.divecdn.com/e4Eowent2Wrhn9WUCs_DL6nYVLlyqmzx_VtZJylvizE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzk5NS5qcGc=.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/e4Eowent2Wrhn9WUCs_DL6nYVLlyqmzx_VtZJylvizE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzk5NS5qcGc=.webp" medium="image"/>
-</item>
-<item>
-<title>ZKsync votes to end mandatory tokenholder approval for protocol upgrades</title>
-<link>https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval</link>
-<guid isPermaLink="false">7a8648c57684a7f46f8b21d501322fb5830fa3a437964f5cc3b67fcd84cbe9e0</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 10:26:07 +0000</pubDate>
-<description>The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg" medium="image"/>
-</item>
-<item>
-<title>Strategy admits STRC overissuance, eyes cash for Bitcoin downturns</title>
-<link>https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns</link>
-<guid isPermaLink="false">aa81eeb6cb3459dcdd36cd5818d1f02f7cc7b76f1438dff988f6c4f5c8c69c2e</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 10:05:34 +0000</pubDate>
-<description>Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" medium="image"/>
 </item>
 <item>
 <title>xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead</title>
