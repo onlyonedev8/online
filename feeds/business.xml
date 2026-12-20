@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Here’s what happened in crypto today</title>
+<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
+<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 12:15:00 +0000</pubDate>
+<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft accelerates post-quantum encryption development: Reuters</title>
+<link>https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters</link>
+<guid isPermaLink="false">75bb7e17f1bb52e1595d4f80f16b3bcc8583fd2077bb38a60072504fb5acfcbb</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 11:53:00 +0000</pubDate>
+<description>Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg" medium="image"/>
+</item>
+<item>
+<title>Ethereum wallets should be quantum-safe without moving funds in 2027</title>
+<link>https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027</link>
+<guid isPermaLink="false">276b5cabdcd9a1cffd280dd64118c7166998fa8ad2fecfd43d92e06bb1764f0e</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 09:05:00 +0000</pubDate>
+<description>Developers have scheduled two upgrades for the Hegótá fork next year</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Korean crypto investors feeling quantum anxiety as they near retirement: Report</title>
+<link>https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report</link>
+<guid isPermaLink="false">ff45f97bd38c391dc990d1de406c5a5e9e95c5296212d5fb6b9e282c2b7c356a</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 07:43:00 +0000</pubDate>
+<description>Investors 40 and above make up about 80 percent of crypto holdings in Korea.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" medium="image"/>
+</item>
+<item>
 <title>America’s Energy Bottleneck is Forcing a Race for the Arctic</title>
 <link>https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic</link>
 <guid isPermaLink="false">242e7222772eb41709b6393fa05e03d6dffcf3c376c5ed63907c76bd5421aeda</guid>
@@ -57,17 +101,6 @@
 <description>Constantly managing how you come across can quietly drain your leadership. Here's how to lead as yourself instead.</description>
 <enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/stop-auditioning-for-your-own-job-1226_g2224659038.jpg" type="image/jpeg"/>
 <media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/stop-auditioning-for-your-own-job-1226_g2224659038.jpg" medium="image"/>
-</item>
-<item>
-<title>Here’s what happened in crypto today</title>
-<link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
-<guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 21:58:56 +0000</pubDate>
-<description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
 </item>
 <item>
 <title>Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It</title>
@@ -750,39 +783,6 @@
 <description>Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" medium="image"/>
-</item>
-<item>
-<title>Solana co-founder eyes quantum-resistant block finality in Q1 2027</title>
-<link>https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality</link>
-<guid isPermaLink="false">8208debe92f3d176e269c5334604f445d56c0b84260db6628144c696ee0292ba</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 11:39:11 +0000</pubDate>
-<description>The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" medium="image"/>
-</item>
-<item>
-<title>EU adopts 22nd Russia sanctions package targeting crypto firms</title>
-<link>https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms</link>
-<guid isPermaLink="false">79aca8e723838d6d48db0f1264e0ac12b43252db2fe7c45221a4e1e16e5bb0e2</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 10:51:54 +0000</pubDate>
-<description>The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" medium="image"/>
-</item>
-<item>
-<title>Zcash activates quantum-resistant payments in latest network upgrade</title>
-<link>https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade</link>
-<guid isPermaLink="false">d6a21ffaa85c1205cfb6f4849bc467c3fc31d94c429433613fa0d3d5377ba304</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 09:26:02 +0000</pubDate>
-<description>Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg" medium="image"/>
 </item>
 <item>
 <title>From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy</title>
