@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</title>
+<link>https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months</link>
+<guid isPermaLink="false">018e4b98285c0ba6d3c4e88380dfe3d36bc574a01b4982d86b1af11c771fed61</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 15:01:04 +0000</pubDate>
+<description>Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>How the fight against financial crime is helping criminals</title>
+<link>https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals</link>
+<guid isPermaLink="false">79234b6fca893a52e3453057a306f75cc1b2ebb668054238d943791e76b5da5f</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+<description>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg" medium="image"/>
+</item>
+<item>
 <title>Here’s what happened in crypto today</title>
 <link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
 <guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
@@ -354,6 +376,17 @@
 <description>Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ), the company behind Cash App, was charged Thursday with violating the Bank Secrecy Act and agreed to pay $964.4 million under a three-year deferred prosecution agreement, federal prosecutors in Manhattan announced , in a case that cites internal warnings that Cash App’s bitcoin features had become a channel for laundering fraud proceeds. The Manhattan U.S. Attorney’s Office and the Justice Department’s Criminal Division filed a one-count information charging Block with a willful failure to maintain an effective anti-money laundering program from November 2019 through March 2023. Block admitted the conduct in a statement of facts attached to the agreement . If Block meets the terms, prosecutors will move to dismiss the charge with prejudice after three years. “Block knowingly and willfully failed to implement an effective anti-money laundering program for years in order to maximize its profits,” Deputy U.S. Attorney Sean S. Buckley said in the announcement the office posted on X. “As a result, criminals used Cash App to commit fraud, launder money, and facilitate other serious offenses, like human trafficking and child exploitation.” What prosecutors say went wrong at Cash App According to the information, Cash App removed two controls in November 2019. One, “hardblock,” stopped terminated users from opening new accounts, and the other, “denylist propagation,” closed linked accounts. A compliance leader warned the removal “creates a major gap in our program.” The filing says Cash App set no limit on accounts per customer until January 2023. A December 2020 internal review found 269,431 accounts created that year using 2,305 Social Security numbers. By July 21, 2020, a compliance program manager estimated that Cash App had processed more than $2 billion in fraudulent state unemployment deposits, and in August 2020, the filing says, Cash App’s head of bitcoin wrote to another executive, “I mean we were FRAUD BOOSTING. Hundo p.” Bitcoin runs through the filing. In June 2019, a compliance program manager warned that weak monitoring of bitcoin transactions meant that by “allowing BTC deposits and withdrawals,” Cash App was becoming “the most optimal money laundering platform the world has ever seen.” A January 2021 sample found that about 53% of sampled Cash App bitcoin accounts were created with falsified or unverifiable IDs or selfies, and an internal estimate found that about 47% of peer-to-peer bitcoin volume from January 2022 to February 2023, totaling $423,958,224, was tied to customers whose accounts had been suspended or closed. Block’s response and the terms of the deal Block said in a blog post Thursday that it would pay about $764.4 million after the $200 million credit and that the agreement includes no monitor. “We take our commitment to protecting our customers seriously and continually work to strengthen the safety of ou</description>
 <enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" type="image/jpeg"/>
 <media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" medium="image"/>
+</item>
+<item>
+<title>56% of U.S. Credit Unions Lost Members. Here’s How to Make AI an Asset, Not an Exposure.</title>
+<link>https://www.entrepreneur.com/business-news/tech/56-of-u-s-credit-unions-lost-members-heres-how-to-make-ai-an-asset-not-an-exposure</link>
+<guid isPermaLink="false">de37f15477e34a29aa72a09a40adffffb8444a7e7472838890f80a3bff1f1c16</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Fri, 18 Dec 2026 15:30:00 +0000</pubDate>
+<description>Here are five questions that expose the AI-adoption gap, and a 180-day plan to close it.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-credit-unions-1226_g2226666583.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-credit-unions-1226_g2226666583.jpg" medium="image"/>
 </item>
 <item>
 <title>VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</title>
@@ -774,17 +807,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" medium="image"/>
 </item>
 <item>
-<title>Fireblocks claims its security tool prevented $500M in potential crypto theft</title>
-<link>https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft</link>
-<guid isPermaLink="false">94bae7948c731a223a40db5622d27ba46d29c73aed32a52a98173788d0cb38e9</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 12:30:46 +0000</pubDate>
-<description>Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" medium="image"/>
-</item>
-<item>
 <title>From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy</title>
 <link>https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy</link>
 <guid isPermaLink="false">85e5f1d4b0666be79a5f455b20574fb6ec55563df173f7578477f1de9a6ac114</guid>
@@ -1025,16 +1047,5 @@
 <description>The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK</title>
-<link>https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik</link>
-<guid isPermaLink="false">6ac2ca9f1e60180bc16a3509bc021c01d393703e956ad13b30e297c457fab59c</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 14:01:02 +0000</pubDate>
-<description>Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg" medium="image"/>
 </item>
 </channel></rss>
