@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Microsoft CEO warns AI risks tipping the scales in favor of hackers</title>
+<link>https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers</link>
+<guid isPermaLink="false">cf9035ebabc8526328ba443705c9ef6f8e01c3af7766b498534838c15b3c5e84</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 01:32:03 +0000</pubDate>
+<description>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" medium="image"/>
+</item>
+<item>
 <title>North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</title>
 <link>https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months</link>
 <guid isPermaLink="false">018e4b98285c0ba6d3c4e88380dfe3d36bc574a01b4982d86b1af11c771fed61</guid>
@@ -772,17 +783,6 @@
 <description>Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" medium="image"/>
-</item>
-<item>
-<title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
-<link>https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</link>
-<guid isPermaLink="false">d10d5a4dafd47aaf8de2a59e20057fb677e67b337ebdc82d4bccb3a37b9c3478</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
-<description>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" medium="image"/>
 </item>
 <item>
 <title>Senators press regulators on banks’ cyber preparedness</title>
