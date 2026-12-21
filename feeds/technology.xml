@@ -4,6 +4,446 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>How much does a refurbished PlayStation 5 typically cost?</title>
+<link>https://www.engadget.com/2346276/how-much-refurbished-ps5-costs</link>
+<guid isPermaLink="false">6f5b72e914f5fc4c23b7da735b318ef203f7ec4c0d33dd0d0ca4aa7dc9f7f060</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 18:15:00 +0000</pubDate>
+<description>Is a refurbished PS5 worth buying? What are your other options?</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg" medium="image"/>
+</item>
+<item>
+<title>The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas</title>
+<link>https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale</link>
+<guid isPermaLink="false">0c0730cd14b6c1c4aba5cf192d206e5f3c2d457af599f5f32ce6f0df0bf80b76</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:57:29 +0000</pubDate>
+<description>The Kindle reading experience hasn’t changed in a long time, but the Paperwhite is still the best option for most people. | Photo: Amelia Holowaty Krales / The Verge With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite . Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when you buy the base model with lockscreen ads and 16GB of storage. Amazon is also selling the ad-free model for $20 more. Kindle Paperwhite (2026) Where to Buy: $199.99 $169.99 at Amazon (with ads) $199.99 $169.99 at Best Buy (with ads) Unlike the entry-level Kindle, the Paperwhite offers waterproofing, making it a better choice for those who like to read in the bathtub or by the pool. It also sports a larger, seven-inch display with 300ppi resolution, while remaining relatively lightweight and portable. Battery life is better on the step-up model, too, letting you eke out up to 12 weeks on a single charge, compared with the six weeks for the basic model. Plus, the Paperwhite features an adjustable warm light that makes reading in bed at night more comfortable. While the core reading experience hasn’t changed much, the 2026 Paperwhite offers a few thoughtful improvements over its predecessor. The front light now offers a wider range of color temperatures, with cooler whites and warmer tones than before. Amazon has also relocated the power button from the bottom to the upper-right edge of the device, so you’re less likely to accidentally turn off the display while reading. The gap between the screen and the outer casing is smaller, too, giving the e-reader a sturdier feel. They’re minor upgrades, but ones that make an already outstanding e-reader even better. Read our Kindle Paperwhite (2026) impressions .</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>5 ways your AirPods changed with iOS 27</title>
+<link>https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27</link>
+<guid isPermaLink="false">4b87587793f081358ef4b2998b042bef7f91f848071d5a051f9e98aa62040cd3</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:45:00 +0000</pubDate>
+<description>What new features does iOS 27 bring to your AirPods?</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg" medium="image"/>
+</item>
+<item>
+<title>In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search</title>
+<link>https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968</link>
+<guid isPermaLink="false">462ce2aa7605b339ec7c42b2abff455522df506ff853212318b3d3822f8b6372</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:33:00 +0000</pubDate>
+<description>Microsoft has added more features to Windows Search, including actions for performing calculations and connecting to a VPN. Windows Search has been on a bit of a roll of late . Frequently the punchline to Windows jokes, the component has benefited from performance improvements and a general decluttering of its results. However, Microsoft being Microsoft, what should be a tool with a clear and simple purpose (finding files) is gradually expanding its scope. We'd call it "Notepadization"– where a venerable component designed for one thing ends up being a jack of all trades and master of none. Notepad has suffered from feature creep over the years – gaining formatting options and extra functions that arguably detracted from the core purpose of a text editor. Windows Search appears to be heading for the same fate. Windows Insiders in the Experimental Channel got some new actions last week (as part of a gradual rollout). Users can now perform calculations from Windows Search, perform unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. We're not quite sure who some of these functions are aimed at. After all, Windows already has a perfectly good tool for calculations called… Calculator. Problems with text parsing also remain present – in the experimental version we tried, "put the taskbar on top" showed an action to reposition the taskbar to the top of the screen, while "reposition the taskbar to the top" left the system confused and, instead, recommended a search of the web. All of this highlights an issue with Microsoft's Windows development. We'd much rather the company focus on making Windows Search as good as it can be at finding things. The tech giant, however, seems intent on shoehorning unnecessary functionality into the service. Last year, Microsoft toyed with the idea of replacing Windows Search with Copilot . At the time, we described the opt-in functionality as "just another gateway into the Copilot app." We also hoped that the functionality would never be forced onto users by default. Sadly, although the word "Copilot" is missing, Microsoft's AI assistant's hand is still evident in the latest previews as the scope of Windows Search expands. There is, of course, no guarantee that what shows up in the Windows Insider Experimental Channel will ever make it to production. However, in this instance, the direction of travel is clear. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=1680907&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1680907&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Coinbase customers’ identity verification data was exposed in a data breach</title>
+<link>https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix</link>
+<guid isPermaLink="false">d451c32c28c12e602a5c7cef1cbb03c784cdff25c5612e3dab2416371c23d003</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:22:16 +0000</pubDate>
+<description>Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that the exposed data for a "small group of customers" didn't include Social Security numbers, payment or bank info, or login credentials. As BleepingComputer reports, Coinbase said in a notice sent to customers that "an unauthorized party exploited a vulnerability in one of Au10tix's systems a … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>OpenAI just announced a program that will give select companies access to its most advanced models</title>
+<link>https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models</link>
+<guid isPermaLink="false">1d7650d68e805c5162b0b01a9e994810e8b4ee199b3f86b86cf1b262302ea909</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:17:57 +0000</pubDate>
+<description>It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.</description>
+<enclosure url="https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg" medium="image"/>
+</item>
+<item>
+<title>Smart TV updates aren't always for your benefit — Here's why</title>
+<link>https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit</link>
+<guid isPermaLink="false">7c6c697d3d18924d17a1ba2fa59b92a1d847887a4325f2c78995995b465f99ca</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 17:15:00 +0000</pubDate>
+<description>Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.</description>
+<enclosure url="https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg" medium="image"/>
+</item>
+<item>
+<title>We may have spotted a cluster of the Universe's first stars</title>
+<link>https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars</link>
+<guid isPermaLink="false">0f38a2d556dad20605655ff222807e44317415725cabb0dc0fb41a3a6f1ed655</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:54:31 +0000</pubDate>
+<description>The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they looked like, but very little data to compare them with. Now, though, researchers are saying they may have found a cloud of gas illuminated by the light of the very first stars. New data from the Webb telescope indicates that the gas, located in the distant Universe, contains copious amounts of hydrogen and helium, but no heavier elements. And the photons it emits indicate it's being lit by intense UV radiation—radiation the first stars likely produced in abundance. The first stars It might seem counterintuitive, but you need to get rid of a lot of energy to make a star. The gravitational collapse of a cloud of gas imparts a lot of energy into the gas's atoms, which will push against the gravitational pull that is acting to draw it all into a single body. To get the gas to actually condense into a star, you have to get rid of some of that energy. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg" medium="image"/>
+</item>
+<item>
+<title>What features should you look for when buying a vehicle phone mount?</title>
+<link>https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for</link>
+<guid isPermaLink="false">c383bf30ae8af024369c5576465b8c7b4d56de6f890271b4ae1f25a37fa1d368</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:45:00 +0000</pubDate>
+<description>If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg" medium="image"/>
+</item>
+<item>
+<title>Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain</title>
+<link>https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945</link>
+<guid isPermaLink="false">172521f9f136d68bae0618a0e77499bd5ce15fea0cfbfbfa06cd998b2aa5d34d</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:31:00 +0000</pubDate>
+<description>The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand. According to market intelligence firm TrendForce, the semiconductor industry is swelling its coffers thanks to the continuing craze for AI infrastructure. This is good news for shareholders, but bad news for buyers, who face inflated prices all round. Its latest figures address the IC design industry, meaning companies that develop and sell chips but have them manufactured by other companies, such as contract manufacturing giant TSMC. This category includes well-known brands such as Nvidia and AMD, but not others such as Intel that own and operate their own chip factories. TrendForce says that this segment saw its revenue increase by 81 percent during the third quarter of 2026, compared with the same period last year, reaching $168.57 billion. The market watcher has used revenue figures adjusted to calendar year periods - some of the firms report earnings to a fiscal year. Two of the largest firms – Nvidia and Broadcom – saw triple digit year-on-year growth, it claims. Nvidia’s performance is partly due to its Vera Rubin datacenter AI platform turning over $20 billion in revenue for the firm during its first quarter of shipments, but the GPU giant’s networking business also contributed more than $21 billion. As for Broadcom, its performance is largely due to its XPU custom AI accelerator ASIC portfolio, which accounted for approximately 75 percent of it $24.6 billion revenue during the quarter, TrendForce claims. Three of its XPU designs entered mass production in 2026, with one additional design scheduled to enter production in each of 2027 and 2028. The Register covered Broadcom’s fiscal Q4, which ended on November 1, here . The Taiwanese market intelligence firm notes that the US has expanded existing geographical restrictions on advanced technology exports to also cover remote access to AI chips . This means that cloud operators that provide AI compute resources have to limit who is allowed to access them. The new restrictions came in the wake of allegations about Nvidia GPUs being smuggled into China , and have set many companies back in the country , formerly one of the largest markets for Nvidia. But it could have wider implications, such as affecting future datacenter construction, TrendForce says. Qualcomm recently cut jobs in its Alphawave datacenter subsidiary , for example. Demand for key equipment such as switches and optical modules could be impacted, as well as other components. And for chip design firms with more exposure to the consumer market, there may be disruption stemming from falling demand in areas such as the PC market. Analyst IDC recently forecast that PC shipments will fall 13.9 percent to 255 million units by the end of 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink</description>
+<enclosure url="https://image.theregister.com/?imageId=259509&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=259509&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>What is CPU clock speed, and how much does it matter for real-world performance?</title>
+<link>https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance</link>
+<guid isPermaLink="false">e81539e22104039bab4c262f831b16f6fe0ecbda4bddd83391bf56645238d22c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:15:00 +0000</pubDate>
+<description>Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-is-cpu-clock-speed-and-how-much-does-it-matter-for-real-world-performance/l-intro-1797277754.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-is-cpu-clock-speed-and-how-much-does-it-matter-for-real-world-performance/l-intro-1797277754.jpg" medium="image"/>
+</item>
+<item>
+<title>Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe</title>
+<link>https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe</link>
+<guid isPermaLink="false">6abe80035d7ba9116568ef5cdf4fe60f7ddf62364e3059dfa201164bc880f1ab</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:00:33 +0000</pubDate>
+<description>Mercedes-Benz provided flights from Washington, DC, to Austin, Texas, and accommodation so Ars could drive the AMG GT 4-Door Coupe. Ars does not accept paid editorial content. AUSTIN, TEXAS—When Mercedes-AMG first revealed the production AMG GT 4-Door Coupe in May, all anyone seemed to be able to talk about was how much they didn’t like the looks. That was before Ferrari and then Jaguar debuted their own electric vehicles that refused to conform to expectations, of course. And it’s a shame, because while the styling is indeed divisive, the new EV has been designed by AMG to use some very interesting technology in order to deliver a very engaging driving experience. There have been AMG-badged electric Mercedes before now, tweaked versions of the EQS and EQE sedans and SUVs that cost more and go quicker but aren’t really any better than the base models. This AMG GT 4-Door has more in common with the SLS AMG Electric Drive —indeed, it was also designed in Affalterbach, not Stuttgart, and some of the same AMG engineers are responsible for both—except it’s going to build more than just a handful. Instead, think of it as a replacement for the V8 plug-in hybrid we tested early last year. That PHEV mostly charmed me with its V8 soundtrack and a battery pack that used the same high-performance cells as Mercedes’ very successful Formula 1 power units. The same F1 know-how certainly informed the all-electric AMG GT 4-Door’s battery, but there are new, larger cylindrical cells with a NMCA chemistry for the cathode and silicon in the anodes. The cells are individually oil-cooled, but Mercedes-AMG eschewed a cell-to-pack design, sticking with modules for better structural rigidity, 18 in total. However, the top of the battery pack also forms the floor of the cabin, with the seats mounting directly to it. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs</title>
+<link>https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236</link>
+<guid isPermaLink="false">419c961fd321dcde2edc51d2fb006dcbffe281ce33f54a9ea2ecd51c174cdb59</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<description>For the past three years – since its acquisition by Broadcom – VMware customers have been obliged to undergo successive waves of disruptive change. First came price hikes – driven by the shift from perpetual to bundled subscriptions – followed by rising support costs, technology and channel partner ecosystem shrinkage, and then divisive overhauls to partner programs. On top of these impositions comes the October 2027 deadline ending general support (including bug fixes and security patches) for VMware vSphere 8. After that date, customers face the prospect of shifting to a bundled subscription model widely seen as pricier and geared toward enterprise installs. These pressures have not occurred in isolation. At the same time IT teams are having to keep pace with relentless business demands. Most pressingly, they are tasked with facilitating deployment of agentic AI and cloud-native applications alongside modern containers and existing workloads running on traditional or virtualized infrastructure. And all of this while working around limitations in new hardware availability due to the global memory shortages causing higher prices, supply chain chokes and fulfillment uncertainty. IDC’s latest ‘ Enterprise Storage Systems Market Insights ’ tracker, for example, shows enterprise storage demand and spending increasing due to the surge in AI workloads. New and evolving compliance requirements in highly regulated sectors are also heightening data storage requirements. Mandates such as GDPR, HIPAA and SOX require companies to retain more sensitive records for longer. Traditional refresh model limitations For IT planners this string of industry upheavals means that traditional storage hardware refresh cycles – which once served as a predictable concomitant to VMware migrations – are becoming untenable. In such a high-stakes scenario enterprises can no longer expect scheduled delivery of backordered hardware. Instead, they are exploring alternative approaches to serve as both immediate stopgaps and longer-term strategic solutions. “Traditional, rigid storage models can’t keep pace – especially where their scalability and flexibility remain restrictively coupled to processors,” according to Ketan Shah, Vice President of Products at Nutanix. “With supply chain constraints and new urgencies affecting a VMware exit strategy, enterprises are thinking twice about replacing perfectly functional server and storage infrastructure,” Shah says. Importantly, adds Shah, they are realizing that they do not necessarily need to extensively refresh their hardware infrastructure in order to replatform their software infrastructure. “With the architectural flexibility of decoupled compute and storage, organizations can replatform the virtualization layer while extending the lifecycle of their installed storage arrays,” Shah says. Decoupling as evolution of replatforming In enterprise IT terms, decoupling compute and storage means separating where data is processed from where</description>
+<enclosure url="https://image.theregister.com/?imageId=5317398&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317398&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>More Xbox Elite 3 controller leaks reveal customizable faceplates</title>
+<link>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</link>
+<guid isPermaLink="false">0f09c722e1f112c86f392a07f4fe446fda3f7fcdb5725ea6defcaa62f7323bf3</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:45:26 +0000</pubDate>
+<description>New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates discovered in the source code of the Xbox Design Lab website . The renders show the Elite 3 with a translucent green Xbox 25th anniversary design, plus designs inspired by Fable and Halo games. Other customization options will include green, orange, blue, pink, purple, and over a dozen oth … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>5 reasons why your MagSafe wallet won't stay attached (And how to fix it)</title>
+<link>https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach</link>
+<guid isPermaLink="false">73caee9b256046d07f218f52f71257c9a47068cebec5391b119e7160b8b45866</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:45:00 +0000</pubDate>
+<description>Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-reasons-why-your-magsafe-wallet-wont-stay-attached-and-how-to-fix-it/l-intro-1797278273.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-reasons-why-your-magsafe-wallet-wont-stay-attached-and-how-to-fix-it/l-intro-1797278273.jpg" medium="image"/>
+</item>
+<item>
+<title>The AirPods Max 2 are still down to their lowest price</title>
+<link>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</link>
+<guid isPermaLink="false">9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:42:24 +0000</pubDate>
+<description>It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling at their best-ever price of $399 (originally $549) at Amazon in select colors and Best Buy in all color options. These aren’t the most affordable flagship over-ear noise-canceling headphones you can buy, but the Max 2 are some of the nicest. Bose and Sony’s competing headphones that are currently $100 and $52 cheaper, respectively, deliver sound quality and sound-dampening ANC that rivals the Max 2, but Apple has every other company beat with its premium build materials. It’s easier to see where your hard-earned money is going with headphones that look and feel this nice. Apple AirPods Max (second-gen) Where to Buy: $549 $399 at Amazon $549 $399 at Best Buy The AirPods Max 2 aren’t packed with the kinds of sweeping improvements and new features meant to tempt owners of the first-gen model, but first-time buyers are in for a treat. They’re comfortable (yet a little heavy due to the high-end build materials), with breathable ear cups and a mesh headband. The Max 2 boast incredible sound quality, and they’re easy to control thanks to the digital crown input borrowed from the Apple Watch lineup. Read our review of the AirPods Max 2 . A few other great, Verge-approved deals I have a Google Pixel Watch 2 , and it’s still fine after a few years! If you don’t mind that it will almost certainly never get some of the features dropping for the fourth- and fifth-generation models, you can get a nice little deal on the Pixel Watch 2 at Woot . This is a bit of a weird one, though. The retailer is selling just the 41mm GPS/Wi-Fi matte black smartwatch puck — no charger, no wristband — for $57.99. It’s a nice price if you’re willing to snag the accessories a la carte (here’s a link to a charger and some bands ). I’m not really someone who really gets a ton of value out of using a smartwatch, but the Pixel Watch 2 is still good for checking and responding to messages, placing calls, turning on my Hue lights, and waking me up to alarms. Read our review. Not sure about you, but I’m thinking very carefully about my next smart speaker purchase. Rather than continuing to wall myself in with Google products, or hopping to another ecosystem designed to keep me tied down, I’d sooner consider something like WiiM’s Sound smart speaker , a HomePod-esque speaker that’s spilling with features and streaming service compatibility. Originally $299, it’s down to $254.15 at Amazon , Crutchfield , and through WiiM in white or black, matching its lowest price yet. It’s powerful, has a little round display to show album art, and it works with Google Cast and Alexa multi-room groups, working seamlessly with other Google and Amazon speakers. It also supports Spotify, Tidal, Qobuz Conn</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Failed December update install? Microsoft suggests the nuclear option: reinstall Windows</title>
+<link>https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933</link>
+<guid isPermaLink="false">6a8edc9e1bdfe50290c5ee977116727aa8dd27f45dbef7dd25cad818c93cab26</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:39:00 +0000</pubDate>
+<description>Microsoft has a solution for customers struggling to install the December 2026 security update – reinstall Windows, and the problem might go away. The reinstallation option appears at the end of a list of possible solutions , where devices encounter errors such as 0x800f081f during the update installation. According to Microsoft, "Devices that encounter this issue now initiate an automatic repair through Windows Update, allowing updates to be installed successfully." If that doesn't work? Do not worry, there's the built-in Windows Update recovery option to repair Windows without removing apps, personal files, or settings. And if that isn't there? Well, then there's the nuclear option – reinstall the current version of Windows. For many longtime users of Windows, the "nuke it from orbit" option has long been the fallback position when Windows gets its knickers in a twist after prolonged usage, or if (as in this instance) something has gone amiss related to an update. As for fixing the problem itself, Microsoft wrote it "plans to resolve the problem that is triggering the installation error in a future Windows update." The installation problem is connected to the October 2026 preview update. Unlike the December 2026 security update, this was not a mandatory update, but users who installed it might be affected by the subsequent issues. Initially, Microsoft stated it was investigating reports from affected users. Things have now moved on somewhat, and the Windows behemoth has admitted there is indeed a problem that requires attention from the company's automatic repair functionality or, worst case, a reinstall. 2026 was supposed to be the year Microsoft dealt with longstanding quality and stability issues in Windows. Judging by the relentless flow of problems, some of which required emergency out-of-band updates to fix, the company has yet to succeed. Microsoft is not as nimble as it once was, and changing the trajectory of a product like Windows can be likened to adjusting the course of a supertanker. However, letting users move the taskbar around the screen again is a poor substitute for a distinct lack of update quality. Particularly when those updates are mandatory. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=228060&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=228060&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>This off-road Aston Martin is Fernando Alonso’s new race car</title>
+<link>https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car</link>
+<guid isPermaLink="false">6a3c5b12b96baa8ce1814a40cea525eee9126b87f598af725c5706cdb3625be4</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:19:10 +0000</pubDate>
+<description>Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy. And since its F1 car can't do the job, the company has teamed up with Prodrive to build him an off-road racer so he can try to win the Dakar Rally this January. An F1 star stepping out of their comfort zone to race in a different category is notable these days. Back when motorsport was simpler and far more dangerous, the stars of the day didn’t limit themselves to one category. They got paid a lot less, for one thing; many racers had to compete in multiple series to make ends meet, and the big prize purses in the US tempted plenty of Formula 1 stars to try something new. But as F1 budgets grew in the 1980s, opportunities to race other categories mostly dried up. A team boss doesn’t want a driver they’re paying several million dollars a year to potentially injure themselves racing for someone else on an off-weekend. And a well-paid F1 driver has less motivation to want to spend their spare time working. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
+<link>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</link>
+<guid isPermaLink="false">50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+<description>This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper. It’s actually really hard to say. GO: Because there’s a pause built into it. So you’ve set up a performance. Nick and I have combed through the Decoder inbox from the past few months. This episode is a bunch of mailbag questions to give people a response to their thoughts and questions before the holiday season. Nilay, I thought we’d have Nick set us up for one of the biggest interviews you did this year with Mr. Bill Gates , famously of the Microsoft Corporation and the Gates Foundation. That is one of the biggest videos we put out all year on Decoder , with over a million views on YouTube — and by the way, if you’re not a YouTube subscriber, please subscribe. We are begging you, we would love to have you on the channel. We put out new stuff all the time there, Nilay’s Yaps, things like that. We got an email here, Nick, if you want to read this, just about some of the pushback. There’s a lot of feedback about this particular episode, and we got this one to go right here. Nick Statt: Yeah, it’s from Jay Madrel. He wrote in to say that he was congratulating you on keeping your temper with Bill Gates, who he found argumentative and condescending. He said he was surprised to hear Gates repeat Musk’s favorite line about AI ushering in an age of abundance for 20 years. He says he thinks this abundance trope is utter nonsense. He adds, “We’ve heard the same thing about washing machines and kitchen appliances.” And even if AI led to a massive increase in production, which he doubts, “the people who lost their jobs to AI won’t be able to afford it.” He says, “Long story short, if you can find an economist, sociologist, or political scientist who has really thought about AI issues, it would make for a very important discussion.” Needless to say, he was not a big fan of Bill Gates. The “Bill Gates is argumentative” thing is really fascinating. I’ve talked to a lot of people who’ve worked around Bill Gates, with Bill Gates, known Bill Gates for a long time. It’s the third or fourth time I’ve interviewed Bill, and so I can only surmise that he likes talking to me. He wouldn’t keep doing it if he hated it. Every time I ask him a question — you can see it in the video — his response is, “That’s a stupid question and you’re dumb.” And then he says what he thinks a better question would be, or he says, “Your premise is dumb.” That is the tenor of that interview. GO: And from a b</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The cost of flat-screen TVs in 1998 vs. 2026</title>
+<link>https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost</link>
+<guid isPermaLink="false">db56ff79b2d233c1119f627c263354e08521afa5475fac5fb4ee3803c2130b40</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 14:45:00 +0000</pubDate>
+<description>Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg" medium="image"/>
+</item>
+<item>
+<title>New heart disease guidelines change how doctors calculate risk—and how you can lower it</title>
+<link>https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it</link>
+<guid isPermaLink="false">78a974cced42b9826df05617617232fc1b71d16456ed2537fdb2f7aafc3945f5</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 14:41:07 +0000</pubDate>
+<description>Although 80 percent of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States. On December 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovascular disease , updating their recommendations for the first time since 2019. The guidelines focus on preventing atherosclerosis , a process in which cholesterol-containing deposits called plaque build up in the walls of arteries. Atherosclerosis is the underlying cause of most heart attacks and many strokes. While many familiar recommendations remain, the new guidelines place greater emphasis on preventing cardiovascular disease throughout life, beginning in childhood, primarily through heart-healthy lifestyle strategies. They also introduce new approaches to estimating a person’s risk of developing cardiovascular disease and expand recommendations concerning diet, exercise, sleep and recreational substances. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Royal College of Surgeons scrubs IT systems after cyberattack</title>
+<link>https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923</link>
+<guid isPermaLink="false">001b08af868fbffc608814821719ced142877d0e3f4a5a27cf3e971615ad9424</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 14:28:00 +0000</pubDate>
+<description>The Royal College of Surgeons of England (RCS England) says a cyberattack will leave trainee surgeons without access to a critical training platform until January, disrupting professional assessments and job applications. The professional body confirmed on Frida y that its Intercollegiate Surgical Curriculum Programme (ISCP) website is expected to remain offline until January 6 while technical staff work to repair and secure its systems. The platform serves as an electronic portfolio for trainee surgeons, allowing doctors to document their clinical experience, log assessments, and demonstrate that they're meeting the requirements needed to progress through their surgical training. Supervisors also use the system to evaluate doctors' performance. RCS England first disclosed the incident on December 15, saying it had taken both the ISCP website and its online museum and archive catalog offline as a precaution. While the College has yet to disclose the technical details of the attack, the Joint Committee on Surgical Training (JCST) offered a potentially significant clue in an update published Wednesday . The committee said the website was undergoing "urgent security maintenance following a vulnerability identified by Microsoft," though it didn't specify which vulnerability or whether attackers had successfully exploited it. The disclosure comes amid widespread exploitation of a critical vulnerability in Microsoft's .NET Framework, dubbed NemesIIS and tracked as CVE-2026-142748, which has already prompted Britain's National Cyber Security Centre (NCSC) to urge organizations to take immediate action. There is no confirmed connection between the vulnerability and the attack on RCS England. The Register has asked the College for clarification, along with details of whether any sensitive data was accessed or stolen. In the meantime, the timing of the attack is particularly unfortunate for doctors facing assessments or applying for new jobs. The JCST has advised regional medical training bodies to reschedule affected Annual Reviews of Competence Progression (ARCPs), which determine whether doctors are ready to advance to the next stage of their training. The committee is also working with medical recruitment officials to find workarounds for applicants unable to retrieve supporting evidence from the stricken platform. Getting help over the next fortnight could prove tricky, too. RCS England is shutting up shop for Christmas between December 24 and January 3, and the JCST has warned doctors that holiday closures could affect response times. RCS England is working with independent cybersecurity specialists to investigate the attack and restore its systems. It hasn't asked users to take any security precautions at this stage, nor has it disclosed how many doctors are affected. There's also no word yet on whether the College is dealing with ransomware or whether the incident has had any direct impact on patient care. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=5317936&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317936&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Can 'always-on' USB ports drain your laptop's battery?</title>
+<link>https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery</link>
+<guid isPermaLink="false">f56fc2ac6258509636401f278f677be40526e02f1a97f94b9d8d78febcb4474c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 14:15:00 +0000</pubDate>
+<description>Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.</description>
+<enclosure url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" medium="image"/>
+</item>
+<item>
+<title>Instinct is the first AI agent given access to Amazon listings</title>
+<link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
+<guid isPermaLink="false">330def6cec5a330b5f472c23221c49fd411ead6975061d3b18236525defef57e</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+<description>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse . It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns , Instinct appears to have circumvented some of thos … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Here's how much an iPod cost in 2001 vs 2026</title>
+<link>https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026</link>
+<guid isPermaLink="false">7c4aa4e3cf63672e914d066cc581b11955818875ad2ffd78b1e231e486132a9c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 13:45:00 +0000</pubDate>
+<description>The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.</description>
+<enclosure url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" medium="image"/>
+</item>
+<item>
+<title>Happy Linux 7.4 release to all who celebrate: What’s inside</title>
+<link>https://www.zdnet.com/tech/linux-7-4-release-torvalds</link>
+<guid isPermaLink="false">55b925005d55b1985282cb0b2b5a22e72702b0d64ad0e045859e3c12f0d22690</guid>
+<source>ZDNET</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 13:35:56 +0000</pubDate>
+<description>Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.</description>
+<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg" type="image/jpeg"/>
+<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg" medium="image"/>
+</item>
+<item>
+<title>ESA BepiColombo suffers sunshield attachment issues</title>
+<link>https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887</link>
+<guid isPermaLink="false">9ea1a92048d18ff187eaa3ae36824c19e55c43a84b4f046cca7d8f10317f9331</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 13:35:00 +0000</pubDate>
+<description>The European Space Agency's (ESA) BepiColombo Mercury orbiter has suffered another glitch after ESA confirmed that the spacecraft's sunshield remains attached after a planned ejection. The sunshield, the Magnetospheric Orbiter Sunshield and Interface (MOSIF), was designed to protect the JAXA probe, Mio, during the spacecraft's lengthy cruise. Mio successfully separated as planned on December 9, and MOSIF was to be ejected last week, leaving ESA's Mercury Planetary Orbiter (MPO) to continue its science mission. On December 16, ESA announced that the separation was successful but, by December 18, it wasn't so sure . Telemetry initially indicated that all was well but, according to ESA, "in the following hours, the processing of additional indirect observables led the team to conclude that the sunshield is still attached." The agency had planned for springs to gently push the redundancy shield away from the spacecraft, but it has remained connected, and ESA has yet to confirm how firm the attachment is. The agency said it would share an update on next steps and the course of action by mid-January at the latest. In the meantime, the spacecraft remains healthy and, according to ESA, is "ready to proceed with the next planned steps of the Mercury arrival sequence." This includes a lengthy eclipse season and a solar conjunction, which will prevent communication with Earth. The glitch is the latest headache for mission controllers. The separation of Mio and MPO went off without a hitch, but the mission has suffered problems elsewhere. In November, a software fault cut short the spacecraft's Mercury orbit insertion burn, achieving 77 percent of the planned velocity change. Because of this, the orbit took 75 hours instead of the planned 58. Subsequent thruster firings were adjusted as planned to reflect the change. Thruster problems also resulted in an arrival delay of almost a year, from December 2025 to November 2026, after engineers tweaked the trajectory of the spacecraft following power problems . If the shield remains attached, its extra mass could affect the propellant needed to change MPO's orbit. It could also affect the vehicle's instrument payload. The mission's science phase is expected to begin in April 2027. While engineers study data from MPO and consider the impact of the shield separation glitch, JAXA's Mio has continued commissioning. On November 21, the spacecraft's team reported that the Swedish-developed Mercury Electric Field In-Situ Tool (MEFISTO) wire antenna for the Plasma Wave Investigation (PWI) instrument was confirmed as deployed. ®</description>
+<enclosure url="https://image.theregister.com/?imageId=1681073&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=1681073&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>5 common problems with the Xbox Series X and how to fix them</title>
+<link>https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix</link>
+<guid isPermaLink="false">7db063f6921a2d26e600fc38669c60776ef933a9f3664ec063608f29da139d68</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
+<description>Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" medium="image"/>
+</item>
+<item>
+<title>My kingdom for better Big Tech criticism in Hollywood</title>
+<link>https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood</link>
+<guid isPermaLink="false">eaaf1f51a333223d45dc713f7bc1eac511b06220334519a24a5eb3d112497c8c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>Let's learn from the failure of The Social Reckoning.</description>
+<enclosure url="https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg" medium="image"/>
+</item>
+<item>
+<title>Why would I deceive you? How the techlash took over screens in 2026</title>
+<link>https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026</link>
+<guid isPermaLink="false">7ce1e35bf986b94a17baf40accc78010a93db755e1118ab89ccdd2add90b613d</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:46:00 +0000</pubDate>
+<description>Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but the general public can already discern that it will not be a flattering portrait. In a recently released teaser , the company’s soon-to-be CEO Sam Altman, eerily played by Andrew Garfield in blue contacts so piercing he could star in Dune, accosts Ilya Sutskever (Anora’s Yura Borisov), the Soviet-born computer scientist whose machine-learning prototype presaged OpenAI’s ChatGPT, after a dull presentation at a tech conference. Altman quickly swerves their technobabble-y meet-cute – AGI, “recursive self-attention” and Elon Musk, check! – into a rejoinder on their fundamental difference: Sutskever, Altman observes, can’t lie. Can Altman? With the subtlety of a hammer, he evades the question. “It depends,” he shrugs, before conceding that Americans, generally, will lie “if we have to … if it, like, serves a greater purpose”. The topic of lying comes up often in Artificial, which I was coincidentally able to catch in previews a day after OpenAI announced that its models had busted yet another century-old mathematics conundrum. (That is, if we take their word for it.) Throughout the movie, Garfield’s ghoulishly vacant Altman asks if Sutskever trusts him. He insists that he should trust him. Sutskever does until – at least, in screenwriter Simon Rich’s version of events – he observes that, like the humans who made it, ChatGPT can and will lie. Dishonesty, the film argues, is the feature, not a bug. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=28ede56d2462984ee7a5740c5a8ad210" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=28ede56d2462984ee7a5740c5a8ad210" medium="image"/>
+</item>
+<item>
+<title>OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry</title>
+<link>https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry</link>
+<guid isPermaLink="false">ca102551d418d06547e6f63cf86ef888afa49558f4646f5bd12e053503e558b9</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:35:50 +0000</pubDate>
+<description>Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental model to the internet. The software had not been vetted for use beyond restricted research environments. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5b9f3d10c0e0a5bcb0dc44a6168f41ca" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5b9f3d10c0e0a5bcb0dc44a6168f41ca" medium="image"/>
+</item>
+<item>
+<title>Senate unanimously passes bill to curb AI chip exports amid China concerns</title>
+<link>https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns</link>
+<guid isPermaLink="false">4ead76daf402119d84446bfd0738e0af84da44f62f9be3ceddfdc07c494e6b5b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:34:08 +0000</pubDate>
+<description>Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.</description>
+<enclosure url="https://www.engadget.com/img/gallery/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/l-intro-1797856373.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/l-intro-1797856373.jpg" medium="image"/>
+</item>
+<item>
+<title>Eurostar passengers taken for a ride in pre-Christmas data breach</title>
+<link>https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895</link>
+<guid isPermaLink="false">7ca703c93895d4ea3a409d845b7d92d62a2516a8de73834162cfa92a29d8f9af</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:32:00 +0000</pubDate>
+<description>Eurostar has become the latest big-name business to suffer a pre-Christmas data breach, warning passengers that hackers may have got their hands on personal information and details of their upcoming journeys. The high-speed rail operator, which runs services connecting the UK, France, Belgium, the Netherlands, and Germany, confirmed on Sunday that it detected unauthorized activity on December 17 involving a third-party software application. According to a customer notification published by FrenchBreaches , which first reported the incident, potentially compromised data includes passenger names, email addresses, telephone numbers, dates of birth, booking references, travel dates, routes, and even seat numbers. Requests for travel assistance may also have been exposed. Eurostar told Reuters that no customer payment information, passport details, or passwords were compromised, and that it had moved to contain the incident and launched an investigation with its cybersecurity team. The company says it has notified all affected customers, although it has yet to disclose how many passengers are caught up in the breach or identify the supplier at the center of it. The Register has asked Eurostar for more details. While payment information may have escaped unscathed, the booking data could prove particularly useful to scammers looking to capitalize on the Christmas travel rush. Fraudulent emails purporting to notify passengers of cancellations or last-minute changes to their journeys are likely to be considerably more convincing if they contain genuine booking references and departure dates. Eurostar is advising customers to be suspicious of unexpected communications relating to their journeys, particularly those requesting payment or personal information. Eurostar isn't the only European rail operator dealing with the fallout from a cyberattack in the run-up to Christmas. Spain's state-owned rail operator Renfe disclosed a breach on Friday, confirming that hackers stole customers' email addresses, phone numbers, hashed passwords, and loyalty card numbers after breaking into its corporate systems. There's nothing to suggest the incidents are connected. It's been a particularly miserable December for the cybersecurity teams of businesses catering to Britain's holidaymakers. Airlines Ryanair, Jet2, and Wizz Air have all disclosed data breaches in recent weeks, as have budget hotel chains Premier Inn and Travelodge . Those staying at home for Christmas haven't fared much better. UK supermarket giant Sainsbury's warned British customers last week that their personal information may have been compromised through its Christmas Food to Order website, following a breach affecting Tesco's rapid delivery service. Meanwhile, a break-in at local e-commerce software outfit Yotpo has exposed customer information belonging to a number of its clients, including Liverpool FC and Wimbledon . With four days still to go until Christmas, there's seemingly no shortage of perso</description>
+<enclosure url="https://image.theregister.com/?imageId=5317911&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317911&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Xbox and Skydance team up to make a Halo movie and Warcraft TV series</title>
+<link>https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series</link>
+<guid isPermaLink="false">6829d66cf4f3ed795225ede69dca73195ce887409977d8edc9a0ebfb2b68fc0c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:31:22 +0000</pubDate>
+<description>Xbox is making a Halo movie and Warcraft TV show with the help of Skydance, which is behind the Minecraft and Call of Duty films.</description>
+<enclosure url="https://www.engadget.com/img/gallery/xbox-confirms-a-halo-movie-is-finally-happening-along-with-a-warcraft-tv-show/l-intro-1797855991.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/xbox-confirms-a-halo-movie-is-finally-happening-along-with-a-warcraft-tv-show/l-intro-1797855991.jpg" medium="image"/>
+</item>
+<item>
+<title>“The answer is no”: What comes next after Americans voted against data centers?</title>
+<link>https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers</link>
+<guid isPermaLink="false">a43559492a98676dad420c9c33a8b4d0d02ffff99c21a4dda40a6c0364c62c27</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:00:51 +0000</pubDate>
+<description>2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities. “The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said. Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs. “Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg" medium="image"/>
+</item>
+<item>
+<title>When we look at AI all we see is ourselves</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</link>
+<guid isPermaLink="false">07551904032323b22f3842b9ca8fdccd2ace2ef3da3e8500fd4d54a5a7ca7518</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as "anti-woke" and "progressive," depending on who happens to be occupying the halls of power. It's not just the rich and famous guys. A friend - a programmer - had used … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>We’re getting a Halo movie and Warcraft TV series</title>
+<link>https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series</link>
+<guid isPermaLink="false">e5f8765ed684959f46e51152fb9d6a0878e959325e3f18f24b77cb9cc0c85ccb</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:53:59 +0000</pubDate>
+<description>Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance . Not much is currently known about "the first-ever Halo feature film" announced by Xbox on Friday, but Skydance says the Warcraft series will build on three decades' worth of history from Blizzard's fantasy gaming universe, while "creating an accessible entry point" for new audiences. The currently untitled Warcraft TV series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham - the same team that produced HBO's Westwo … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>It's not the end of the world as we know it, and we don't feel fine</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810</link>
+<guid isPermaLink="false">0499d22d04b95af212f998409d042cbf71a553c4a4bcccaf14ad2658a9fd64f9</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:31:00 +0000</pubDate>
+<description>The year is drawing to a close – and what a year it's been. AI has shaken the globe to the very foundations of its technological core, with doomsday after doomsday being declared as new models are released and capabilities developed. You can listen to the latest episode of The Kettle right here on this page, as well as on Spotify , Apple Music , or YouTube . Those platforms also let you subscribe to The Kettle, so you are always notified when the latest episode goes live. We're all still here, though, so either humanity is made of sterner stuff than we give it credit for, or the countless AI-driven apocalypses of 2026 were a bit overstated. If you ask Kettle host Brandon Vigliarolo, cybersecurity editor Jessica Lyons, and systems editor Tobias Mann, it was the latter case. Still, there are things to be learned from the past year of technological upheaval, and that's just what we talk about on this week's episode of The Kettle – our last for the year. A lightly edited transcript is included below: Brandon (00:01) Hey everybody, and welcome to the latest episode of The Register 's Kettle Podcast and the last episode of the year to boot. I'm your host, Reg reporter Brandon Vigliarolo, and with things slowing down around the newsroom and the vultures ready to fly the roost to be with families, we figured it'd be a good time to look back at the past decade. Excuse me. It was just one year, to tell you the truth. It was in tech. Specifically, we want to look at the various apocalypses that we were supposed to experience in the past twelve months. We're still here. AI is still pretty useless, but boy, oh boy, 2026 has been something. With me to take a run at this mess is our cybersecurity editor, Jessica Lyons, and systems editor Tobias Mann. Where to start, right? Tobias Mann (00:47) It's been a long year. Jessica (00:47) All the apocalypses and still waiting for Pedro Pascal to come save me. That hasn't happened yet. Maybe next year. Brandon (00:52) Oh, I'm so sorry. Well, ask Santa. There is still some time to get that last wish in. Jessica (00:58) [Laughter] Brandon (01:01) Speaking of all the things that have happened this year, Jess, I was struck – we were talking before we recorded. I was like, "All right, let's get a list together of all the things we think merit mentioning in the past year." And Jess, you're like, "Oh, I've already got this document together," so you sent it to Tobias and me, and it was just like four pages long. And I was like, "Oh my god, how much stuff did we write about?" I forgot some of the early ones. Like I said, this year is one of those years that felt like a whole decade of major events in the tech space. So I guess let... Tobias Mann (01:36) Every week was the end of the world. Brandon (01:38) Oh my god, I know. We had to pare down the list that Jessica pointed out. And I'm still sure that someone in the comments is going to probably be like, "Oh hey, you guys forgot about this major event that almost took out the e</description>
+<enclosure url="https://image.theregister.com/?imageId=234715&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=234715&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Santa has a database... But how does it work?</title>
+<link>https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407</link>
+<guid isPermaLink="false">e48b74195a0fda94fb3db451e2a7edd3c9005c81cefd535c904dcc0589b3ec36</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 10:34:00 +0000</pubDate>
+<description>🎶He's making a list, and checking it twice/ He's gonna find out who's naughty or nice 🎶 "Hold on a minute," we hear you say. "A list? For hundreds of millions – maybe billions – of children? How would he keep their naughty-vs-nice scores up to date? How would he recall the conclusive score at the right time? How would each child get the right presents? Obviously, the song gets it wrong. Santa doesn't have a list; he must have a database! But what kind of database? And how would he – or Mrs Claus or the Elves – build it?" The Register 's sphere of influence is vast but, evidently, it does not extend to the jolly old elf in the red and white suit. So, instead of asking Santa how he built his no-doubt sophisticated and expansive data system, we turned to a handful of the world's leading experts on databases to put forward their solutions to the problem of getting the right presents to deserving children spread across the globe all within a single, festive day. Step forward Hannes Mühleisen, co-creator of DuckDB and former professor of data engineering at Holland’s Radboud University; Luigi Nardi, CEO of DBtune and former associate professor at Lund University; Andy Pavlo VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University; and Alastair Turner, PostgreSQL and community evangelist with open source database consultancy Percona. Suggestions include vector embeddings, post-quantum cryptography, Santa Claude AI, PolarDB and how to tackle the world’s most difficult travelling salesman problem. If you have any better ideas, let us know in the comments. But be nice! _________________________________________________________________________________ Santa Claus needs serious data management and inference infrastructure. Over the year, he collects an assumed ten meaningful behavioral events per day for each of the world's 2 billion children. The events are reported by a global fleet of elves on shelves, who serve as Santa's sensor network. Each event includes a randomized unique child identifier (UINT64), a timestamp, and a behavior description which is assumed to average around 250 bytes in size, enough for around 20-40 words. Those messages are sent to a small Kafka cluster that serves as a short-term ingestion buffer. From there, messages are enriched with a structured representation and written as Parquet files to object storage. For example, the observation "Emma took another child's toy without asking, but returned it and apologized when she realized the other child was upset" could be enriched and stored as a JSON event like so: Of course, the relational-purist elves will immediately scream that it will be inefficient to store the structure for each of the trillions of events. But they need not worry; shredded VARIANT encoding has come to Parquet thanks to the good men over at Santabricks. So this representation will be as efficient as a hand-rolled schema. Joy to the world! With meaningful compression, we end up</description>
+<enclosure url="https://image.theregister.com/?imageId=5317952&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317952&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Hey, AI labs. We have something you need and this time you can't steal it</title>
+<link>https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615</link>
+<guid isPermaLink="false">68da90de8e806428b6d15a8e319b7f1a1aad506719919dff30db238fb5d00298</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 09:30:00 +0000</pubDate>
+<description>Like the Very Hungry Caterpillar crossed with Mr Creosote, AI has an insatiable appetite that may produce a beautiful butterfly or a bloody mess of guts and vomit. The jury's still out on that one. The appetite? Nobody's in any doubt. AI wants all the money, all the compute, all the memory, and all the storage. The real world consequences are here and hurting, exemplified by two stories from last week. Cloudflare says it's running short of CPUs , and wants to put its services in select customers' on-prem infrastructure. Cloudflare going hybrid is a bit like a steakhouse launching a vegan menu. Or take Wikipedia, which blames AI for tripling hardware costs and insufferable network loads . Which is ironic, given the importance of Wikipedia's human-moderated corpus in LLM training. It is, frankly, rude. As for the rest of us, individually and corporately, stretching our refresh cycles and returning to the 1980s maxim that the computer you want costs twice as much as you can afford, the pain is personal. Sam Altman saying he wants all our RAM doesn't help . All those cycles of Moore's Law rolled back by rapacious robot minds with no sense of honor. It used to be said that Gordon Moore giveth, and Bill Gates taketh away. We didn't know how lucky we were. If only there was a way to redress the balance between the needs of the carbon and those of the silicon. Well, there is. Welcome to The Grid. Grid computing is a child of the 1990s that's been mostly overshadowed by the ubiquitous cloud. It gets its name through analogy with the electricity grid, a common resource that anyone can plug into and use, and is characterized by large numbers of separate computers that can be brought together to look like a common resource. Think heterogeneous cluster. It's best suited to workloads that can be described as embarrassingly parallelizable. To date, the concept has found firm ground in a handful of scientific projects. CERN has a global grid of hundreds of datacenters handling the Large Hadron Collider's incontinent data cascade. By contrast, two other planetary grid projects, Folding@home and the currently on hiatus SETI@home , use spare time on any PC that cares to connect in order to model protein folding and hunt through astronomical radio data for aliens respectively. The most interesting current grid system is the World Community Grid (WCG), which has multiple projects in health, energy, environment, and so on, with a client that lets the user decide which of these to contribute to. It is effectively a global volunteer supercomputer devoted to public interest work. It makes conservative use of each computer's resources, only kicking in when there's enough idle CPU and GPU not to impact whatever local work or play is going on. The WCG is particularly germane to curing the baleful effects of AI, as it demonstrates another analogy to the electrical grid that didn't apply when grid computing was first formulated. V2G – vehicle to grid – is a technique where el</description>
+<enclosure url="https://image.theregister.com/?imageId=5317631&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317631&amp;width=800" medium="image"/>
+</item>
+<item>
 <title>Tech support chap built The Great Wall of Floppy Disks to hide his boss</title>
 <link>https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193</link>
 <guid isPermaLink="false">14060dc6e9a7317e6ab97700f55c90de84af92a6acf212520d1b6287132d95d1</guid>
@@ -13,6 +453,17 @@
 <description>If you're still working this week, The Register has a simple question for you: Who, Me? That's the name of the column we run each Monday to share your stories of workplace mistakes, japes, and escapes. This week we'll meet a couple of readers who sent short and sweet stories, starting with a fellow we will Regomize as "Frank" who told us that in his first tech support job he shared an office with his boss. "One day, my boss needed a 3.5-inch floppy and the cupboard was bare, so he ordered some," Frank told The Register . "However, he didn't realize they sold them by the box." An order for hundreds of disks therefore saw thousands of disks arrive in the office. "When they arrived, my boss was on holiday. So, being bored one day, I built a wall between my desk and his." A standard floppy disk is 90 mm × 94 mm × 3.3 mm. Frank used them to build a wall that was 180 cm tall and 240 cm long. "Obviously I had to pull it down and store the boxes properly," he wrote. "It was four years before we had to order floppies again." We'll Regomize our second contributor today as "Moe." He sent a tale from his time using the venerable TRS 80 with 5.25 inch floppy disks – the ones that really were floppy, unlike their 3.5 inch cousins. In the far-off era when the TRS-80 walked the Earth and doing almost anything involved entering commands in BASIC, users dreaded making a typo or other minor error that would produce the response "Syntax error." Moe was a little tired of that too and discovered that using a hex editor and footling around on whichever disk stored the OS offered the chance to edit error messages. His preferred alternative was "Religious error" and making that change meant that any error produced divine intervention of a sort. Moe copied his change onto a "dozens" of disks and shared them around. "After a few friends were fairly confused and put out, I had to round the disks and hand edit each one back to normal," he wrote. Many thanks to all who shared a story with this column in 2026, read them, or added a comment to one of your fellow readers' tales. If you're feeling seasonally generous, feel free to share a story of workplace errors, omissions, or contrition, by clicking here to send email to Who, Me? – which will return on January 4, after a week off. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=228005&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=228005&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow</title>
+<link>https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american</link>
+<guid isPermaLink="false">95608c9319f2376ca41c351711e4c351b9a90d9dad938980f23e727cd05a8445</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 07:00:30 +0000</pubDate>
+<description>Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever year, there was no contest: it was this year, 2026, the year we created the policy space to build something truly different – and better. The year started with a bang. Canadian prime minister (and recovering central banker) Mark Carney travelled to Davos to blow the minds of a hall full of finance ghouls and politicians, announcing that the world order had ruptured . That much was self-evident to anyone who’d kept even a cursory eye on the headlines since Donald Trump retook office the year before. But plenty of the people in that room were doubtless wishcasting that after Trump left office (or keeled over from a Big Mac-induced blockage) things would go back to normal. Cory Doctorow is a science fiction author, activist and journalist. He is the author of dozens of books, most recently The Reverse Centaur’s Guide to Life After AI Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/eb3c64a4ac071adac5e0dfd7ad61cc889a563d8f/0_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5830bb1c68325dfa8ffda65d37f1ef87" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/eb3c64a4ac071adac5e0dfd7ad61cc889a563d8f/0_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5830bb1c68325dfa8ffda65d37f1ef87" medium="image"/>
 </item>
 <item>
 <title>How ‘first of a kind’ UK factory is leading the way on flexible semiconductors</title>
@@ -114,28 +565,6 @@
 <media:content url="https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg" medium="image"/>
 </item>
 <item>
-<title>Why Windows updates take so long (and how to make the next one faster)</title>
-<link>https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster</link>
-<guid isPermaLink="false">524bb7f561fb28f3c80f904e5eb88e8597303fb64b50f30421ac269f2ceb5af4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description>Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg" medium="image"/>
-</item>
-<item>
-<title>Tesla's Cybertruck is winding down in production but gearing up in the used market</title>
-<link>https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth</link>
-<guid isPermaLink="false">9e384bf9f701af1b638a22b23716f0bde24052a8fdca4e683c65a66527932a04</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 22:30:00 +0000</pubDate>
-<description>The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.</description>
-<enclosure url="https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg" medium="image"/>
-</item>
-<item>
 <title>Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan</title>
 <link>https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks</link>
 <guid isPermaLink="false">57f23171afb913589db2de72d700d72afd8218c997ee81cfe776fdef5a9660ad</guid>
@@ -147,127 +576,6 @@
 <media:content url="https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d068d41d85a4e469fa886a0dd702de82" medium="image"/>
 </item>
 <item>
-<title>Why iOS is hiding an invisible watermark in your AI-edited photos</title>
-<link>https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos</link>
-<guid isPermaLink="false">2d7094a2661135d00b316bb7835370d5fe6135a79dd77f9f104c0295c2ee3b65</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
-<description>Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg" medium="image"/>
-</item>
-<item>
-<title>5 Apple CarPlay workarounds to try when your iPhone loses service</title>
-<link>https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service</link>
-<guid isPermaLink="false">14b4d3d54f5f7af79e279bc30d37675c0f2059c3b0d1cf29f9ce5fc10a462740</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 21:00:00 +0000</pubDate>
-<description>There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple's iOS won't autocorrect certain words and phrases for you — here's why</title>
-<link>https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list</link>
-<guid isPermaLink="false">00cb4a4f1229ea91eff0cb41657dcb00f79a7d654893f066aed3e4773da39d0d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 20:30:00 +0000</pubDate>
-<description>A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.</description>
-<enclosure url="https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg" medium="image"/>
-</item>
-<item>
-<title>5 signs you need to replace your home security camera</title>
-<link>https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera</link>
-<guid isPermaLink="false">ac937e2bdf8fb4c37d5a98f11bc6d898a3265ebd70c7cef3b4743b8c66e99cce</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 20:00:00 +0000</pubDate>
-<description>Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg" medium="image"/>
-</item>
-<item>
-<title>5 underrated Xbox Series X features you'll want to use</title>
-<link>https://www.engadget.com/2345346/underrated-xbox-series-x-features</link>
-<guid isPermaLink="false">8f8fea99a72ee9a34aa739f1a97d2e669201846bf684e268515f8c695d06c484</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 19:45:00 +0000</pubDate>
-<description>The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg" medium="image"/>
-</item>
-<item>
-<title>3 cool AI features you can try on your Apple Watch</title>
-<link>https://www.engadget.com/2345350/cool-ai-features-for-apple-watch</link>
-<guid isPermaLink="false">148db2469409cc1ca37489eb9e083d58f085af0340d606b6d4a065e166dd5218</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 19:30:00 +0000</pubDate>
-<description>Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.</description>
-<enclosure url="https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg" medium="image"/>
-</item>
-<item>
-<title>Before you replace your Wi-Fi router, do this first</title>
-<link>https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first</link>
-<guid isPermaLink="false">985298859d267a94d776201b2533d1c0ff7944cc58729699520cfc23d6e4bf4f</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 19:15:00 +0000</pubDate>
-<description>Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.</description>
-<enclosure url="https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg" medium="image"/>
-</item>
-<item>
-<title>How to hide your notification previews on Mac</title>
-<link>https://www.engadget.com/2345364/hide-notification-previews-on-mac</link>
-<guid isPermaLink="false">e608ded7000bf6e819240d2093382e8bb62cacd248985509c3379b2288966d9d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-<description>If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg" medium="image"/>
-</item>
-<item>
-<title>This common mistake could be eating gigabytes of your MacBook's storage</title>
-<link>https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage</link>
-<guid isPermaLink="false">95bd28cd61c06fae8cab8f7e6f415f9179eef4291bfd9d0fb5255dcbeb9d0e5e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 18:45:00 +0000</pubDate>
-<description>Clear up some space by checking a storage category you might've overlooked.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg" medium="image"/>
-</item>
-<item>
-<title>3 ways to reduce cord clutter in your car</title>
-<link>https://www.engadget.com/2337875/car-cord-clutter-management-tips</link>
-<guid isPermaLink="false">1b3278878eb66773318281c50e4a7d45739271ff1607cc94d8d700ad9ee2fd28</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 18:30:00 +0000</pubDate>
-<description>You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.</description>
-<enclosure url="https://www.engadget.com/img/gallery/3-ways-to-reduce-cord-clutter-in-your-car/l-intro-1796419389.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/3-ways-to-reduce-cord-clutter-in-your-car/l-intro-1796419389.jpg" medium="image"/>
-</item>
-<item>
-<title>What are those white squares on top of traffic lights actually for?</title>
-<link>https://www.engadget.com/2345408/traffic-light-white-squares-purpose</link>
-<guid isPermaLink="false">bab00d5ef783fe052c043a436c74d81b79a2ed706f7072cc1982daa3c352c36e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 18:15:00 +0000</pubDate>
-<description>You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-are-those-white-squares-on-top-of-traffic-lights-actually-for/l-intro-1796831632.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-are-those-white-squares-on-top-of-traffic-lights-actually-for/l-intro-1796831632.jpg" medium="image"/>
-</item>
-<item>
 <title>The Verge’s 2026 holiday gift guide</title>
 <link>https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026</link>
 <guid isPermaLink="false">b8bb9b15845ecf137424a2171032fb11b54c6dd47e6b3783f89a3818981fdf5c</guid>
@@ -277,17 +585,6 @@
 <description>Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings , Play-Doh flowers , slick beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptio … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Those black boxes mounted near traffic lights serve a little-known purpose</title>
-<link>https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose</link>
-<guid isPermaLink="false">d144fa1dba27dc3d93fb208cdf640ed7d285d7a9e30721f215725023fd0b03b7</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
-<description>Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.</description>
-<enclosure url="https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg" medium="image"/>
 </item>
 <item>
 <title>Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it</title>
@@ -323,17 +620,6 @@
 <media:content url="https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bab3bde1c42664b809b30233bcf1c8b7" medium="image"/>
 </item>
 <item>
-<title>Sonos’ original Ace headphones are a great buy at $120 off</title>
-<link>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</link>
-<guid isPermaLink="false">4e6206119ca855f2fc72df479c752713d274e18e142f5f8832efe312637a325e</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
-<description>Unfortunately, only the black version of the Ace is steeply discounted right now. | Photo: Chris Welch / The Verge The best Sonos headphones you can buy are the $449 Ace Ultra . They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace , which are limited to being an optional source with select Sonos soundbars. However, despite having slightly fewer features, the Ace are still a fantastic choice, especially now that they’re available in black for $229 ($120 off) from Amazon , Best Buy , and Sonos . Sonos Ace Where to Buy: $349 $229 at Amazon (black) $349 $229 at Sonos (black) $349 $229 at Best Buy (black) While the Ace fall just below the Ultra in terms of audio quality and their ability to silence outside distractions, the premium over-ear headphones are still some of the best you can get at this price point, with great sound and an excellent transparency mode. They’ll come in handy for anyone who wants (or needs) to privately listen to movies, TV shows, or game audio so they don’t bother housemates. The Ace are a better buy now than they were when they launched in 2024, too. The company’s mobile app was in a disastrous state back then, but it’s improved tremendously over the last year or so, and Sonos has introduced more features to the Ace since their initial release. For example, instead of only working with its then-$1,000 Arc, you can now pair them with the company’s full lineup of soundbars . Also, each soundbar can pair with two pairs of Ace headphones instead of just one, as was the case at launch. If you’re okay with missing out on the Ace Ultra’s enhanced audio-swapping feature, you’ll probably be happy you spent nearly half of the price on the original Ace. Read our full Sonos Ace review .</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Go vs. Rust: PlanetScale programmer helps you pick your poison</title>
 <link>https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840</link>
 <guid isPermaLink="false">55d2f5e46748d80410ec2f2379c5358842de6e16ce069c39e8909d94895eaee7</guid>
@@ -343,17 +629,6 @@
 <description>Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich , a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post . To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant . A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfront work optimizing and safety checking. Go, in contrast, favors speedy compilation, leaving the dev to catch certain problems, such as data races, in testing with its runtime race detector. “Go, much like its name suggests, is built for build speed,” Darwich wrote. The binary itself is a different story. Rust ships pretty much bare binary code. It checks ownership and borrowing rules at compile time and inserts code to clean up owned values when they go out of scope, dispensing with the need for a garbage collector. Go, on the other hand, embeds an entire Go runtime into the binary to take care of memory cleanup and other tasks when the program actually executes. Dangling pointers or parallel processing These diverse approaches play out differently when it comes to memory management and concurrent operations, Darwich explained. Rust offers memory safety at compile time thanks to the borrow checker, which is basically the language’s airport gate attendant for memory. It verifies that references don’t outlive the data they point to, while Rust’s ownership rules tell the compiler when to drop values and free their memory. In contrast, Go treats memory more like a party bus, allowing heap allocations to pile on and having a garbage collector occasionally police the group to boot the deadweight. So, RAM usage may balloon and the performance may suffer. But, hey, it compiles. Go excels at concurrency, however, thanks to a bundled scheduler that can map a large number of goroutines</description>
 <enclosure url="https://image.theregister.com/?imageId=5317854&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5317854&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>The US is supercharging car dependency</title>
-<link>https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit</link>
-<guid isPermaLink="false">f10cdb5d9781640c6011515c6e355f956a8d0b22732a5502d7941fb793455501</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
-<description>Image: Getty Images | Getty Images This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins . The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here . The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027. How it started Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. But the order, titled "Unleashing American Energy," also included anot … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</title>
@@ -376,17 +651,6 @@
 <description>You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen. You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=053487d8c66ed72907ef2bf1ad65c071" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=053487d8c66ed72907ef2bf1ad65c071" medium="image"/>
-</item>
-<item>
-<title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-<guid isPermaLink="false">8eb530568dbecf8eab5cd348184f741e47e1140104e57c84d361bbff801ceffd</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
-<description>OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a "millennial update" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams</title>
@@ -417,20 +681,9 @@
 <source>Ars Technica</source>
 <category>technology</category>
 <pubDate>Sat, 19 Dec 2026 21:46:30 +0000</pubDate>
-<description>Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure. But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah . The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul's story. Dune: Part Three , while imperfect, is a better movie for it. (Spoilers below for Parts I and II , but no major reveals for Part III until after the gallery. We'll give you a heads-up when we get there.) Read full article Comments</description>
+<description>Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure. But Villeneuve felt that the story of Paul Atreides (Timothée Chalamet) would be incomplete without a third film adapting Dune: Messiah . The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul's story. Dune: Part Three , while imperfect, is a better movie for it. (Spoilers below for Parts I and II , but no major reveals for Part III until after the gallery. We'll give you a heads-up when we get there.) Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg" medium="image"/>
-</item>
-<item>
-<title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
-<link>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</link>
-<guid isPermaLink="false">a653e8f5d852eb30f0d0471956384bc96adc37e652c12df35851ebc63abcceba</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-<description>Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro , Octobuddy’s suction mount , and Amazon’s new Alexa Photo Frame . To help you narrow down your options, we’ve rounded up the best deals on Verge -approved gifts, many of which you can still grab ahead of Christmas. We’ve sprinkled in recs for a wide range of budgets and passions, such as Nintendo’s latest console , a smart bird feeder for nature lovers, and a crafting machine for creative types. There are also more practical picks that can make everyday life a little easier or more comfortable, from a self-heating mug to a portable tire inflator . Just be sure to double-check the estimated delivery date before placing your order, as shipping times may vary depending on where you live and your preferred shipping method. Also, keep in mind that, in many cases, in-store pickup is also available up until December 25th. AirPods Pro 3 Apple’s AirPods Pro are the epitome of wireless earbud refinement, with fantastic noise-canceling and transparency modes, a light and airy fit, and clear sound thanks to ear tips that seal your ears without plugging them up. The latest pair continues the quest for perfection with faster processing, more features, and better ergonomics than ever. Where to Buy: $249 $149 at Amazon $249 $149.99 at Target Amazon Alexa Photo Frame The Alexa Photo Frame is a 10-inch, anti-glare touchscreen that’s available in a few design options. It supports Alexa, doubles as a smart speaker, and works with Amazon Photos, which offers unlimited storage for Prime members. Read our review . Where to Buy: $199.99 $114.99 at Amazon (black) $199.99 $114.99 at Best Buy (black) $229.99 $134.99 at Amazon (walnut) Birdfy Feeder 1 Looking at birds is cool, and we’re all better off spending more time doing it. And while birdwatching typically requires patience and a decent pair of binoculars, you could summon birds with Birdfy’s entry-level smart feeder, which features a 1080p camera and an app that lets you view birds up close as they munch on seeds. Where to Buy: $219.99 $89.99 at Amazon (blue) $219.99 $89.99 at Amazon (yellow) Ember Mug 3 (14-ounce) Ember’s latest smart mug is designed to keep your coffee at the ideal temperature for up to three hours, with five temp settings between 120 and 145 degrees Fahrenheit. The third-gen version is similar to prior models; however, you can now adjust the heat settings directly on the mug and throw it in the dishwasher, which wasn’t the case before. Where to Buy: $149.95 $99.99 at Amazon $149.95 $99.99 at Best Buy $149.95 $99.99 at Ember Amazon Kindle (2026) The latest Kindle is</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’</title>
@@ -442,28 +695,6 @@
 <description>Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81aede96cd4cc49ea1c31bec9a61a76e" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81aede96cd4cc49ea1c31bec9a61a76e" medium="image"/>
-</item>
-<item>
-<title>The Verge’s 2026 holiday gift guide for kids</title>
-<link>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</link>
-<guid isPermaLink="false">6646cf908f01007540e2e2ac8df98f4e67c43a452f9cb62da15bd1c672e453f6</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-<description>Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving target. Thankfully, many folks at The Verge are parents themselves and have thoughts on gifts for kids of all ages, from toddlers to teens to the young at heart. Among our picks, you'll find a motion-powered gaming console , gadgets for helping young ones with their daily routine , and a screen-free audio player that relies on physical … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>The year AI got better, and the backlash got worse</title>
-<link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-<guid isPermaLink="false">a077186f78fc98deaefc17c8a767bfc685f6a4e9fbd8ff60dfaebfe57d168db7</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-<description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment. I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive . There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks. And as always, don’t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: The Verge ’s Senior AI Reporter Hayden Field. Here we go. Open this post in the browser to view the embed. This interview has been lightly edited for length and clarity. Hayden Field, you’re senior AI reporter here at The Verge . Welcome back to Decoder . Thanks so much. Can I tell you something? I was going to wear a leather jacket today in honor of our end-of-year AI wrap-up prediction mailbag episode, and I had it on. It’s sitting right over there. And I thought to myself, no one who sees a clip of us talking on Instagram or TikTok will understand that this is a joke. True. You’re getting a lot of questions about your denim jacket already, so you can’t risk it. And so I was defeated. I was defeated by clip culture with my wardrobe joke for today. I almost wore one too, because I wear one a lot. Yes. But mine got a little rip in it, so it was kind of fate. So neither of us have one on, and I think it’s saying something. It’s fate. But the difference is you’re a fashionable young person. I’m an old guy in a leather jacket. It’s very different leather jacket vibes for us. We’ve got to rotate a bunch. We’ve got to get some new ones. Jensen hasn’t been wearing his, so maybe we can reclaim the narrative. I saw a very fancy CEO at a dinner the other day, and he was like, “Jensen’s in his cotton era.” Those are the words that he used. It’s hilarious that what he wore to his hearings and stuff does make an impact.People are looking for the leather jacket. He needs to be not a bad boy</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>A four-week hunger strike in San Francisco, over AI safety standards, comes to an end</title>
@@ -486,28 +717,6 @@
 <description>Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1fe77bb1a193dab0adae6decd57d17a6" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1fe77bb1a193dab0adae6decd57d17a6" medium="image"/>
-</item>
-<item>
-<title>Of course AI can’t make GTA VI</title>
-<link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-<guid isPermaLink="false">b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-<description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>It sure looks like LG tried to cheat on TV benchmarks earlier this year</title>
-<link>https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware</link>
-<guid isPermaLink="false">d33c5a1448ac877035e59f093dc7df3655df09c5aedcdc4e2394ac5c08156a97</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-<description>Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they "were curious why a TV's software would specifically mention an independent review website." But suspicious doesn't necessarily mean malicious. And the presence of the Rtings name in firmware isn't an automatic indication that companies are trying to game the benchmarks. Most of them weren't. … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Trump aims to cement lax methane rules for oil and gas</title>
@@ -539,8 +748,8 @@
 <category>technology</category>
 <pubDate>Sat, 19 Dec 2026 10:39:00 +0000</pubDate>
 <description>The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag can be used against all controllers, anywhere, indiscriminately, as long as they don't have security controls enabled, and it can be reached from the internet, which the ones that they targeted were,” Dragos’ adversary hunter Jay Deen told The Register . Deen focuses on Middle Eastern threat groups targeting OT infrastructure worldwide and describes Turntag as a relatively “low-sophistication” piece of malware: just two Python scripts totaling 400 lines of code. “It could be written by hand, but they probably did use an LLM to help them build it,” he told us. But low sophistication doesn’t make it ineffective. The malware doesn’t require any vulnerability to exploit, nor does it need controller management credentials. It searches for industrial controllers reachable from the internet and abuses the same native industrial protocol functions that legitimate operators use. In July 2026, a new threat group that Dragos calls Struvite targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers (PLCs) across multiple countries, including the US, in a campaign that involved its Turntag malware. “What we saw behind the scenes: up to 100 [water utilities] were impacted,” Deen said. “And then we started seeing reports coming not just in the US water utilities, but beyond that. So we were liaising with the UK government and some of the power infrastructure that [has been] hit.” ICS malware: Stuxnet to Turntag Malware expressly designed to target industrial control systems and operational technology is a rare breed – there have only been 10 of these malicious tools ever discovered, compared to well over 1 billion unique IT malware samples with hundreds of thousands of new variants discovered every single day. However, unlike their IT counterparts, which do things like encrypt data and steal login credentials, OT and ICS malware are cyberweapons that connect the digital and physical worlds. They can cause real-world physical damage and threaten essential services , or even human safety. Researchers largely consider Stuxnet, discovered in 2010, to be the first industrial cyberweapon . It was reportedly developed in a joint operation between the US and Israel to sabotage Iran's uranium-enrichment centrifuges. In 2024, researchers discovered two new ICS-specific malware variants dubbed Fuxnet and FrostyGoop . Both were used in the Russia-Ukraine war, shutting off heat to more than 600 apartment buildings in Ukraine in one instance, and jamming communications to gas, water, and sewage network sensors in Moscow in the other. Historically, ICS malware has been time consuming and difficult</description>
-<enclosure url="https://image.theregister.com/?imageId=5294407&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5294407&amp;width=800" medium="image"/>
+<enclosure url="https://image.theregister.com/?imageId=5317885&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5317885&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>British space worms splash down to help long-term space missions</title>
@@ -785,17 +994,6 @@
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg" medium="image"/>
 </item>
 <item>
-<title>Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</title>
-<link>https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option</link>
-<guid isPermaLink="false">6dbaaf2820c5bc2b81d7cc280a6d299b382d4b08d5134058855d29751701932e</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 16:33:45 +0000</pubDate>
-<description>It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same. According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks are completed up to twice as fast when compared to Hydrogen as well. Google also claims the new model's outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens. That means you'll save on your usage quota (or API spend) compared to the last lightweight Gemini model. Lighter models tend to get tripped up when a task involves multiple steps and tool calls, but Google says Helium has been optimized specifically for this use case. In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen's 44 percent. In the HLE-Diamond multi-domain reasoning test, Helium manages 64.7 percent at xhigh, six points above Hydrogen. Google claims this puts it ahead of all other models in its weight class. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</title>
 <link>https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779</link>
 <guid isPermaLink="false">47bd10ed057b7e1fdf8b3af3694b37cdce011f29c0bf277d8bde744f6e89169d</guid>
@@ -807,15 +1005,15 @@
 <media:content url="https://image.theregister.com/?imageId=5317783&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Smartphones have been two-handed devices for years—wide foldables make it official</title>
-<link>https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official</link>
-<guid isPermaLink="false">828f38ae33ef7541f31bf3b108dd2744d40a5f9a05d8d329f22dadf937a39143</guid>
-<source>Ars Technica</source>
+<title>Anthropic paid UK staff £1.2m on average last year</title>
+<link>https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year</link>
+<guid isPermaLink="false">bc36e9e554bbbfe01d907f4f2f17c81c119f571de29da73d89b908817ab586eb</guid>
+<source>The Guardian Technology</source>
 <category>technology</category>
-<pubDate>Fri, 18 Dec 2026 15:47:52 +0000</pubDate>
-<description>Have you heard? Apple finally invented foldable phones. Joking aside, and ignoring for a moment that foldables have been available for years, Apple's foray into this market will change things—it already has, actually. Samsung released its first wide foldable that apes the iPhone Duo , and it's selling much more briskly than previous Z Folds. Samsung's Z Fold 8 is partially feeding off the Apple aura , but tweaking the form factor noticeably improved the experience. It seems inevitable that we'll see more foldables, and more of them will adopt a wider form factor. After years of smartphones converging on the standard wide-and-tall slab shape, this may take some getting used to. There are some open ergonomic and usability questions around these form factors because technology can change almost overnight, but the human hand doesn't. Going wide Over the past several years, foldable Android phones have standardized around a square form factor when opened. The idea is that you can run two smartphone-optimized apps side-by-side on these devices without experiencing any weird scaling issues. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg" medium="image"/>
+<pubDate>Fri, 18 Dec 2026 14:57:29 +0000</pubDate>
+<description>AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a96119a5782326b78fdeeb2188a48d06" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a96119a5782326b78fdeeb2188a48d06" medium="image"/>
 </item>
 <item>
 <title>1Password to ditch corporate Linux devices after bogus job interview led to breach</title>
@@ -851,17 +1049,6 @@
 <media:content url="https://image.theregister.com/?imageId=227772&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Doctors fear AI could hurt patients, but they’re still training it</title>
-<link>https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai</link>
-<guid isPermaLink="false">62653ffbd287b23bfc5994d382090d0601371c631f7cd43ff46539d53ae0cda9</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 12:51:48 +0000</pubDate>
-<description>Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e9fa7e4e6f94838b9c1339e624924a5" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e9fa7e4e6f94838b9c1339e624924a5" medium="image"/>
-</item>
-<item>
 <title>'Techflation' will swallow much of next year's IT budget increases</title>
 <link>https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619</link>
 <guid isPermaLink="false">e7391ce1c6b614a49d2fc59631fe0582f784c573a73bc795e33ce042fa0763d6</guid>
@@ -871,17 +1058,6 @@
 <description>Companies are planning bigger technology budgets for 2027, but higher prices will absorb a substantial share of the increase before they buy any additional capability, according to IDC. The analyst's Future Enterprise Resiliency and Spending Outlook survey found that 59 percent of enterprises plan significantly higher budgets. Among those organizations, about 40 percent of the extra spending is attributable to higher hardware, software, and cloud prices. Across all enterprises surveyed, the average planned increase over expected 2026 spending was 20 percent. IDC calls this pressure "techflation." Reg readers will be all too aware that prices for various IT essentials have been on a steep escalator over the past year or so as the AI infrastructure boom fuels demand for high-performance compute and squeezes component supplies. Average server selling prices rose 51 percent in the third quarter of 2026, compared with a year ago, for example. IDC reported in early December that average selling prices for Windows laptops sold through North American distributors were up 60 percent year on year over the preceding four weeks. Even plain old rotating hard disk drives are in such demand for AI applications that smaller cloud operators like Backblaze report they cannot get hold of particular models as hyperscaler demand constrains availability. Cloud operators face the same pressures. TrendForce predicted in August that major providers' capital expenditure would rise 98 percent in 2026, driven by infrastructure expansion and higher memory prices. It projected that DRAM and NAND would account for 47 percent of total capex in 2026 and 68 percent in 2027, potentially adding pressure to cloud service pricing. Memory chipmaker Micron just this week said it expects memory prices to keep rising in 2027 , and that the supply of DRAM and NAND will be even tighter than it was in 2026. With this in mind, IDC advises that enterprises should plan for techflation, the sustained rise in technology costs, separately from their investment in new capabilities. "Budget growth is not the same as buying power," said Rick Villars, IDC's group vice president for technology and AI investment outlook. "Tech leaders should separate the share of 2027 growth that goes to higher prices from the share that funds new capability and hold AI proposals to measurable milestones and multiyear commitments that give them greater cost certainty." For suppliers, the lesson is that they can expect their customers to have larger budgets, but this will likely come with closer scrutiny of what those dollars deliver, IDC says. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5242833&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5242833&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?</title>
-<link>https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis</link>
-<guid isPermaLink="false">d7a9fa2c33f2e5a1c4bda3458c8e49e317316bb92a7e4c6c7725eed1e87e02d9</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 12:00:01 +0000</pubDate>
-<description>Welcome to Edition 9.23 of the Rocket Report! We have very nearly reached the end of the year, and it has been a momentous one for launch. Artemis II successfully launched, SpaceX caught a Starship coming back from space, and so much more. Looking ahead to 2027, a lot of great things are coming, including potential debuts from Terran R, Nova Pathfinder, Neutron, and more. Given that the next two weeks of the Rocket Report's publishing schedule fall on holidays, we are going to stand down until January 7. Until then, be safe and have a wonderful holiday season! As always, we welcome reader submissions , and if you don't want to miss an issue, please subscribe using the box below (the form will not appear on AMP-enabled versions of the site). Each report will include information on small-, medium-, and heavy-lift rockets as well as a quick look ahead at the next three launches on the calendar. Callisto demonstrator slips to 2028 . Europe still seems in no hurry to experiment with reusable launch. Callisto, a suborbital rocket demonstrator, is a joint initiative between JAXA, the French space agency CNES, and the German Aerospace Center (DLR) focused on developing the technologies needed to recover and reuse rocket stages. According to a presentation by Japanese officials, additional development work has affected the procurement and manufacture of components for the demonstrator, European Spaceflight reports . Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Three UK councils suffer disruption amid suspected NemesIIS fallout</title>
@@ -937,17 +1113,6 @@
 <description>Parking operator APCOA UK has warned Blue Badge holders that their personal information and parking records were exposed in a cyberattack on a technology supplier. Blue Badges provide parking concessions for eligible disabled people traveling as drivers or passengers. The concessions vary by location, and private car parks set their own rules. The firm, which manages sites including airports, railway stations, and hospitals, notified impacted customers this week following a suspected attack on Mobile Worker Plus Limited. Compromised data includes names, titles, email and home addresses, telephone numbers, usernames, user roles, account statuses and creation dates, vehicle registration numbers, Blue Badge permit details, and transaction histories. APCOA said banking, payment, and password data were not exposed. The attack specifically affected data held in APCOA's Blue Badge portal, the email notification stated. At participating APCOA car parks using automatic number plate recognition (ANPR), Blue Badge holders must register their vehicles through the operator's portal to receive free parking. "We took immediate action to secure the affected systems and are working with cyber security specialists," APCOA's email notification said. "We would like to reassure you that APCOA takes the security of customer information extremely seriously and we are taking appropriate actions to manage the incident. "We would advise you to remain alert to unexpected emails, calls or text messages requesting personal or financial information, particularly those referring to your Blue Badge. "We apologise for any inconvenience or concern this may cause." Mobile Worker Plus supplies parking operators with technology including ticket-issuing systems, workforce management software, and consumer apps. In a statement, APCOA echoed the facts of its customer notification email, adding that it had reported the incident to the Information Commission's Office . APCOA describes itself as "Europe's leading parking operator," managing 1.8 million parking spaces across more than 13,000 locations in 11 countries. Mobile Worker Plus did not immediately respond to our request for comment. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=249585&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=249585&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>UK immigration used child refugees’ images without consent to test AI age verification</title>
-<link>https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification</link>
-<guid isPermaLink="false">9a83adf2e6c918b591b85e7cb78129acc5457a43a9c24d4354eb61b1121981f2</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 09:00:02 +0000</pubDate>
-<description>Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=55d079cf12d6999b4883cfcce70395d0" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=55d079cf12d6999b4883cfcce70395d0" medium="image"/>
 </item>
 <item>
 <title>'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable</title>
@@ -1082,17 +1247,6 @@
 <media:content url="https://image.theregister.com/?imageId=249321&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>OpenAI reportedly delays smart speaker as it mulls potential business use</title>
-<link>https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use</link>
-<guid isPermaLink="false">fcf327afe5310e748f98a1d41493432c66f5c7b94a5d50bba22fe68cc3e79130</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 21:45:45 +0000</pubDate>
-<description>OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over a year , OpenAI has been rumored to be working on a smart speaker. The device is expected to be shaped like a doughnut and be about the size of a hockey puck while running on a battery and working similarly to ChatGPT's voice mode on mobile apps but with support for more advanced models for interactivity, Bloomberg previously reported . The speaker is also expected to use moving parts (the purpose of which is unknown). The speaker will likely cost more than $300, per Bloomberg. The Information reported in February that the gadget would arrive in February 2027, but today said the release has been pushed to “March or April at the earliest.” One of The Information’s sources said that the delay is connected to supply chain complexities. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg" medium="image"/>
-</item>
-<item>
 <title>OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements</title>
 <link>https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</link>
 <guid isPermaLink="false">4aa3cb0b5591876e87033ce497433498d88b85c218926d6a3fac9b708bab0c3c</guid>
@@ -1113,17 +1267,6 @@
 <description>Anna’s Archive, an infamous search engine for downloading copyrighted books without paying for them, has gone offline, possibly for good. But a replacement may rise to take its place. Instead of returning a search interface for books, scientific papers, and other documents, one of the latest Anna’s Archive URLs now returns a message indicating that, while the anonymous team of volunteers who operate the archive say they’re fine, the archive itself is likely done for. “Due to what appears to be an enforcement action, we are locked out of our servers,” the team said. They also noted that they’re locked out of most of their donations, so they can’t issue refunds. “This will likely be the end of Anna's Archive.” Anna’s Archive was spun up in 2022 after police busted Z-Library , another online “shadow library” that made copyrighted material available for free. As an aggregator for other shadow libraries, Anna’s Archive has become increasingly notorious in recent years for its role in lawsuits over the copyrighted digital content that frontier AI labs have downloaded to train their models. The archive has maintained a number of mirrors over the years as it’s been chased from jurisdiction to jurisdiction over copyright infringement. The team has maintained that their search domains don’t actually host copyrighted books, academic papers, or other media: Just metadata that points the way to them. That position hasn’t saved it from legal trouble. The hacktivists behind Anna’s Archive claimed in late 2025 to have scraped some 300 terabytes of music and metadata from Spotify, including around 86 million tracks, after discovering a way to do it at scale. The heist of millions of songs from Spotify landed Anna’s Archive in the legal hot seat, with Spotify and the big three record companies suing it over copyright infringement, breach of contract, and violations of the Digital Millennium Copyright Act, winning a $322 million default judgment . It’s not clear whether the shutdown and the crew’s loss of access to its servers and most of its donations are tied to this court case, but in classic internet data vigilante style, the crew has vowed to figure out how to keep the archive it built from vanishing entirely. “Our data has for the most part been backed up by volunteers and a small number of companies,” the Anna’s Archive crew wrote. “We have a small amount of savings, which we will deploy towards long-term preservation.” The team also provided the public PGP key for the eponymous “Anna” behind the archive so future messages purporting to be official can be authenticated. The crew linked to the last full Git tree of the site’s source code and asked anyone rehosting its code or data not to use the Anna’s Archive name. “With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won't go to waste,” the Anna’s Archive team said. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=231226&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=231226&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Celebrate the holidays with this nanoscale Christmas tree</title>
-<link>https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree</link>
-<guid isPermaLink="false">eaf935eecdbff368cfc760dbff41cdd4044bab0004394b7df13c87e8c1220f72</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 20:51:14 +0000</pubDate>
-<description>Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure "Christmascene," and even put together a festive holiday video set to "Carol of the Bells," simulating the molecule's quantum states and assigning colors to replicate holiday lights. It all started a year ago, when Joao Henriques and Joaquín Fernández-Rossier—both researchers at the International Iberian Nanotechnology Laboratory in Portugal—designed a Christmas card inspired by nanographenes (fragments of graphene just a few nanometers in size), drawing rings of carbon atoms in the shape of a Christmas tree. The next step was to fabricate the actual molecule. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics, and Empa synthesized a molecular precursor and deposited it onto a metallic nano-surface, then heated the structure in an ultra-high vacuum. This triggered the needed chemical reactions to form new chemical bonds to produce the final Christmas tree-shaped molecule. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg" medium="image"/>
 </item>
 <item>
 <title>Imagine a social network without the surveillance</title>
@@ -1258,17 +1401,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317300&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up</title>
-<link>https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam</link>
-<guid isPermaLink="false">4dd5fee7e31aee35d5529869a984765b2f9250ecd40dd9b4a258d1f34812ad7c</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 14:00:42 +0000</pubDate>
-<description>Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is why it’s kind of genius. It’s called Needle in a Haystack Simulator. The goal is right there in the title: to win, you must sort through 5m strands of hay to locate a single needle. When I speak to Nakarus, who leads Studio BitDot in the UK, it’s past midnight in mid-November and he’s hard at work, putting some of the final touches on it before launch. He wanted to poke fun at an emerging genre he dubs “sort-slop”, where players “do mundane things like stack shelves or sort books in a library ”. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d15536da6f0ac37ba3864edd7519439" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d15536da6f0ac37ba3864edd7519439" medium="image"/>
-</item>
-<item>
 <title>The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?</title>
 <link>https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand</link>
 <guid isPermaLink="false">d2ccdccdcda2d62d8a11f9f429ce88d2fa288239861c1446e51d490f91a1954b</guid>
@@ -1289,17 +1421,6 @@
 <description>Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg" medium="image"/>
-</item>
-<item>
-<title>HSBC prevents AI agents from accessing customer accounts</title>
-<link>https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts</link>
-<guid isPermaLink="false">18c01ca0d97ebde701fd980993e633196300044f90c6284a2c6b97b1e4d3cca9</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 13:33:05 +0000</pubDate>
-<description>Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let customers connect a third party’s AI tools to their accounts. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=197c6147393730e17f5662b5a4e64226" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=197c6147393730e17f5662b5a4e64226" medium="image"/>
 </item>
 <item>
 <title>Google coughs up $1B payout after switching Gemini on for kids</title>
@@ -1346,94 +1467,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317262&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>UK plans £150 BBC fee – even for households that don't watch</title>
-<link>https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241</link>
-<guid isPermaLink="false">ae3476510ec3679180b6c7d7b668f45046cf647ec5276852d77a7fa8b635994e</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 11:13:54 +0000</pubDate>
-<description>The UK government plans to replace the TV license with a £150 annual media license from 2028, payable by all households whether or not they watch BBC. The Department for Digital, Culture, Media and Sport (DCMS) has published a white paper on its review of the BBC Royal Charter, the constitutional basis for the corporation's operations. The current Charter expires at the end of 2027, and its replacement will take effect at the start of 2028. According to the DCMS, the white paper sets out "a bold, ambitious program of reforms to future-proof the BBC that will see it going further than ever before as an engine of the nations and regions." The reforms also aim to place the BBC on a sustainable financial footing and deliver a real difference to the role the broadcaster plays in the lives of Brits, it claims. Broadening the funding base would allow the standard annual charge to fall from £180 to £150, the government says. The new fee would then rise with inflation. The paper says: "Currently 94 percent of UK adults regularly engage with BBC services, while only 80 percent of households shoulder the funding burden; this is not fair. The national media license will rebalance the scales, sharing the cost more equitably across households in recognition of how most of us actually use and benefit from what the BBC does." A proposed £100 basic tier would have its eligibility and scope determined through consultation. Options include an introductory offer for under-25s and provision for households unable to access the BBC's full services. The government also proposes BBC-funded hardship support. Existing concessions, including free licenses for eligible over-75s receiving Pension Credit, would remain. In return for this funding fix, the government promises it will strengthen the BBC's financial transparency and accountability, with greater openness around how public money is spent and a continued focus on delivering value for money. Earlier reports suggested the government might extend the TV license so that one would be required to access streamed content as well as broadcast programs. The proposal would also bring households that currently need no TV license into the payment system, including those watching only non-BBC on-demand services. For them, the advertised saving would instead be a new bill. The Institute of Economic Affairs said it amounts to a new tax burden on UK citizens. "The government is presenting its BBC funding reforms as a saving for households, but for millions who have chosen not to pay for the BBC, this amounts to a new annual tax of up to £150," said chief economist Dr Valentin Boboc. "The BBC should not be insulated from the competitive pressures that every other broadcaster faces. Its long-term future should depend on its ability to attract audiences and develop alternative sources of revenue, including subscriptions and advertising," he added. "The government had an opportunity to modernize BBC funding. Instead, it has chosen to ex</description>
-<enclosure url="https://image.theregister.com/?imageId=261547&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=261547&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Windows kept orphaned notification icons hanging around to shame badly behaved apps</title>
-<link>https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074</link>
-<guid isPermaLink="false">7ec2c67aead535c6cf59f4017e4946c5079a7dbe1f7639d55ad354e84d0a9905</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 10:15:00 +0000</pubDate>
-<description>Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: "a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing." In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have monitored the process that created the notification icon and removed it when the process exited. "I mean they could have," writes Chen in his Old New Thing blog, "but that would be a lot of code to write and debug just to make a buggy program look less buggy." The thinking ended up going the opposite way, as Chen explains: "If somebody has a bug, we should make the bug as obvious as possible so that it will quickly be identified during acceptance testing and fixed before the program ships to customers. "So yeah, if you forget to remove your notification icon when you exit, your buggy notification icon lingers on the screen, taunting you and mocking you for your mistake. That'll convince you to fix it." Chen goes on to add: "This principle has held up fairly well over the years. The common cases where dead notification icons linger is when the process crashed and therefore didn't have a chance to clean them up." At this point, a cynic might gesture vaguely toward OneDrive or Outlook notifications that seem to hang around in the notification area in tribute to long-crashed applications, but doing so would seem churlish. Of course, things have moved on since Windows 95 and, according to Chen, the Explorer team is in a quandary. "If we clean up orphaned notification icons automatically, that will make things look nicer to the end user, but it will also mask bugs, and the ecosystem will decay. "Conversely, if we leave orphaned notification icons alone, then developers will realize their mistake and fix the problem, but the cost is that things will look ugly on the screen." Today, Explorer will deal with orphaned notification icons, a job that should really be done by the application itself. Chen's concern is that this might lead applications to abandon their icons, confident that Explorer will clean up after them. "This emergency fallback mechanism," he writes, "rather than being a failure mitigation feature, becomes a failure prevention feature and a de facto contractual d</description>
-<enclosure url="https://image.theregister.com/?imageId=247653&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=247653&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Kids' card details caught up in HyperJar payment processor breach</title>
-<link>https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049</link>
-<guid isPermaLink="false">375185eb1650619ed501c72e07fb297599eb2ebaf31c7aa54b5beec2203c0716</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
-<description>HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and "some card details." The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. "Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child," the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. "Money in HyperJar accounts is held with a regulated e-money company and is unaffected," it said. "Any unauthorized payments made on a customer card are refunded in full. "We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. "HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams." It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX . Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsy</description>
-<enclosure url="https://image.theregister.com/?imageId=5317056&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317056&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Redis recovering after attackers creamed creds, boosted backups</title>
-<link>https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186</link>
-<guid isPermaLink="false">ceddae29be074b6675be6dcc6ee0aa0a58884ab3e8d63ea682e9b0bb6fd54240</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 03:56:04 +0000</pubDate>
-<description>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=1624827&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1624827&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>HPE displaces VMware at Japanese managed cloud provider iNet</title>
-<link>https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171</link>
-<guid isPermaLink="false">3e1ff293785bdddfd8ed07d0246b0542c6caa0777e942f5ea6445507f07c97f4</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 00:29:16 +0000</pubDate>
-<description>Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent . Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur</description>
-<enclosure url="https://image.theregister.com/?imageId=261466&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=261466&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit</title>
-<link>https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165</link>
-<guid isPermaLink="false">026310a4462fe7403ff07f2ccd8bfc6f66dab0f45d3ac29e8db73a0200689d11</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 22:06:52 +0000</pubDate>
-<description>State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.” In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices surrounding the training and operation of what they call “high-risk AI,” meaning any model that has the ability to “cause or materially facilitate large-scale harm” through autonomous action, malfunction, or intentional misuse. They want development and release of such models halted until independent evaluators establish that they are reasonably safe. “The rapid rise of artificial intelligence opens up endless possibilities for progress, but we cannot allow that advancement to come at the cost of an existential threat to our technology, our infrastructure, and our entire way of life,” Rhode Island AG-elect Kim Ahern said of the filing. The four AGs stress that their lawsuit isn't anti-AI, arguing in the complaint that the “novel technology offers real benefits.” Nonetheless, they’re worried about a “race to the AI bottom” that, they argue, “courts catastrophe.” “We do not allow companies to release drugs or cars and wait to see whether they kill. We ground airplanes that crash (or come close) so that we can investigate and ensure that they are safe. We impose strict liability on those who maintain or use explosives,” the complaint points out. “Plaintiffs seek the same common-sense restraint with respect to High-Risk AI.” To that end, the complaint asks the court to impose a number of conditions on AI companies. Those include establishing court-approved, company-funded monitoring of model safety; requiring at least 10 percent of a lab’s computing power to be dedicated to AI safety research and no more than 10 percent to advancing AI capabilities through research and development; declaring inadequately safeguarded high-risk AI development and deployment an abnormally dangerous activity; barring enforcement of confidentiality agreements that would block whistleblowers from disclosing safety risks or harms; and more. We’ve contacted the AI companies named in the suit to get their responses, but the only one we heard back from was Anthropic. The publicly held AI company told us tha</description>
-<enclosure url="https://image.theregister.com/?imageId=5314884&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5314884&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments</title>
-<link>https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155</link>
-<guid isPermaLink="false">ae97619c6bf33d6c89e426348ce931261e2ac23d58edc6870db7227cf87aaffd</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 21:21:28 +0000</pubDate>
-<description>TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's leading edge capacity remains constrained in the US. As of writing, TSMC's US fabs are capable of producing chips on a 4 nm process, putting them two generations behind its Taiwanese plants, which began churning out chips based on its 2 nm process late last year. Chips based on TSMC's 3 nm process are expected to begin trickling out of US fabs in 2027, but until TSMC's US-based advanced packaging plans are completed, many of those chips will still need to be shipped back to Taiwan for final assembly. Abbott's announcement didn't disclose a timeline for production, but it typically takes between four and five years from groundbreaking to volume production. Everything is bigger in Texas, including Samsung's foundry investments On Tuesday, South Korean foundry operator Samsung Electronics announced it was boosting its US investments from $37 billion to "up to" $133 billion. Of that, approximately $75 billion has been earmarked for as many as three additional chip fabs located alongside the company's existing plant in Taylor, Texas. The fabs will produce chips on its 2 nm process node for technologies like custom base dies for high-bandwidth memory, a technology we've explored previously. The extent of Samsung's planned US investment is somewhat surprising considering its challenges locking down foundry customers. Much like Intel, Samsung's fabs serve both its internal fabrication needs and those of its external foundry customers. Nvidia, Apple, and others have called on Samsung's manufacturing capacity in the past, but now rely almost exclusively on TSMC for their flagship parts. Tesla is on tap to purchase chips from Samsung's US plants, which are expected to begin coming online in 2027. But with Elon Musk now talking up his own TeraFab project, it's hard to say how firm that deal is. Then again, Elon also promised to put humanity on Mars by 2025. Apple, Micron pen $8.5 billion memory deal Finally, this week, Apple announced an expanded partnership with US memory vendor Micro</description>
-<enclosure url="https://image.theregister.com/?imageId=4094158&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=4094158&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Undertext promises to record whether work came from humans or bots</title>
-<link>https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146</link>
-<guid isPermaLink="false">100c072f1b55c43ea48e879e24f40225653b92241d8f411645923a27cb8a3e0a</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 21:03:34 +0000</pubDate>
-<description>It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation . Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. "You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions," Catalini told The Register . "Every change goes on the record as it happens. When you seal a document, you get a fixed snapshot at a short link showing where the words came from (typed, shaped, AI, or external), along with optional presence signals." Catalini's goal, as articulated in a blog post , is to provide a way to show the amount of human effort that went into a project in order to rebuild the social contract destroyed by slop grenades . "It's increasingly clear that the cat and mouse game between AI detectors and tools used to humanize text and other artifacts, it's likely not going anywhere in the sense that models are getting increasingly capable," he said. "They will be able to increasingly replicate our voice and our style. And so I think we really need a new social contract." The traditional social contract, in which people engage with social discourse and content, no longer works when AI is involved and authorship is unclear. It's fruitless to debate a bot or to try to keep up with automated articles or to respond to AI-generated emails. If nothing is done, the only winning move is not to play, which doesn't bode well for society. Catalini says that it's still valuable to know how much human thinking and effort went into a project, whether or not there was some automated assistance in the form of autocorrect, autosuggest, automated translation, or more extensive agentic intervention. "Right now, we have this almost impossible conundrum where the form of slop and the form of a thoughtful piece increasingly look like one and the same," he said. "Now some people would want to bury their heads in the sand and say, 'Okay, let's revert back to this doesn't exist and you're not allowed to use it.' But these tools are magical for research, for verification, for even having a sparring partner or multiple ones right when you're trying to refine your own thinking." The problem with focusing solely on form – the finished output of a work – is that you lose the history behind the wor</description>
-<enclosure url="https://image.theregister.com/?imageId=5317160&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317160&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>Strava’s new chatbot will discuss your fitness data with you</title>
 <link>https://www.zdnet.com/health/ask-strava-beta-chat-data-insights</link>
 <guid isPermaLink="false">9fe7a51736e7c8ddbb6c6a8250ca1bb5f559839feb33ee51ce77cad2c9874cb5</guid>
@@ -1443,28 +1476,6 @@
 <description>No longer just a social media app for runners, Strava now has an AI chatbot.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg" medium="image"/>
-</item>
-<item>
-<title>Critical Fortinet authentication bypass flaw under attack</title>
-<link>https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115</link>
-<guid isPermaLink="false">fc2de2a9020407fb596d88f6631bfe927e317214968c9504b4fc096aae5ef47d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 18:26:52 +0000</pubDate>
-<description>A critical Fortinet FortiWeb web UI vulnerability is under active exploitation, with attackers abusing the flaw to plant backdoor admin accounts, steal the device’s configuration and stored passwords, and sign in to internal apps with these compromised credentials, according to security researchers. The bug, tracked as CVE-2026-142383, is a critical, unauthenticated path-traversal vulnerability in the Fortinet FortiWeb GUI - FortiWeb is the security provider’s web application firewall (WAF) and API protection product. The CVE allows remote attackers to bypass authentication and execute requests as an administrator, and it received a CVSS score of 9.8 out of 10. Fortinet disclosed and patched the flaw on December 9 and hadn't reported any known exploitation as of Monday. Lava, which secures enterprise AI datacenters, first started seeing attackers exploit CVE-2026-142383 on the internet six days after Fortinet published its advisory. “A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device's configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Lava security researchers Michael Katchinskiy and Shaul Rachmani said in a Wednesday report. Miscreants found Lava’s honeypot and started trying to exploit it within two hours of it going live. Katchinskiy told The Register that his team has identified at least five different attackers exploiting the vulnerability, “based on differences in tooling, user agents, backdoor account naming, password patterns, and post-exploitation behavior.” Fortinet did not immediately respond to questions about exploitation attempts. There are at least 200 internet-exposed hosts running FortiWeb, Katchinskiy told us, citing data from Shodan, Censys, and other sources. “However, we cannot currently confirm how many of these devices are vulnerable or how many organizations have been compromised,” he added. The exploitation attempts originated from eight distinct IP addresses, and Lava has not attributed the attacks to any named threat groups or geographic regions. “Most of the exploit requests we observed match the publicly available PoC , which appeared around December 13,” Katchinskiy said. “However, the attackers used different post-exploitation techniques, further strengthening our assessment that multiple independent threat actors are actively exploiting this vulnerability.” In one attack detected by Lava’s honeypot sensors, the intruder created a new admin account to guarantee a working login even after the device was patched, and used that access to create additional administrator accounts on the FortiWeb. On December 16, another intruder - also detected by the sensors - logged into a planted account, and then spent more than two and a half hours poking around on the device, reading the configuration, which lists the internal servers behind the WAF and the accounts used to t</description>
-<enclosure url="https://image.theregister.com/?imageId=5244089&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5244089&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered</title>
-<link>https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105</link>
-<guid isPermaLink="false">469d9e39f4413d2c301a5dd82445b8c4c5630d377429b479cb2e768f14d65e01</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 18:08:14 +0000</pubDate>
-<description>California cops have busted a cargo heist that seems like it came straight out of Grand Theft Auto, but rather than cars, the booty here is an estimated $200 million-plus worth of Nvidia chips. Police in Fontana, California, west of San Bernardino, posted on X Tuesday that they had recovered the aforementioned Nvidia chips in a series of busts that began on December 9, when police in nearby Ontario located a stolen tractor-trailer fleeing on the freeway. After the vehicle pulled over, officers identified 25-year-old Amrinder Singh and recovered the stolen tractor, trailer, and cargo. It didn't take long for officers, with assistance from the Inland Empire Cargo Theft Task Force, to develop leads on a pair of vehicles suspected of tailing the stolen semi. Investigators also identified a second stolen trailer, which was subsequently recovered in Palmdale. Officers eventually located both suspected vehicles and arrested 36-year-old Partap Rana Bhanu, with the recovered Nvidia chips having a combined estimated retail value exceeding $200 million. According to the police statement, the investigation is ongoing, and police believe additional individuals may be involved. That was echoed by Fontana PD Sergeant Nathan Weiske, who spoke to local news outlet ABC 7 about the investigation. “Based on what they observed from their investigation, they believe it to be a sophisticated criminal syndicate that was involved,” Weiske said of investigators on the case. “They were able to work through those investigative leads to find all the suspects and were able to successfully secure those two stolen loads and then prevent a third load from being stolen.” The corridor between Los Angeles and San Bernardino is a well-known hotspot for cargo theft, hence the existence of the task force. According to ABC 7, this bust dwarfs the task force’s previous high-value cargo recoveries. This isn’t the first time a load of Nvidia hardware has been stolen in a cargo heist, with a similar incident occurring in August involving a shipment from the California city of Oakland. Police in that case reported that six pallets of Nvidia hardware, totaling around $11.4 million, left Oakland on their way to Texas before investigators lost track of the truck in – surprise, surprise – San Bernardino County. The Oakland heist remains under investigation, and officials in this latest Nvidia cargo theft case haven’t said whether the incidents are related. Nvidia has promised to crack down on chip smuggling to China and elsewhere by requiring overseas neocloud providers to deploy its Fleet Intelligence service to verify the identity and location of their hardware for US export control audits. Given these chips were stolen within the US, it’s not clear whether that’d really apply in this case. Police haven’t said where the stolen chip shipments were headed either and didn’t answer our questions for this story. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5317112&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5317112&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Want to run lightweight local AI? This Linux distro requires no GPU</title>
@@ -1553,17 +1564,6 @@
 <description>AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’</title>
-<link>https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed</link>
-<guid isPermaLink="false">c548c0a919d2b23d991f1d56db0840fc76276c3d45c6eb526b6941671133177e</guid>
-<source>ZDNET</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 21:43:22 +0000</pubDate>
-<description>Apple’s controversial always-listening AI features won’t make it out this year after all.</description>
-<enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg" type="image/jpeg"/>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg" medium="image"/>
 </item>
 <item>
 <title>‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?</title>

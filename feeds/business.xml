@@ -4,15 +4,345 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Bitmine reaches 5% of Ether supply despite $11B in paper losses</title>
+<link>https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses</link>
+<guid isPermaLink="false">a1f005284c7c015956bcb08ab9cafbe5a28e71396a20e74b8c0c3a3737db2fd4</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 18:26:41 +0000</pubDate>
+<description>Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png" medium="image"/>
+</item>
+<item>
+<title>BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin</title>
+<link>https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap</link>
+<guid isPermaLink="false">9f85d9838c015ea146e619234ebd4d28b54a73ff821b37d168458117abf0b20c</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 17:51:41 +0000</pubDate>
+<description>Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo (BTGO) published a post-quantum security roadmap on Monday that sets 2027 milestones for its bitcoin custody, saying more than 87% of that bitcoin sits at addresses whose public keys remain unexposed on-chain and that it aims to bring that share to 100% in the first quarter of 2027. The custody firm plans to introduce automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys. It is targeting production readiness for two post-quantum signing implementations by the second quarter of 2027. BitGo said the roadmap outlines upgrades to the cryptography it uses for encryption, authentication and secure communications across its infrastructure. How BitGo plans to cut exposure BitGo said clients can see what share of their bitcoin balance sits at addresses whose public keys remain unexposed on-chain. Where public keys have been revealed, clients can use BitGo’s guided migration tools to move funds to fresh addresses. A blog post released with the roadmap listed two more tools. Quantum-aware UTXO selection reduces added public key exposure when clients spend, and change-address rotation sends change to a new address on every spend, so reuse does not rebuild the exposure that a migration removed. BitGo offers a free public Quantum Risk Score checker that flags exposed addresses. BiT Global used BitGo’s guided migration tools to move more than 115,000 BTC in Wrapped Bitcoin (WBTC) reserves, BitGo said. After the migration, the firm’s bitcoin reserve balance sat at addresses whose public keys remained unexposed on-chain. BitGo’s roadmap page dates the migration to Dec. 12 and values the coins at more than $5 billion as of that date. BitGo announced the completed migration on Dec. 16. The next step is automation. BitGo said it is building automated exposure remediation for bitcoin, planned for the first quarter of 2027, so clients can move from guided migration to one that runs for them. Public key exposure matters because a quantum computer could, in theory, derive a private key from a public key that has appeared on the blockchain. Many bitcoin addresses hide the public key behind a hash until the coins are spent, so moving coins to a fresh address reduces the risk under Bitcoin’s current rules. BitGo said its quantum tools “are designed to reduce exposure and do not guarantee protection against any future quantum attack.” Signing, research and infrastructure BitGo CEO and co-founder Mike Belshe said changing how wallets sign transactions takes time to engineer and test. BitGo has implemented multiparty signing for lattice-based and hash-based post-quantum signature schemes, he said. Belshe said the next milestone is to bring both implementations into BitGo’s hardware security modules and software development kit, with production readiness targeted by the second quarter of 2027. In May</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/BitGo-Adds-Quantum-Risk-Controls-to-Bitcoin-Custody.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/BitGo-Adds-Quantum-Risk-Controls-to-Bitcoin-Custody.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin falls toward $45K as Iran vows to break US naval blockade</title>
+<link>https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade</link>
+<guid isPermaLink="false">a514911143f0db8b68dcd00680c2ead412c9056a174d73e579463803bc2049ac</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 17:42:56 +0000</pubDate>
+<description>Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.jpg" medium="image"/>
+</item>
+<item>
+<title>Truist HR chief to exit</title>
+<link>https://www.bankingdive.com/news/truist-hr-chief-to-exit/886460</link>
+<guid isPermaLink="false">7220f690873f6ecae342cef32545cba9e208be48ab3b347bececdbcc47321052</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 17:02:42 +0000</pubDate>
+<description>Kim Moore-Wright is the second member of the Charlotte, North Carolina bank’s executive management committee to depart since September.</description>
+<enclosure url="https://imgproxy.divecdn.com/Ttb-3Gs8g6d8TGGh-MO3LCjVPxkFRut64jpbm1rBLSc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzU0NS5qcGc=.webp" type="image/jpeg"/>
+<media:content url="https://imgproxy.divecdn.com/Ttb-3Gs8g6d8TGGh-MO3LCjVPxkFRut64jpbm1rBLSc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzU0NS5qcGc=.webp" medium="image"/>
+</item>
+<item>
+<title>Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose</title>
+<link>https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang</link>
+<guid isPermaLink="false">a14d392ccd41a10148deb0c49dc5f7b0ee4094560752f13ede15a10400900c99</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 17:01:03 +0000</pubDate>
+<description>From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/Jensen-Huang-decrypt-style-09-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/Jensen-Huang-decrypt-style-09-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>TAC bridge suffers 3rd security breach of 2026 as token plunges 88%</title>
+<link>https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges</link>
+<guid isPermaLink="false">cd922fe38ab1b58f268f5b428063fe8860c6f367d75d5eede6908cd060ee0f3b</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 16:48:15 +0000</pubDate>
+<description>An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png" medium="image"/>
+</item>
+<item>
+<title>Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%</title>
+<link>https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds</link>
+<guid isPermaLink="false">01434e0deb2e60c2437fd48670bfb2e840e35ea133456acd14bcf33a8f5cda7a</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 15:45:00 +0000</pubDate>
+<description>Bitcoin Magazine Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% Bitwise said prediction markets give odds above 50% that Bitcoin activates a quantum-resistant upgrade on mainnet by the end of 2027, in its Weekly Crypto Market Compass for Week 52 published Monday, as developers revised competing upgrade proposals and holders moved coins out of addresses with exposed public keys. Polymarket odds for activation by the end of 2027 stood at 60% as of Sunday, a record high for that market, the asset manager said. The same market put the chance at about one in three the week before, and odds for activation by the end of 2028 stood at 82%. The shift in odds came as Bitwise’s in-house Cryptoasset Sentiment Index rose to 0.42 from -0.80, its first positive reading since the selloff of November and December. The Crypto Fear &amp; Greed Index rose to 13 from 6 over the week but stayed in “Extreme Fear” territory on Sunday. Two proposals narrow their differences Bitwise highlighted three developments on the quantum front. The first was a revised version of Waystone , posted on the Delving Bitcoin forum on Thursday, Dec. 17. The revision drops the “Tripwire,” which would have led to a future shutdown of some signature paths, after pushback over its mandatory nature. Bitcoin Magazine covered the Waystone revision , and UTXO Management called Waystone the best quantum news of the month. The second was Hashstone , which developer James O’Beirne published on Saturday, Dec. 19. Bitwise described it as a minimal subset of Waystone that makes three changes: pay-to-merkle-root outputs, described in BIP-360, a SHRINCS signature opcode and an opcode for the P-521 curve, known as secp521r1. The two proposals differ on secp256k1, the elliptic curve that secures Bitcoin. Hashstone allows secp256k1 keys on their own inside the new outputs, while Waystone allows them in a hybrid with P-521, SHRINCS or both. Waystone co-author Matt Corallo criticized Hashstone on the forum, writing that it relies on the idea that the Bitcoin ecosystem will be rewritten to avoid exposing public keys. He cited hardware wallets and multisig setups that share extended public keys, and address reuse. The third development was the assignment of BIP-363 to SHRINCS, a hash-based signature scheme that relies on SHA-256, the hash function Bitcoin uses. BIP editor Jon Atack assigned the number on Dec. 15. Bitwise noted that BIP-363 covers the cryptography and remains a draft, with no activation path. Holders move record bitcoin out of exposed addresses According to Bitview, the amount of bitcoin that could be exposed to a quantum attack fell from about 7.3 million BTC on Dec. 3 to about 5.6 million BTC, Bitwise said in its chart of the week, dated Dec. 19. The supply held in addresses with exposed public keys fell by a record 1.54 million BTC over 30 days, including 719,000 BTC over the past week, Bitwise said. That leaves 5.64 million BTC, or 28% of circulating supply, ex</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/10/Bitwise-Raises-Bitcoin-Target-to-1.6-Million-as-Institutions-Keep-Buying.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/10/Bitwise-Raises-Bitcoin-Target-to-1.6-Million-as-Institutions-Keep-Buying.jpg" medium="image"/>
+</item>
+<item>
+<title>Senate confirms next CFPB director</title>
+<link>https://www.bankingdive.com/news/cfpb-seante-confirm-brian-johnson-trump-vought-staff-cuts-open-banking-sec-cftc-democrats/886434</link>
+<guid isPermaLink="false">ea1f14f2ce7a628fa3db01e043197c0efca6400f1eb5b40cdb585a8cb0ee4e9a</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 15:44:27 +0000</pubDate>
+<description>Brian Johnson comes into an embattled agency with a choice to make on its future staffing level and an agenda that may include finalizing an open banking rule.</description>
+<enclosure url="https://imgproxy.divecdn.com/G7RXklD1x0TGThT6-aFwQX8q15XP11xVePCzOGykLQ0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk4NzM5OTA2LmpwZw==.webp" type="image/jpeg"/>
+<media:content url="https://imgproxy.divecdn.com/G7RXklD1x0TGThT6-aFwQX8q15XP11xVePCzOGykLQ0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk4NzM5OTA2LmpwZw==.webp" medium="image"/>
+</item>
+<item>
+<title>Capital One to buy Cars.com for $993M</title>
+<link>https://www.bankingdive.com/news/capital-one-acquires-cars-com-993m-auto-dealer-finance/886430</link>
+<guid isPermaLink="false">01cd9c095847121a55d0c9d5c63c0b27566678b176313ca0f825dbd21c6cdc02</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 15:43:50 +0000</pubDate>
+<description>Acquiring the vehicle sales online marketplace will bolster $673 billion-asset Capital One’s auto division and its consumer- and deal-focused products, the bank said Monday.</description>
+<enclosure url="https://imgproxy.divecdn.com/BqSLBhyTwTE8Ksy8ETQFGujtUTssEh5NqVB71EYCiGU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDU3OTU0NDMxLmpwZw==.webp" type="image/jpeg"/>
+<media:content url="https://imgproxy.divecdn.com/BqSLBhyTwTE8Ksy8ETQFGujtUTssEh5NqVB71EYCiGU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDU3OTU0NDMxLmpwZw==.webp" medium="image"/>
+</item>
+<item>
+<title>His Wife Bought Him a $189 3D Printer for His 21st Birthday. Four Years Later, Their Toy Company Does $25 Million in Sales.</title>
+<link>https://www.entrepreneur.com/business-news/his-wife-bought-him-a-189-3d-printer-for-his-21st-birthday-four-years-later-their-toy-company-does-25-million-in-sales</link>
+<guid isPermaLink="false">bd3cf0e3cf5ac73112da32f1ec69d2f3129820b25d78afb3a09c1d2cd12ffaca</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+<description>Zachary and Berkley Bailey now run one of the largest print farms outside China, and their wiggly figurines just landed an Angry Birds deal.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/wigglitz.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/wigglitz.jpg" medium="image"/>
+</item>
+<item>
+<title>Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC</title>
+<link>https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million</link>
+<guid isPermaLink="false">6fbdabe253bdf5df4cb38c4bcdf37f856dc9056e49d6a6b064257883865c4ae7</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 14:55:00 +0000</pubDate>
+<description>Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive (ASST) bought 40 bitcoin for $1.8 million at an average cost of $45,541 per coin, lifting its holdings to 44,350 BTC, Chairman and CEO Matt Cole wrote on X at 8:02 a.m. ET Monday, as the second-largest public company holder of bitcoin slowed its buying after two larger purchases this month. A Form 8-K filed at 7:59 a.m. ET Monday said Strive purchased the 40 bitcoin between Dec. 12 and Dec. 18 at an average price of about $45,541 per coin, including fees and expenses. The company held 44,310 BTC as of Dec. 11. “Strive acquired 40 $BTC for $1.8M at an average cost of $45,541 per bitcoin, bringing total holdings to ₿44,350,” Cole wrote. The image attached to his post valued the 44,350 BTC at $2.04 billion, based on a bitcoin price of $45,983 as of 4 p.m. ET on Dec. 18. Cole hinted at the purchase a day before the filing. “Stacking more,” he wrote on X at 8:34 a.m. ET Sunday, alongside a chart of Strive’s bitcoin buys. A smaller buy than the past two weeks The 40 BTC purchase is Strive’s smallest weekly buy since the week ended Nov. 20, when it bought no bitcoin. It added 48 bitcoin for about $3 million at $62,257 per coin the following week. Last Monday, Cole said Strive bought 99 bitcoin for $5 million at an average of $50,327 per coin. The week before that, Strive bought 758 bitcoin for $34.6 million, including 667.85 BTC at $44,920 per coin after bitcoin fell toward $42,000, and said the total made it the second-largest public company holder of bitcoin. The price Strive paid lines up with last week’s trading. Bitcoin moved between a low of $42,450 on Wednesday, Dec. 16, and a high of $48,291 on Saturday, Dec. 12, according to Coinbase data, and closed Friday at $45,696.65. The filing does not give the dates or times of the purchase within the week. Common stock sales fund the buy Strive sold 500,000 shares of Class A common stock through its at-the-market program for $4.7 million in gross proceeds, before sales agent commissions, between 4 p.m. EST on Dec. 11 and 4 p.m. EST on Dec. 18. That works out to about $9.38 per share. It sold no shares of its SATA or SATS preferred stock, which trade at a steep discount to their $100 stated amounts. Cash and cash equivalents fell $3.1 million, to $422.2 million from $425.3 million, a drop larger than the $1.8 million cost of the bitcoin. The filing does not break down how the purchase was paid for or where the rest of the cash went. Strive pays cash dividends on SATA and SATS every business day, and it raised the SATA dividend to 13.50% from 13.25% for periods starting Jan. 1. Class A shares outstanding rose by the same 500,000, to 121,264,504, while Class B shares stayed at 8,180,825. Effective common shares rose to 129.45 million, and assumed diluted shares rose to 132.15 million. Strive had 14,030,176 shares of SATA and 7,177,904 shares of SATS outstanding, unchanged from the week before. Strive hold</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/Strive-Expands-Bitcoin-Treasury-With-61.4-Million-Purchase-Holdings-Reach-14557-BTC.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/Strive-Expands-Bitcoin-Treasury-With-61.4-Million-Purchase-Holdings-Reach-14557-BTC.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin Price Falls Below $45,000 as Weekend Rally Fades</title>
+<link>https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend</link>
+<guid isPermaLink="false">fbe6155c9b004eef4065795b22d17328edaa07eddafb1c7371d5a26854ed866d</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 14:33:30 +0000</pubDate>
+<description>Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday night and Monday morning. Bitcoin price traded near $45,100 at 9:23 a.m. ET, down about 2.7% from its Sunday 7 p.m. ET close of $46,402.85. The Monday low is the price’s lowest level since Friday morning, when bitcoin dropped to $43,773.67 at 8:36 a.m. ET. The rebound started after that Friday low. Bitcoin price climbed above $45,000 at 9:40 a.m. Friday and reached $46,177.51 at 4:55 p.m. The rally picked up speed at 7:30 p.m., and bitcoin price reached $47,240.18 at 8:41 p.m. It pushed to the weekend high of $47,437.54 at 3:17 a.m. Saturday, its highest level since Dec. 14. A weekend rally gives way Bitcoin held between $47,000 and $47,400 for much of Saturday before slipping Saturday night to $46,112.28 at 10:05 p.m. ET. On Sunday morning, bitcoin jumped from about $46,500 to $47,383.04 at 8:09 a.m. ET, near Saturday’s high. The gain lasted less than an hour. The price dropped to $45,900 at 9:00 a.m., recovered to $46,960.34 at 1:45 p.m., and slid through the afternoon. The selling picked up at 4:35 p.m. Sunday, when bitcoin price fell from about $46,600 to $46,131.94 within five minutes. It dropped to $45,672.07 at 5:45 p.m., bounced to $46,437.50 by 6:55 p.m., and closed at $46,402.85 at 7 p.m. ET. The slide continued Sunday night, with a low of $45,372.40 at 11:10 p.m. Bitcoin price rose to $46,045.95 at 2:40 a.m. Monday, its high for the day, and turned down at 3 a.m. It fell to $45,225 at 3:55 a.m., to $44,867.39 at 6:34 a.m., and to the morning low of $44,823.88 at 9:12 a.m. Forced selling of bets on higher prices added to the decline. Long liquidations on OKX’s bitcoin perpetual swaps totaled about $14.4 million from 9:30 a.m. ET Sunday through Monday morning, compared with about $5.3 million in short liquidations. About $7.2 million of those long liquidations came between 3 a.m. and 7 a.m. Monday. Strategy and Strive add bitcoin Strategy (MSTR), the largest corporate holder of bitcoin, bought 1,500 BTC for $68.3 million at an average price of $45,551 per coin from Dec. 14 to Dec. 20, the company said in an 8-K filed Monday . The purchase lifted its holdings to 855,000 BTC, acquired for $64.42 billion at an average of $75,340 per coin. Strategy sold 10,933,462 shares of its common stock for $629.5 million in net proceeds during the week. It used $328.3 million of that to repurchase 3,530,104 shares of STRC, its Stretch preferred stock, and $68.3 million to buy bitcoin, putting the remaining $232.9 million into its USD Cash balance. The week before, Strategy bought 500 bitcoin and spent $307.2 million repurchasing STRC. Strive (ASST) bought 40 bitcoin at an average price of about $45,541 per coin from Dec. 12 through Dec. 18, the company said in an 8-K filed Monda</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/09/Pics-17.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/09/Pics-17.jpg" medium="image"/>
+</item>
+<item>
+<title>Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase</title>
+<link>https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551</link>
+<guid isPermaLink="false">1b30db9993619557bdce0ecd4a477d4fac69ae9d60f869fd7e7a0deb6d7901d4</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 14:29:54 +0000</pubDate>
+<description>Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC it bought in each of the prior two weeks while spending $328.3 million to buy back shares of its STRC preferred stock. The purchase lifts Strategy’s holdings to 855,000 BTC, acquired for $64.42 billion at an average of $75,340 per bitcoin. It is the company’s largest weekly purchase since the week of Sept. 21 to Sept. 27, when it bought 1,665 BTC at an average of $85,681, according to its filings. “Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC,” Executive Chairman Michael Saylor wrote on X at 8:03 a.m. ET. “As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets.” In a follow-up post , Strategy said the week’s trades increased its Net Reserve by $654 million and its Net BPS by 174 sats per share before preferred dividends, measured at the $45,551 average purchase price. It added that “STRC’s BTC Credit tightened by 12 bps to 109 bps assuming 10% BTC ARR and 40% BTC Vol.” A larger share of cash goes to bitcoin Strategy sold 10,933,462 MSTR shares for $629.5 million in net proceeds under its at-the-market program during the week, up from 5,548,373 shares and $364.9 million the week before. Of that, $328.3 million went to repurchase 3,530,104 STRC shares, $68.3 million paid for the bitcoin and $232.9 million went to USD cash. The company sold no preferred shares. The split marks a change from the prior two weeks. Bitcoin took about 11% of the week’s proceeds, up from about 6.5% the week before, while STRC buybacks took about 52%, down from about 84%. The $232.9 million sent to USD cash compares with $33.9 million set aside the week before. The average price paid for the STRC shares works out to about $93.00 each. STRC closed Friday at $95.08, about 5% below its $100 stated amount, according to Yahoo Finance data, after closing the prior Friday at $91.96. After the buyback, $965.1 million remained available under Strategy’s digital credit securities repurchase program, down from $1.29 billion a week before. A separate $1.0 billion authorization to buy back MSTR stock is unused, and $16.58 billion of MSTR stock remains available for sale under the at-the-market program. Strategy drew $14.3 million from its USD reserve to pay preferred dividends and $9.0 million to pay interest on its convertible notes during the week. The reserve fell to $3.66 billion from $3.68 billion, while USD cash rose to $1.08 billion from $847.4 million. The two balances add up to the $4.7 billion in USD assets that Saylor cited. Three weeks of STRC buybacks above $290 million Strategy has spent more on STRC buybacks than on bitcoin in each of the past three weeks. In the week ended Dec. 13, it bought 500 bitcoin at $47,590 for $23.8 million and spent $307.2 million on STRC. The week</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/01/MSCI-Will-Not-Exclude-Bitcoin-Treasury-Companies-Like-Michael-Saylors-Strategy-From-Global-Indexes.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/01/MSCI-Will-Not-Exclude-Bitcoin-Treasury-Companies-Like-Michael-Saylors-Strategy-From-Global-Indexes.jpg" medium="image"/>
+</item>
+<item>
+<title>Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase</title>
+<link>https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase</link>
+<guid isPermaLink="false">c573fae38a11a500871d541e5c46fc608cb4c7b9df48dd0e0d18462658e2ef6b</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 14:28:41 +0000</pubDate>
+<description>Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-decrypt-style-03-1-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-decrypt-style-03-1-gID_7.jpg" medium="image"/>
+</item>
+<item>
 <title>Here’s what happened in crypto today</title>
 <link>https://cointelegraph.com/news/what-happened-in-crypto-today</link>
 <guid isPermaLink="false">458fdcffb7b7b6a296418457927b742cb8094814715ed6148bd855a589886b72</guid>
 <source>Cointelegraph</source>
 <category>business</category>
-<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 14:08:40 +0000</pubDate>
 <description>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" medium="image"/>
+</item>
+<item>
+<title>Your AI Tool Probably Didn’t Clear the Workflow Bottleneck. It Just Moved It.</title>
+<link>https://www.entrepreneur.com/business-news/your-ai-tool-probably-didnt-clear-the-workflow-bottleneck-it-just-moved-it</link>
+<guid isPermaLink="false">6df993ab5a76c552fecb78d5f8116fdb034760dc2c4e202e57207f127f6537c7</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+<description>The real test of an AI tool's effectiveness is where the freed-up volume lands next and whether anyone there can absorb it.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/artificial-intelligence-bottleneck-1226_g2227990112.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/artificial-intelligence-bottleneck-1226_g2227990112.jpg" medium="image"/>
+</item>
+<item>
+<title>Olive Garden Brought Back Never-Ending Pasta and Sales Jumped 5.2%. The Real Win Was What 70% of Diners Added On.</title>
+<link>https://www.entrepreneur.com/buying-a-franchise/olive-garden-brought-back-bottomless-pasta-and-sales-jumped-5-percent</link>
+<guid isPermaLink="false">4ab32d97c0579c6b8ceeb210ebf62f44eec5f0a14786390143d9b88000e5862f</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+<description>Darden Restaurant's CEO says the promotion followed a simple formula that any business owner can borrow.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/olive-garden-GettyImages-891459448.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/olive-garden-GettyImages-891459448.jpg" medium="image"/>
+</item>
+<item>
+<title>Aptos community approves post-quantum signatures with 100% support</title>
+<link>https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support</link>
+<guid isPermaLink="false">9540499fe5fc734be20b9f0902efefeab53a3e1d6eaeae0f8f1023ae633134b3</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 13:51:00 +0000</pubDate>
+<description>AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg" medium="image"/>
+</item>
+<item>
+<title>Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?</title>
+<link>https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move</link>
+<guid isPermaLink="false">91ff2cf3f47f8eb31c8e7531cd7549dc907486121584224ff15bda511d163e8c</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 13:35:36 +0000</pubDate>
+<description>Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M</title>
+<link>https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million</link>
+<guid isPermaLink="false">4ad408c378acebe274c3e031f6c80222bb14f73563e9e144c1ca118d8190b908</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 13:28:07 +0000</pubDate>
+<description>Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" medium="image"/>
+</item>
+<item>
+<title>'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase</title>
+<link>https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase</link>
+<guid isPermaLink="false">707e90abedac9f1284dbff3bb3220b50bfc4fc626a234772f1f9aa7a265a1927</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 13:27:48 +0000</pubDate>
+<description>Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/09/michael-saylor-bitcoin-nashville-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/michael-saylor-bitcoin-nashville-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>AI Scams Are on the Rise. Here’s How to Keep Your Business Safe.</title>
+<link>https://www.entrepreneur.com/business-news/ai-scams-are-on-the-rise-heres-how-to-keep-your-business-safe</link>
+<guid isPermaLink="false">ba3fc4d6df919dd37b84904ea2f51f11f8042677fe2c613b329b4c4b50802a36</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>AI is an amazing tool, but it’s also posing an unprecedented security threat. Here's how to protect your business before becoming a headline.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/protect-from-ai-scams-1226_g2304443816.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/protect-from-ai-scams-1226_g2304443816.jpg" medium="image"/>
+</item>
+<item>
+<title>Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards</title>
+<link>https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards</link>
+<guid isPermaLink="false">467271cd923bdfedcca4bd60892424d0402975a01654d3eaa39dacca4a93c6d1</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 12:53:55 +0000</pubDate>
+<description>The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg" medium="image"/>
+</item>
+<item>
+<title>Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote</title>
+<link>https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote</link>
+<guid isPermaLink="false">cb2b7dfb9870d777cd55168d8feec0a13c546b881ae9d3114e59a21c1e720506</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 12:48:18 +0000</pubDate>
+<description>Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-01-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-01-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Coinbase, Kakao Pay partner on Korean won stablecoin business</title>
+<link>https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin</link>
+<guid isPermaLink="false">63aea2bff23087280ac5924804dd4c434640b440a78f20ad80cf47bd7d437230</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 12:14:52 +0000</pubDate>
+<description>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" medium="image"/>
+</item>
+<item>
+<title>Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'</title>
+<link>https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation</link>
+<guid isPermaLink="false">edb49aad3b8b3c6d17f165058bdec4b83f0fe1f61b3ae41f71e5af005fdf63e2</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 10:37:09 +0000</pubDate>
+<description>"That phase is over," Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what "actually works."</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>US Senate confirms four new SEC, CFTC commissioners</title>
+<link>https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations</link>
+<guid isPermaLink="false">457ce861416fa22d5ec51614a1cf72c444db1f98e1174ca281dceae17b733c6d</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 10:32:11 +0000</pubDate>
+<description>The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" medium="image"/>
+</item>
+<item>
+<title>Late Ondo founder’s mother wins key ruling in battle for control: Report</title>
+<link>https://cointelegraph.com/news/ondo-founder-mother-win-battle-control</link>
+<guid isPermaLink="false">d6981006685e18df91b29e2f4768ec266d629bec9f135319a705885266ee7d1e</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 10:22:30 +0000</pubDate>
+<description>A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin slips below $46k after $900M in weekly ETF outflows</title>
+<link>https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows</link>
+<guid isPermaLink="false">72dbfa85745abf4bcf334342bcd452508301e619925c2b4b9a6ed17b3bc5d1b4</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 10:08:20 +0000</pubDate>
+<description>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" medium="image"/>
+</item>
+<item>
+<title>OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass</title>
+<link>https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass</link>
+<guid isPermaLink="false">9c158e8087f945e8389f7e0c90704ca9ad7c22403e1fcdc89257ce3282e5efb7</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 09:50:01 +0000</pubDate>
+<description>OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitget secures MiCA license in Austria, eyes European expansion</title>
+<link>https://cointelegraph.com/news/bitget-mica-austria-european-expansion</link>
+<guid isPermaLink="false">25e8fbb452b7fde79f1a8bb5a83b035d371db6cae7988a4babeefd4fcfc017ae</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+<description>Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg" medium="image"/>
 </item>
 <item>
 <title>Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate</title>
@@ -35,6 +365,17 @@
 <description>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" medium="image"/>
+</item>
+<item>
+<title>Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught</title>
+<link>https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught</link>
+<guid isPermaLink="false">517de5d141f029999ed2bdfc0a75482b34b9a3fbc44320df8dfac3f2eefe0a3b</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Sun, 20 Dec 2026 16:00:13 +0000</pubDate>
+<description>▶ Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you’ve ever heard of will eventually be hacked as AI finds new holes. He says decades-old institutions are full of tech debt, opaque systems and software maintained by a revolving door of engineers. Deschapell argues Bitcoin stands apart because it is open, fully auditable and visibly secure to anyone who checks. With stronger post-quantum protection, he believes Bitcoin could become a digital Switzerland as cyberattacks surge. Grab 1 of only 333 The Genesis Book 3rd Anniversary Edition packages now https://store.bitcoinmagazine.com/pages/the-genesis-book-3rd-anniversary Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 0:00 Every Bank Will Be Hacked 0:35 Introduction 1:21 What Hydra Host Does 3:29 The $100 Million Series A and Nvidia 5:04 Neo Clouds, GPU Loans and Financing Stress 9:10 Open Source vs. Frontier AI Models 13:34 Why Frontier Labs Have No Moat 15:46 The Real Moats: Compute and AI Harnesses 18:29 Anthropic, Lobbying and the Regulatory Moat 21:34 How AI Will Reshape Society 25:47 El Salvador’s Sovereign AI Cluster 30:28 Run Your Own AI Models 33:14 Quantum Fears and Renewed Bitcoin Development 36:31 Bitcoin as Digital Switzerland DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught first appeared on Bitcoin Magazine and is written by Mark Mason .</description>
+<enclosure url="https://img.youtube.com/vi/h9JMRnkdMD4/hqdefault.jpg" type="image/jpeg"/>
+<media:content url="https://img.youtube.com/vi/h9JMRnkdMD4/hqdefault.jpg" medium="image"/>
 </item>
 <item>
 <title>North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</title>
@@ -323,50 +664,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-whale-decrypt-style-02-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Waiting on AI Visibility Gets More Expensive Every Quarter — So Stop Delaying the Inevitable</title>
-<link>https://www.entrepreneur.com/business-news/waiting-on-ai-visibility-gets-more-expensive-every-quarter-so-stop-delaying-the-inevitable</link>
-<guid isPermaLink="false">fd138f81e881ceb23c84c5bccff00b0d3c4e5914fd9099148fbbf916cdacb1dd</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-<description>AI assistants now name brands when people ask what to buy. Those who fund that visibility early will build a lead against those who don't.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-visibility-1226_g2259137651.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-visibility-1226_g2259137651.jpg" medium="image"/>
-</item>
-<item>
-<title>I Used to Sit in the Investor’s Chair — Now I’m the CEO Raising the Money. Here Are 4 Questions to Ask When Seeking Funding.</title>
-<link>https://www.entrepreneur.com/building-a-business/i-used-to-sit-in-the-investors-chair-now-im-the-ceo-raising-the-money-here-are-4-questions-to-ask-when-seeking-funding</link>
-<guid isPermaLink="false">56a9ce529bdb0dbe2f46fa114573b7c0954feacdcbacf0481883e189feca0f01</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-<description>Here's what it takes to successfully raise capital today, according to an investor-turned-CEO.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/raising-money-questions-about-seeking-funding-1226-g-1074269758.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/raising-money-questions-about-seeking-funding-1226-g-1074269758.jpg" medium="image"/>
-</item>
-<item>
-<title>Pickles, Protein and Queso Skillets: These Were the Biggest Fast Food Menu Trends of 2026</title>
-<link>https://www.entrepreneur.com/buying-a-franchise/pickles-protein-and-queso-skillets-these-were-the-biggest-fast-food-menu-trends-of-2026</link>
-<guid isPermaLink="false">0ee823d0679482f33603b263e672153f15fe29cbfce83c02eb7746d3216d4537</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-<description>Even as diners cut back on eating out, chains like McDonald's, Applebee's and Cava kept experimenting.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/applebees-o-m-cheeseburger-queso-skillet-1226.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/applebees-o-m-cheeseburger-queso-skillet-1226.jpg" medium="image"/>
-</item>
-<item>
-<title>UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</title>
-<link>https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire</link>
-<guid isPermaLink="false">37ac5cf6a1ea30071b78dc355030254c7330a72da6a18a628e4967fb6623aab0</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 16:55:00 +0000</pubDate>
-<description>Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management called Waystone, the revised proposal for upgrading Bitcoin’s cryptography, “the best quantum news we’ve had this month” in an analysis published on X on Friday morning, arguing that dropping a built-in “Tripwire” made the plan easier to support. Bitcoin Core developer Pieter Wuille posted Waystone on the Delving Bitcoin forum on Thursday evening. It updates a Dec. 7 design from Antoine Poinsot and nine other developers. The Dec. 7 version built in a Tripwire meant to disable the new P-521 path if someone showed they could break a P-521 key, with SHRINCS backup branches required. “Ten days after the first draft, Bitcoin’s cryptography upgrade got smaller, less divisive and much easier to rally behind,” the firm wrote in its X Article, titled “The Tripwire Is Gone, and That’s Bullish for Bitcoin.” UTXO Management said it opposes freezing coins except as a last resort, and that the upgrade should help owners move to stronger keys without pulling the network into that fight. The biggest fight leaves the room The Tripwire “wasn’t a side detail,” UTXO Management wrote, because it pulled the conversation toward the freeze-and-burn debate, “the one argument in Bitcoin that never seems to end.” On Dec. 11, the authors of Hashcover , a smaller alternative, called the Tripwire a “complex, novel design with unclear motivations.” On Dec. 12, Bitcoin developer Greg Maxwell described a non-opt-in Tripwire as “an unacceptable concession to tokenomics fueled freeze proposals.” “Waystone listens,” the firm wrote. By removing the Tripwire and the expected disabling from the core proposal, it said, the authors left a design that people can judge on its cryptography. UTXO Management argued that this raises the odds of broad support for a proposal before the end-of-January draft deadline nine developers set on Dec. 3. Disagreement over P-521 remains. The Hashcover authors called P-521 “unnecessary at this time,” while Maxwell argued that a larger curve is “critical” and called P-521 “the obvious choice.” UTXO Management called that a debate about engineering tradeoffs, “and those are the kind Bitcoin actually knows how to settle.” A focus on the most urgent problem The second reason is a change in approach, the firm wrote, as Waystone focuses on getting stronger cryptography into Bitcoin and stops trying to solve the next migration at the same time. Waystone would add a new Pay-to-Merkle-Root output type, described in the draft BIP-360 , with addresses that start with “bc1z.” Each public key would carry a prefix byte naming its type: P-521 Schnorr, which has a larger safety margin than Bitcoin’s current secp256k1 curve but is not quantum-safe; SHRINCS, a hash-based post-quantum scheme in draft BIP-363; or a hybrid of the two. Any of the three could add a secp256k1 key. The design leaves out standalone secp256k1, ECDSA, and ML-DSA or other lattice-based schem</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" medium="image"/>
-</item>
-<item>
 <title>Chicago’s Byline Bank set to vault over $10B mark with 2 deals</title>
 <link>https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317</link>
 <guid isPermaLink="false">7a8ff00a2153def0ceb9865764e7d35e2e9a9dd969b9cdcf34f72b9e8d9af8ef</guid>
@@ -378,50 +675,6 @@
 <media:content url="https://imgproxy.divecdn.com/qvv_9jVUK-QIWgquTdEwycfbKFCv6Bf438BxXjiQyTs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjMyMjg2NzYwLmpwZw==.webp" medium="image"/>
 </item>
 <item>
-<title>Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</title>
-<link>https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone</link>
-<guid isPermaLink="false">af08a628ed6897cab55ec828ac1dbf694ba0cc751084630c2e71c0a56e508366</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 16:30:00 +0000</pubDate>
-<description>Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire A group of Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography, on Delving Bitcoin on Thursday evening. The revision drops a built-in “Tripwire” tied to a required post-quantum backup branch, a change the authors made after community pushback on a design the group shared on Dec. 7. Bitcoin Core developer Pieter Wuille posted the proposal under the name sipa at 5:16 p.m. ET, and co-author Matt Corallo shared it on X. “We received a lot of push-back on this approach, and a migration like this cannot go anywhere without consensus and adoption, so we are dropping that aspect,” the proposal says. What Waystone would add to Bitcoin Waystone would add a new output type called Pay-to-Merkle-Root (P2MR), the design described in the draft BIP-360 . In plain terms, a P2MR address locks coins to a tree of spending conditions, and public keys stay hidden until the coins are spent. Its scripts would use the same rules and opcodes as Taproot. Each public key would carry a one-byte tag showing which kind of key it is. Holders could choose three options: P-521, a larger elliptic curve, with 66-byte public keys and 131-byte signatures. It keeps the small signatures and familiar wallet features of today’s curve, but it is not quantum-safe. SHRINCS, a hash-based signature scheme described in draft BIP-363 whose security rests on SHA256. Its signatures run from 548 bytes, for signers that can keep track of state, to 5,777 bytes. A hybrid of P-521 and SHRINCS, which stays secure as long as one of the two holds. Each option could add a secp256k1 key, Bitcoin’s current curve, so a spend would need both signatures. There is no option to use secp256k1 on its own. The authors said any address starting with “bc1z” would mean “safe against a weakened secp256k1,” which would let anyone see on chain how many coins had moved to stronger cryptography. The authors chose P-521 because it is the largest standardized prime-field elliptic curve, and they said findings about the origins of its parameters make it “exceedingly unlikely” they contain hidden weaknesses. They passed on ML-DSA and other standardized post-quantum schemes, citing “the recent breakthrough in lattice-based cryptography” and the youth of non-hash-based systems. Waystone would arrive through a soft fork, a change that older nodes can accept. Why the Tripwire was dropped The Dec. 7 design , posted by Antoine Poinsot with nine other developers, split the new output into two kinds of branches. Branches secured by P-521 could be disabled in a future soft fork if P-521 came under threat, and a Tripwire would set the expectation of that shutdown. Wallets would have had to include a SHRINCS backup branch so coins stayed spendable. The group added a hybrid secp256k1 option to both kinds of branches on Dec. 8. Waystone removes that requirement. “That means backup SHR</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg" medium="image"/>
-</item>
-<item>
-<title>Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</title>
-<link>https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy</link>
-<guid isPermaLink="false">ae3ba8ca7c3eacd467a686005fa5f4f5bd38522a9b68efd086e19f75e50a9f18</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 15:45:00 +0000</pubDate>
-<description>Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ), the company behind Cash App, was charged Thursday with violating the Bank Secrecy Act and agreed to pay $964.4 million under a three-year deferred prosecution agreement, federal prosecutors in Manhattan announced , in a case that cites internal warnings that Cash App’s bitcoin features had become a channel for laundering fraud proceeds. The Manhattan U.S. Attorney’s Office and the Justice Department’s Criminal Division filed a one-count information charging Block with a willful failure to maintain an effective anti-money laundering program from November 2019 through March 2023. Block admitted the conduct in a statement of facts attached to the agreement . If Block meets the terms, prosecutors will move to dismiss the charge with prejudice after three years. “Block knowingly and willfully failed to implement an effective anti-money laundering program for years in order to maximize its profits,” Deputy U.S. Attorney Sean S. Buckley said in the announcement the office posted on X. “As a result, criminals used Cash App to commit fraud, launder money, and facilitate other serious offenses, like human trafficking and child exploitation.” What prosecutors say went wrong at Cash App According to the information, Cash App removed two controls in November 2019. One, “hardblock,” stopped terminated users from opening new accounts, and the other, “denylist propagation,” closed linked accounts. A compliance leader warned the removal “creates a major gap in our program.” The filing says Cash App set no limit on accounts per customer until January 2023. A December 2020 internal review found 269,431 accounts created that year using 2,305 Social Security numbers. By July 21, 2020, a compliance program manager estimated that Cash App had processed more than $2 billion in fraudulent state unemployment deposits, and in August 2020, the filing says, Cash App’s head of bitcoin wrote to another executive, “I mean we were FRAUD BOOSTING. Hundo p.” Bitcoin runs through the filing. In June 2019, a compliance program manager warned that weak monitoring of bitcoin transactions meant that by “allowing BTC deposits and withdrawals,” Cash App was becoming “the most optimal money laundering platform the world has ever seen.” A January 2021 sample found that about 53% of sampled Cash App bitcoin accounts were created with falsified or unverifiable IDs or selfies, and an internal estimate found that about 47% of peer-to-peer bitcoin volume from January 2022 to February 2023, totaling $423,958,224, was tied to customers whose accounts had been suspended or closed. Block’s response and the terms of the deal Block said in a blog post Thursday that it would pay about $764.4 million after the $200 million credit and that the agreement includes no monitor. “We take our commitment to protecting our customers seriously and continually work to strengthen the safety of ou</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" medium="image"/>
-</item>
-<item>
-<title>56% of U.S. Credit Unions Lost Members. Here’s How to Make AI an Asset, Not an Exposure.</title>
-<link>https://www.entrepreneur.com/business-news/tech/56-of-u-s-credit-unions-lost-members-heres-how-to-make-ai-an-asset-not-an-exposure</link>
-<guid isPermaLink="false">de37f15477e34a29aa72a09a40adffffb8444a7e7472838890f80a3bff1f1c16</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 15:30:00 +0000</pubDate>
-<description>Here are five questions that expose the AI-adoption gap, and a 180-day plan to close it.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-credit-unions-1226_g2226666583.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-credit-unions-1226_g2226666583.jpg" medium="image"/>
-</item>
-<item>
-<title>VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</title>
-<link>https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying</link>
-<guid isPermaLink="false">c485bd1df985d24f5a6803b572cf444fbeeca86651607c5a7d6013084b098fb4</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 14:49:21 +0000</pubDate>
-<description>Bitcoin Magazine VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation VanEck said aged bitcoin that moved during this month’s selloff looks like holders shifting coins to newer address types, not selling, and its head of digital assets research, Matthew Sigel, wrote on X on Thursday that a chart showing large holders piling into bitcoin was “Not accumulation.” VanEck’s Mid-December 2026 Bitcoin ChainCheck , published Thursday by Sigel and senior investment analyst Patrick Bush, found that 1.01 million BTC older than one year moved over 30 days, compared with 0.23 million BTC in the prior 30 days. About 37% of the movement came on Dec. 6. At 9:39 a.m. ET Thursday, on-chain analyst Joao Wedson posted an Alphractal chart on X and called it “ the largest Bitcoin accumulation by addresses holding between 10K and 100K BTC in the past decade.” Sigel quoted the post that afternoon. “Not accumulation. This is coins consolidating into new address types after the quantum/cryptography scare,” Sigel wrote. “Entity-adjusted, the 10K–100K cohort is up only ~35K BTC, not ~517K.” The distinction matters because address balances can jump when a holder moves coins from an old address into a new one, which a raw count of large addresses can read as buying. VanEck’s report makes the same point about aged coins. “It looks like a shift to newer address types, not selling,” the authors wrote. Why VanEck reads the moves as migration The report adjusts for coins moving between addresses owned by the same holder. On that measure, about 0.42 million BTC of aged coins moved, compared with 0.20 million BTC in the prior 30 days. The adjusted total is not a record, VanEck said. The 5-to-7-year age band led the gross measure, moving about 374,000 BTC, which the report called the largest 30-day total on record for that band. That band’s balance fell 335,000 BTC on Dec. 6, while bitcoin deposits to exchanges fell to about 37,000 BTC from 112,000 BTC the day before. Adjusted for entities, about 31,000 BTC moved from the band, which “points to holders shifting coins between their own addresses, most likely to newer address types that do not expose public keys, rather than depositing on exchanges to sell,” the authors wrote. They added that moving coins resets their age to zero, so the migration “will keep pulling supply out of the older bands and make aged-supply metrics a less reliable read on holder conviction until it runs its course.” The pattern matches moves by holders of older addresses. Wallets dormant since 2009 moved 800 BTC into newer address types in early December, and Binance moved $15 billion in bitcoin to quantum-safe addresses on Dec. 7. VanEck said about 33% of supply, or 6.6 million BTC, sits in outputs with an exposed public key, down from 35.6% the prior month. About 525,000 BTC left exposed outputs in 30 days, including about 400,000 BTC from exchange addresses that had been reused, which the report said fits the migration. Losses, liquidatio</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg" medium="image"/>
-</item>
-<item>
 <title>Bitget secures Dubai license for spot and margin crypto trading</title>
 <link>https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara</link>
 <guid isPermaLink="false">6fa22da36251d92e279b255b53a7e933db61af9857e39d9ef84d9a643d1b9702</guid>
@@ -431,17 +684,6 @@
 <description>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</title>
-<link>https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron</link>
-<guid isPermaLink="false">b03252092a26ecde4f87fe1103cdd4434d8fc949862d9f8d8bfd5b4c3dad46b7</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 14:03:57 +0000</pubDate>
-<description>Bitcoin Magazine Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates The bitcoin price fell below $44,000 on Friday morning, dropping to $43,773.67 at 8:30 a.m. ET, its lowest level since Wednesday evening, as Micron Technology shares slid in premarket trading after the chipmaker’s results and the Bank of Japan raised interest rates. Bitcoin price traded near $44,000 at 8:48 a.m. ET, down about 1.7% from its Thursday 7 p.m. ET close of a bitcoin price of $44,770.85. The morning low sits about 5.8% below Thursday’s high of $46,444.44 at 1:15 p.m. ET, when the price soared above $46,000 as Strategy and Strive shares jumped about 10%. The slide started Thursday evening, when bitcoin price fell to $44,453.11 at 6:40 p.m. ET. It recovered to $45,456.34 at 8:35 p.m. before dropping to $44,257.34 at 9:43 p.m. The price rose above $45,000 at 1:20 a.m. Friday, reaching a bitcoin price of $45,046.46, and stayed below $45,000 through the morning. A Bank of Japan hike and a Micron slide The Bank of Japan raised its policy rate to around 1.5% from around 1.25% on Friday in a 7-2 vote, its third increase this year and the first time since 1989 that the bank has raised rates three times in a single year, according to the BBC. The new rate is the highest since April 1995. “The Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation, in response to developments in economic activity and prices as well as financial conditions,” the bank said in its statement. The two dissenters, Toichiro Asada and Ayano Sato, wanted to keep rates unchanged. Governor Kazuo Ueda said at a news conference that the direction of policy was to keep increasing interest rates, the BBC reported. The yen weakened against the dollar after the decision. The dollar bought about 160.78 yen at 1 a.m. ET and about 161.60 yen at 8:48 a.m. ET. For years, investors have borrowed yen at low rates to buy higher-yielding assets, and a stronger yen can force those trades to unwind. Micron, the largest U.S. memory chipmaker, reported fiscal first-quarter revenue of $63.61 billion after the close Thursday, above the $62.12 billion analysts expected, and forecast about $68 billion for the current quarter. Its shares fell after the report, and traded at $802.45 in premarket action at 8:47 a.m. ET Friday, down 6.7% from Thursday’s close of $859.81. Micron CEO Sanjay Mehrotra cited “consumer market weakness” among factors that “have impacted our demand outlook,” Reuters reported. Nvidia fell 1.5% in premarket trading to $135.68 after jumping 11.8% on Thursday. U.S. stock futures slipped. S&amp;P 500 futures were down 0.3% and Nasdaq 100 futures were down 0.6% at 8:38 a.m. ET, compared with Thursday’s settlement. The 10-year Treasury yield stood at 4.981%, near Thursday’s 4.971%. Gold futures fell 2.1% to about $3,657 an ounce, and the dollar index rose 0.2% to 106.21. Bitcoin-linked stocks slide before the open Bitcoin treasury stocks lost p</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg" medium="image"/>
 </item>
 <item>
 <title>World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs</title>
@@ -554,50 +796,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg" medium="image"/>
 </item>
 <item>
-<title>Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K</title>
-<link>https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below</link>
-<guid isPermaLink="false">2d25d90779824e73f464ce8ac907dbe191176cd3c54babf7b0c2ee1c57600a68</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 07:24:15 +0000</pubDate>
-<description>Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" medium="image"/>
-</item>
-<item>
-<title>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</title>
-<link>https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade</link>
-<guid isPermaLink="false">2c580829c5cdc4c5c6dd4e852d7ab0a3bc7e0f01ab648f08803b24719c426c45</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 04:43:46 +0000</pubDate>
-<description>Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" medium="image"/>
-</item>
-<item>
-<title>Coinbase joins OKX in offering retail perpetual futures in Australia</title>
-<link>https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia</link>
-<guid isPermaLink="false">3ca05f948d5e7f229317ba1aa664622c85f7461f0d5ec745b8c026374de4755d</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 01:45:14 +0000</pubDate>
-<description>The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" medium="image"/>
-</item>
-<item>
-<title>Block agrees to $964M penalty over Cash App anti-money laundering failures</title>
-<link>https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures</link>
-<guid isPermaLink="false">0bb14b75c8bac81aff382ca3ebda22585750ac340f1ab52d583e2e954a2bfc7f</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Fri, 18 Dec 2026 00:18:02 +0000</pubDate>
-<description>Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" medium="image"/>
-</item>
-<item>
 <title>Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor</title>
 <link>https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach</link>
 <guid isPermaLink="false">d63a5b9a034a03d16349a2b91f1d7acf7d3d0e74192ae97dc657ddd13a42c304</guid>
@@ -620,17 +818,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Base forms quantum security group with Coinbase, Ledger and Uniswap</title>
-<link>https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap</link>
-<guid isPermaLink="false">b0806fe223971f4ad90fbdda2325e4d5cf43c34a06108d26ba03f9e2ffd7dcf2</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 21:44:08 +0000</pubDate>
-<description>The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png" medium="image"/>
-</item>
-<item>
 <title>Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China</title>
 <link>https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china</link>
 <guid isPermaLink="false">b188a96869ebd8bb0936f77e16b357e3bd22209152049cf28e15b9f5752ec22f</guid>
@@ -640,17 +827,6 @@
 <description>Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Japan’s megabanks near stablecoin trading approval: Report</title>
-<link>https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report</link>
-<guid isPermaLink="false">1d6aca4f9398e9bcaf56ef72ccc9ada1f137deff5ba48b47cde22a10246830ca</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 20:55:43 +0000</pubDate>
-<description>The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" medium="image"/>
 </item>
 <item>
 <title>Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack</title>
@@ -664,17 +840,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>S&amp;P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base</title>
-<link>https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base</link>
-<guid isPermaLink="false">7f4dce6d6dca8fa611bfb555a3f4f1411a742f099dc4b2802325aa86dc961aca</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 20:05:06 +0000</pubDate>
-<description>S&amp;P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" medium="image"/>
-</item>
-<item>
 <title>The SEC Just Blessed DeFi Lending—Without Writing a Rule</title>
 <link>https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule</link>
 <guid isPermaLink="false">3efe9068214c759e619f0460b50ea3c58de2ed4a73385f36b8bf89af3307a153</guid>
@@ -686,17 +851,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Russia, Brazil move to close gaps in crypto regulation</title>
-<link>https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation</link>
-<guid isPermaLink="false">9e124b90a3fccdb77e9af275f9b383d30470e692d4b4d0a8e213862257502b1e</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 18:45:33 +0000</pubDate>
-<description>Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" medium="image"/>
-</item>
-<item>
 <title>Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?</title>
 <link>https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming</link>
 <guid isPermaLink="false">7e70896a4e5a13c27dbaa7452710e6146749021e043ab8272f0067e889496686</guid>
@@ -706,17 +860,6 @@
 <description>Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin holds above $45K as tech stocks rally, ECB raises rates</title>
-<link>https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates</link>
-<guid isPermaLink="false">5db5f7c74c81dbd63368e90da58359c20e9961ca444369220890f79a2286b813</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 17:35:38 +0000</pubDate>
-<description>Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg" medium="image"/>
 </item>
 <item>
 <title>AI-enabled attacks top of mind for the Fed: Bowman</title>
@@ -739,17 +882,6 @@
 <description>JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.’s U.S. attorney said the bank didn’t break any laws.</description>
 <enclosure url="https://imgproxy.divecdn.com/DgClhMJZo7MLI_KkfhaJH7A-KXc-KkWa5E8cO7XaoC4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET0pfMl9rb1BpdVBpLmpwZw==.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/DgClhMJZo7MLI_KkfhaJH7A-KXc-KkWa5E8cO7XaoC4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET0pfMl9rb1BpdVBpLmpwZw==.webp" medium="image"/>
-</item>
-<item>
-<title>Crypto lobby resets Washington strategy as Democrats take Congress</title>
-<link>https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms</link>
-<guid isPermaLink="false">1a72d7a6f3bc119fcb868198dfe590d936d49e003dedd1c9903f9f1fe652bf35</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 17:12:06 +0000</pubDate>
-<description>With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow" medium="image"/>
 </item>
 <item>
 <title>Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO</title>
@@ -895,28 +1027,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>Warren escalates pressure on OCC’s Gould</title>
-<link>https://www.bankingdive.com/news/warren-occ-gould-world-liberty-trust-charter-trump/886039</link>
-<guid isPermaLink="false">237a4caa1ebd3d5c9a5e7a18d38f70f1292bccdd36aa7b8f6ccb770d33193665</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 16:13:36 +0000</pubDate>
-<description>“You went from being a cheerleader for Donald Trump to an accomplice for his corruption,” the senator told the comptroller over his agency’s conditional approval of a banking license for World Liberty Financial.</description>
-<enclosure url="https://imgproxy.divecdn.com/xBvrl_Pks1vDx4lJKmVqF7M1pQAzGIQKyl3ycfGGmEs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MTIyMjg1LmpwZw==.webp" type="image/jpeg"/>
-<media:content url="https://imgproxy.divecdn.com/xBvrl_Pks1vDx4lJKmVqF7M1pQAzGIQKyl3ycfGGmEs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MTIyMjg1LmpwZw==.webp" medium="image"/>
-</item>
-<item>
-<title>Chime names Intuit exec as next CFO</title>
-<link>https://www.bankingdive.com/news/chime-names-intuit-exec-as-next-cfo/886033</link>
-<guid isPermaLink="false">cf2a0c45afcae297422a18fb5ec211c6b75ea14e794ef837bfe0958b42d14daf</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 15:59:35 +0000</pubDate>
-<description>Adam Meister joins Chime as it gears up to obtain a U.S. banking license. The fintech gave Meister an equity award that would be worth $25.3 million over four years if company stock stays at par.</description>
-<enclosure url="https://imgproxy.divecdn.com/lGXzKwQQhkUSnUq492d-4lrjuYlqZzMmf8rZ8vBdvzY/g:nowe:64:0/c:2604:1471/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcxNDg4NzE0LmpwZw==.webp" type="image/jpeg"/>
-<media:content url="https://imgproxy.divecdn.com/lGXzKwQQhkUSnUq492d-4lrjuYlqZzMmf8rZ8vBdvzY/g:nowe:64:0/c:2604:1471/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcxNDg4NzE0LmpwZw==.webp" medium="image"/>
-</item>
-<item>
 <title>From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup</title>
 <link>https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup</link>
 <guid isPermaLink="false">a5b38b1684c6a9be6cb2be15d9d06958e408c6d0b944fc9baeec97ff680b3d1b</guid>
@@ -926,115 +1036,5 @@
 <description>The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>How engineers at American Express, U.S. Bank own AI work</title>
-<link>https://www.bankingdive.com/news/american-express-us-bank-ai-engineers/885955</link>
-<guid isPermaLink="false">5e1752816446c890350eab9eff72c3a153e3d803160a024b36d709393cfe9c9e</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 10:52:00 +0000</pubDate>
-<description>Accountability and judgment remain critical skills for engineers as their roles evolve toward managing AI outputs.</description>
-<enclosure url="https://imgproxy.divecdn.com/e4Eowent2Wrhn9WUCs_DL6nYVLlyqmzx_VtZJylvizE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzk5NS5qcGc=.webp" type="image/jpeg"/>
-<media:content url="https://imgproxy.divecdn.com/e4Eowent2Wrhn9WUCs_DL6nYVLlyqmzx_VtZJylvizE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNzk5NS5qcGc=.webp" medium="image"/>
-</item>
-<item>
-<title>xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead</title>
-<link>https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead</link>
-<guid isPermaLink="false">521463e0c56029d28057b822802e5cc6f489b1714ae8dbbbf0e387fb0e011752</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 22:32:00 +0000</pubDate>
-<description>The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/Streamer-em-Estilo-Quadrinhos-Pop-Art-gID_7.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/Streamer-em-Estilo-Quadrinhos-Pop-Art-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Zcash Is Preparing to Go Quantum-Resistant: Here's How</title>
-<link>https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet</link>
-<guid isPermaLink="false">ba0ce9e2a7f0af3f8326663417b7e65d31c9e88210244c7e9b7c40671ff81ccd</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 20:46:03 +0000</pubDate>
-<description>The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell</title>
-<link>https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips</link>
-<guid isPermaLink="false">258830f5168955af955289d18db62dd8696a500f64c66a256969613201c6f6d9</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 20:26:28 +0000</pubDate>
-<description>The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal</title>
-<link>https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal</link>
-<guid isPermaLink="false">237fd3809e2a965bca7088743ee8adee9b0af98761cdb748dc242feecaef8031</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 19:16:03 +0000</pubDate>
-<description>Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain</title>
-<link>https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain</link>
-<guid isPermaLink="false">3b3904474075ea4968098a06282f3cebce464806dc25c58c22244545575a7f1c</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 18:46:03 +0000</pubDate>
-<description>The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying</title>
-<link>https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying</link>
-<guid isPermaLink="false">b55052b85592fc93ad50f1c93676362bebadc8973bcdafd1d643fb0b36288a47</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 18:16:03 +0000</pubDate>
-<description>Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt</title>
-<link>https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt</link>
-<guid isPermaLink="false">e99458f62656cd435e46a44a3607acb5cad154de90cb61f769da2b695fab85c2</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 17:29:27 +0000</pubDate>
-<description>Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png" medium="image"/>
-</item>
-<item>
-<title>Bitcoin Is Now Down 64% From Its Peak: What Happens Next?</title>
-<link>https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next</link>
-<guid isPermaLink="false">07a336f1d2969b4b40e2c8afa1b29983186c679d8890bb8dd6ba06d597d29a16</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 17:15:36 +0000</pubDate>
-<description>Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps</title>
-<link>https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps</link>
-<guid isPermaLink="false">a84172c7d39564febca7ad670efb0fec349d58ea42595498a73cb89b49bc68cd</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Tue, 15 Dec 2026 15:54:09 +0000</pubDate>
-<description>The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 </channel></rss>
