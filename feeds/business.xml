@@ -4,6 +4,160 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy</title>
+<link>https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness</link>
+<guid isPermaLink="false">12e26593465d0792d8bc32bcb44897397dcfebad25cacda0eba0f1a405da170b</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 21:45:00 +0000</pubDate>
+<description>Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init, a research group building cryptographic protocols for Bitcoin, released EPOQUE on Tuesday, a redesigned witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes, which the team pitched as a path to post-quantum private transfers on Bitcoin. Witness encryption lets anyone lock a secret, such as a bitcoin signing key, behind a mathematical statement. Anyone who holds a valid proof, called a witness, that the statement is true can unlock the secret, while nobody else can. The idea promises private payments and complex spending rules on Bitcoin without trusted operators or changes to the network’s rules, but the encrypted files it produces, called ciphertexts, have been impractical for real-world use. “Introducing EPOQUE: the first implementable witness encryption scheme with a clearly defined and viable path to post-quantum security,” Alloc Init wrote on X at 10:23 a.m. ET. The 59-page paper lists nine authors: Lev Soukhanov, Yaroslav Rebenko, Muhammad El Gebali, Mikhail Komarov, Handan Kilinc-Alper, Michel Abdalla, Patrick Towa, Markus Schofnegger and Nicholas Brandt. How witness encryption serves Bitcoin Alloc Init builds Bitcoin PIPEs, which use witness encryption to lock a bitcoin signing key behind a chosen condition. When someone supplies a valid zero-knowledge proof that the condition holds, the key can be recovered and used to sign a standard Bitcoin transaction. Without that proof, no signature exists and no spend follows, and the network checks an ordinary signature without learning the underlying condition. The team plans to use PIPEs to move bitcoin into and out of Shielded Bitcoin , its proposal for private transfers on the Bitcoin base layer that hides senders, receivers and amounts. “EPOQUE paves the way for post-quantum Shielded Bitcoin, designed by [[alloc] init] for fully shielded private transfers and custody on Bitcoin with no trusted third parties, bridge operators, L2s, or soft forks,” the group wrote on X. The size of the ciphertext decides whether any of that can run outside a research paper. Alloc Init’s prior design produced ciphertexts estimated at 338 terabytes for a benchmark built on the BN254 pairing curve. EPOQUE reduces that estimate to 0.80 terabytes, a reduction of 420 times, the team said. Fixing the schemes that broke EPOQUE follows a setback for the team. Alloc Init opened a public challenge program in May inviting outside researchers to attack its arithmetic witness encryption design, and on May 27 a submission described a commutator-based attack that broke both that scheme and the 2020 design it built on. The attacks used tensor flattenings, a method that rearranges the encrypted data into large tables of numbers whose structure can leak the hidden message. EPOQUE answers with three countermeasures: one that adds extra pieces of data to hide that structure, one t</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Alloc-Init-Releases-EPOQUE-Witness-Encryption-for-Post-Quantum-Bitcoin-Privacy.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Alloc-Init-Releases-EPOQUE-Witness-Encryption-for-Post-Quantum-Bitcoin-Privacy.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade</title>
+<link>https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes</link>
+<guid isPermaLink="false">d05bd2f26ded34e1c1caa86d15858481e606d2ea31df8c8338cd934d20fcf9e7</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 21:02:05 +0000</pubDate>
+<description>Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography research notes marked “By Claude” on GitHub on Tuesday, including a 17-chapter review of a design for upgrading Bitcoin’s cryptography that Antoine Poinsot and nine collaborators posted on Dec. 7, as developers work on defenses against quantum attacks. The repository, anthropics/crypto-notes , holds folders numbered 000001 through 000222, and each note’s main page opens with the line “By Claude.” The “Initial release” commit, authored by an account named Claude, is dated 1:49 p.m. ET. The repo describes its contents as “rough notes and working ideas related to cryptography research,” presented “as is.” Anthropic’s main account on X had not posted about the release by Tuesday afternoon. Note 000011 , titled “Notes on a design for a Bitcoin cryptography upgrade,” says it “asks what it takes for the design’s mechanisms to do what the authors intend.” The Dec. 7 design proposes a new kind of Bitcoin output that can be spent through one of several scripts, called leaves. An everyday leaf uses small signatures on the elliptic curve P-521, and a permanent backup leaf uses SHRINCS, a post-quantum scheme built from SHA-256. The design expected wallets to give every output a backup so that a future soft fork could disable the P-521 leaves “without confiscation.” A rule called the Tripwire would have disabled those leaves if anyone spent from one public P-521 key whose secret nobody knows. What the Claude note finds The note says a backup leaf is enough for a single owner, who would pay higher fees after disabling, but not for contracts shared by two or more parties. In a payment channel, each party can withdraw on its own because the other signed an exit transaction in advance, and that signature works for one leaf. “If they signed only for the ECC leaf and it is disabled, either party can freeze the other’s money,” the note says. The note proposes a “cover condition”: whenever a party relies on a transaction confirming through an everyday leaf, it must be able to complete the same transaction through a backup leaf, unaided and without giving others a new way to spend. The note builds a Lightning-style channel that meets the condition. A wallet could opt out of the Tripwire, the note says, crediting the idea to Luke Childs. A wallet could put a hybrid of SHRINCS and P-521 in its backup leaf and publish the SHRINCS secret, leaving the P-521 key able to spend through a permanent leaf. “So as long as hybrids are permanent, the Tripwire is in effect optional,” the note says. After disabling, the opt-out would cost a sixth of what a stateless backup costs to spend, the note says, and nodes cannot tell a secret published on purpose from one leaked by mistake. A backup leaf can spend coins from the first day, the note warns. If a hardware wallet checked the everyday leaf and trusted its connected computer for the backu</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg" medium="image"/>
+</item>
+<item>
+<title>Gemini expands prediction market business as crypto trading slows</title>
+<link>https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows</link>
+<guid isPermaLink="false">c5c62d602babca493c6e351d307cedaf482d130a711227969d35b1570778b5a7</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 20:29:20 +0000</pubDate>
+<description>Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png" medium="image"/>
+</item>
+<item>
+<title>Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins</title>
+<link>https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins</link>
+<guid isPermaLink="false">9607f79831e389366b9c13d3168d15772d63a4810b30348bf7cfd42fa445151c</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 20:24:03 +0000</pubDate>
+<description>Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Stripe said Monday that Bridge National Trust Bank received final approval from the Office of the Comptroller of the Currency (OCC) to operate as a federal national trust bank, putting Stripe’s stablecoin business under federal supervision before the GENIUS Act takes effect on Jan. 18, 2027. Bridge National Trust Bank is a new entity and a subsidiary of Bridge, the stablecoin infrastructure company Stripe acquired for $1.1 billion . The bank will offer U.S. dollar-backed stablecoin issuance and custodial wallets for stablecoins, and it will let eligible developers and their customers buy, sell and convert between fiat and supported stablecoins, Stripe said. “Final approval provides a federally supervised foundation for developers to build with stablecoins at scale,” Bridge said in a blog post. Bridge said it will move its new and existing stablecoin issuance activities to the bank in the coming weeks. The OCC’s final approval letter , dated Dec. 18, authorized the organizers to open the bank on Monday, Dec. 21. What the OCC approval covers The OCC granted Bridge preliminary conditional approval on Feb. 12, 2026, and the final letter says the organizers met all of the preopening requirements tied to that decision. The letter grants “final conditional approval” of the charter and approves the bank’s plan to exercise fiduciary powers, including digital asset custody in a fiduciary capacity at opening. The final letter describes a smaller opening plan than the February decision. Bridge asked for a reduction in its opening-day activities, a phased approach to customer onboarding and a delayed rollout of its reserve management and trustee services to unaffiliated third parties, and the OCC said it had no objection. Before the bank can start reserve management and collateral trustee services for outside stablecoin issuers, it must seek supervisory non-objection with at least 60 days’ notice. The approval comes with capital and liquidity conditions that stay in effect during the bank’s first three years of operation. The bank must keep at least $45 million in tier 1 capital, with the greater of half its tier 1 capital or $22.5 million held in eligible liquid assets. It must hold 180 days of operating expenses in eligible liquid assets, and that amount cannot count toward the first requirement. The OCC tied the charter to the federal stablecoin law. If needed, the bank must conform, cease or divest its proposed activities, including stablecoin issuance and redemption, to comply with the GENIUS Act and the OCC’s implementing regulations. The letter approves the bank’s planned transfer of existing stablecoin issuance activities, including reserve assets and liabilities, from its affiliate Bridge Building Inc. From a $1.1 billion deal to federal supervision Stripe agreed to buy Bridge in October 2024 in a deal valued at $1.1 billion and completed the purchas</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Supreme-Court-Ends-Custodia-Banks-Fight-for-a-Fed-Master-Account-Leaving-the-Fed-Free-to-Deny-Crypto-Banks-Access.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Supreme-Court-Ends-Custodia-Banks-Fight-for-a-Fed-Master-Account-Leaving-the-Fed-Free-to-Deny-Crypto-Banks-Access.jpg" medium="image"/>
+</item>
+<item>
+<title>Nomura’s crypto trading freeze sends staff to padel courts: Report</title>
+<link>https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report</link>
+<guid isPermaLink="false">9b385a52ac90b26e65907169def1652d4cf191509cc8a44c673e40fe94c3b9db</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 19:45:13 +0000</pubDate>
+<description>Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png" medium="image"/>
+</item>
+<item>
+<title>CoinDesk sale talk surfaces 3 years after Bullish takeover</title>
+<link>https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover</link>
+<guid isPermaLink="false">09ec6a3a9bc4d6db07395a10c1ed06652df84c2136d78ab58706d3a7f6bb1009</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 19:22:24 +0000</pubDate>
+<description>The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" medium="image"/>
+</item>
+<item>
+<title>VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout</title>
+<link>https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act</link>
+<guid isPermaLink="false">6fd6f6538e209b12a49783e554fec8bf5055a6050b32e6504a0941740867c18f</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 19:09:44 +0000</pubDate>
+<description>The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png" medium="image"/>
+</item>
+<item>
+<title>Five of the Best-Performing Crypto Stocks of 2026</title>
+<link>https://decrypt.co/385506/five-best-performing-crypto-stocks-2026</link>
+<guid isPermaLink="false">58dde54844ba7746d897ec319b8b7bf266fc540410519cd47dbf4e725dfa1722</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 19:01:02 +0000</pubDate>
+<description>Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>Consumer Brands Can’t Price Their Way to Growth Anymore. Here’s Where It Has to Come From Instead.</title>
+<link>https://www.entrepreneur.com/building-a-business/consumer-brands-cant-price-their-way-to-growth-anymore-heres-where-it-has-to-come-from-instead</link>
+<guid isPermaLink="false">52754dc6e77f695b5908d7cf5c275415c285d6f729ea919baa38d4287eb35736</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<description>Consumer brands must rethink pricing, promotions and trade spending to win back volume and drive profitable growth.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/consumer-brands-pricing-1226_g2214247693.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/consumer-brands-pricing-1226_g2214247693.jpg" medium="image"/>
+</item>
+<item>
+<title>Does Your AI Strategy Stop at the Chatbot? You’re Missing These 4 Wins Behind the Scenes.</title>
+<link>https://www.entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes</link>
+<guid isPermaLink="false">a61facfc43845bc878539b13f27cdc75009928fb658284813f223e78f009f1b6</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+<description>AI doesn’t have to be customer-facing to improve the customer experience. Here's what you may be overlooking.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/chatbot-ai-strategy-1226-g-2222588489.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/chatbot-ai-strategy-1226-g-2222588489.jpg" medium="image"/>
+</item>
+<item>
+<title>KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027</title>
+<link>https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on</link>
+<guid isPermaLink="false">cfadeeb30a424d5d72bbb49241b40e827c1671cc972668042262a6d0cb1525f0</guid>
+<source>Bitcoin Magazine</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 17:23:27 +0000</pubDate>
+<description>Bitcoin Magazine KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027 Keefe, Bruyette &amp; Woods downgraded Coinbase (COIN) to market perform from outperform and cut its price target to $104 from $221 in a note Monday, CNBC reported Tuesday, citing “cryptographic uncertainty” that keeps the firm sidelined on digital assets for 2027. KBW analyst Stephen Glagola framed the call around the risk that artificial intelligence could speed up attacks on the cryptography that secures bitcoin. “Cryptographic uncertainty keeps us sidelined on digital assets for 2027… although there has been no confirmed break of Bitcoin’s underlying cryptography, subsequent optimization of an initial mathematical breakthrough, potentially accelerated by AI, could shorten the timeline to a practical attack,” Glagola wrote. Coinbase shares fell 3.8% to $93.19 at 12:06 p.m. ET Tuesday, down from Monday’s close of $96.83, according to Yahoo Finance . The stock has lost 53.7% from its Sept. 22 close of $201.07, and the new target sits 12% above Tuesday’s price. Glagola said Coinbase remains the “preeminent digital asset franchise and the greatest potential beneficiary of a sustained recovery,” although “its higher activity sensitivity and premium valuation make the near-term risk/reward less compelling” in the current climate. Coinbase earns a large share of its revenue from the fees it charges on users’ crypto transactions, which ties its results to trading activity. Why KBW cites cryptographic risk CNBC said a spate of suspected AI-assisted cyberattacks targeting U.S. government agencies and major banks has stoked fears that AI could be used to hack bitcoin and other networks considered secure. Over the past three months, those concerns have pushed the bitcoin price down 48%, CNBC said, while Coinbase shares slid 52%. The note previewed KBW’s 2027 outlook for digital assets and AI infrastructure. Growing cryptographic headwinds have increased the risk premium on digital assets, leading the firm to shift from its constructive cycle outlook, Glagola wrote, according to TheFly. KBW expressed guarded optimism that Bitcoin and other major layer-1 networks can complete their post-quantum and AI migrations before a practical attack emerges. The firm expects that transition to take 2027 at a minimum, with the uncertainty weighing on investor confidence and making any recovery in activity on the exchanges and custodians it covers gradual, TheFly reported. A 14-month bear market for bitcoin would have looked like a buying opportunity in a typical cycle, Glagola noted, but AI-driven security risks could extend the downturn, Benzinga reported. “While COIN remains the preeminent digital asset franchise, we expect investors to focus on 2027 earnings power rather than underwrite to normalized 2028+ earnings until there is greater clarity around PQAI migration and the l-t impact on digital asset activity,” he wrote. KBW sees pressure beyond trading. “We also s</description>
+<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg" type="image/jpeg"/>
+<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg" medium="image"/>
+</item>
+<item>
+<title>Bitcoin holds near $45K as chip stocks fall, investors await US inflation data</title>
+<link>https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data</link>
+<guid isPermaLink="false">803347d768834633bb0db2b9984790c969aeee160a5c47725ebd517be66fe600</guid>
+<source>Cointelegraph</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 17:15:35 +0000</pubDate>
+<description>Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.</description>
+<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg" type="image/jpeg"/>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg" medium="image"/>
+</item>
+<item>
+<title>Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI</title>
+<link>https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai</link>
+<guid isPermaLink="false">bea3c9d6cc26b199360e19f36716e1f2d35d82c3ebdf627e62b7acaadba68671</guid>
+<source>Decrypt</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 17:01:03 +0000</pubDate>
+<description>OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.</description>
+<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/03/ai-agents-decrypt-style-gID_7.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/03/ai-agents-decrypt-style-gID_7.jpg" medium="image"/>
+</item>
+<item>
+<title>A bank exec who’s also a Super Bowl champion</title>
+<link>https://www.bankingdive.com/news/a-bank-exec-whos-also-a-super-bowl-champion/886590</link>
+<guid isPermaLink="false">8f6991f241c84b261c12abb03e908e2d2ff3061628c7fffe3cfca67494b1add7</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 17:00:31 +0000</pubDate>
+<description>Tory Nixon won the National Football League’s biggest game. Now, he calls winning commercial business for Columbia Bank “as good as it gets.”</description>
+<enclosure url="https://imgproxy.divecdn.com/lXXTr1kAKynHyacKXw5bokVx6na1R1sk1IyNfDKromw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mb290YmFsbF9nZW5lcmljLmpwZw==.webp" type="image/jpeg"/>
+<media:content url="https://imgproxy.divecdn.com/lXXTr1kAKynHyacKXw5bokVx6na1R1sk1IyNfDKromw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mb290YmFsbF9nZW5lcmljLmpwZw==.webp" medium="image"/>
+</item>
+<item>
 <title>Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet</title>
 <link>https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet</link>
 <guid isPermaLink="false">e1e4e7b7e8bf0e34bf4b053e69f42d89d9ce974332d706e73d42ba9b7e9bebd7</guid>
@@ -13,6 +167,17 @@
 <description>The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>Peak Performance Is a Trap. Here’s Why Entrepreneurs Need Sustainable High Performance Instead</title>
+<link>https://www.entrepreneur.com/building-a-business/peak-performance-is-a-trap-heres-why-entrepreneurs-need-sustainable-high-performance-instead</link>
+<guid isPermaLink="false">3417e37b72c7e970082ad1eb95fb39b21271bb0d9f42b4f244f65a8ffd74a223</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+<description>Entrepreneurs are often encouraged to push themselves to achieve peak performance. But reaching your highest level of performance and sustaining excellence over decades are different challenges.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/peak-performance-trap-1226-g-2284022675.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/peak-performance-trap-1226-g-2284022675.jpg" medium="image"/>
 </item>
 <item>
 <title>South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit</title>
@@ -37,6 +202,17 @@
 <media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/12/DOJ-Seizes-48-Web-Domains-Used-in-Crypto-Ponzi-Scheme-Targeting-Americans.jpg" medium="image"/>
 </item>
 <item>
+<title>Stripe’s Bridge lands bank charter</title>
+<link>https://www.bankingdive.com/news/stripes-bridge-lands-bank-charter/886595</link>
+<guid isPermaLink="false">537e3a812d743039c71c8336cdb8b0be1410c0e2584ef8707314166cea3a0c2f</guid>
+<source>Banking Dive</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 15:33:00 +0000</pubDate>
+<description>The stablecoin infrastructure firm received final approval for a national trust charter from the Office of the Comptroller of the Currency this week.</description>
+<enclosure url="https://imgproxy.divecdn.com/RT07WoYyaf6ocIPcIPF3b0ZtbFLoz7v8PRFelN-C4WE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgzNTM4MzYzXzEuanBn.webp" type="image/jpeg"/>
+<media:content url="https://imgproxy.divecdn.com/RT07WoYyaf6ocIPcIPF3b0ZtbFLoz7v8PRFelN-C4WE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgzNTM4MzYzXzEuanBn.webp" medium="image"/>
+</item>
+<item>
 <title>'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K</title>
 <link>https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k</link>
 <guid isPermaLink="false">d3dde49dfee18fdec4eb31af25d65dbaeac9d13aa09028eb70b38ec93ceb2d6b</guid>
@@ -46,6 +222,17 @@
 <description>Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-26-gID_7.png" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-26-gID_7.png" medium="image"/>
+</item>
+<item>
+<title>‘Shocked and Saddened’: Why Nike Terminated a Lifetime Deal With This NBA Star After 20 Years</title>
+<link>https://www.entrepreneur.com/business-news/shocked-and-saddened-why-nike-terminated-a-lifetime-deal-with-this-nba-star-after-20-years</link>
+<guid isPermaLink="false">a3c9da69252465bdd3b774377a5a98c7f6a884e653e2e043dc0d4fda8533d5a1</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 15:15:00 +0000</pubDate>
+<description>The Houston Rockets forward calls Nike's decision "heartbreaking." Will LeBron James be next?</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/nba-kevin-durant-1226-g-2310322012.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/nba-kevin-durant-1226-g-2310322012.jpg" medium="image"/>
 </item>
 <item>
 <title>BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger</title>
@@ -59,6 +246,50 @@
 <media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Galaxy-GLXY-Commits-5-Million-to-Prepare-Bitcoin-for-the-Quantum-Threat.jpg" medium="image"/>
 </item>
 <item>
+<title>The 7 Things I Do Every December to Set My Business Up for the Year Ahead</title>
+<link>https://www.entrepreneur.com/growing-a-business/the-7-things-i-do-every-december-to-set-my-business-up-for/500700</link>
+<guid isPermaLink="false">783f9bc4cdd9411ad5ee4d474629f72741a92c3687c1617543cab49676ae1395</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+<description>From forecasting to sending gifts, this process has kept me focused on the future.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2025/12/1766760869-set-up-your-business-year-ahead-1225-g2238714046.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2025/12/1766760869-set-up-your-business-year-ahead-1225-g2238714046.jpg" medium="image"/>
+</item>
+<item>
+<title>Applebee’s Owner Is Using a ‘Poison Pill’ to Fend Off Buyers. It Might Not Work.</title>
+<link>https://www.entrepreneur.com/buying-a-franchise/applebees-owner-is-using-a-poison-pill-to-fend-off-buyers-it-might-not-work</link>
+<guid isPermaLink="false">5a2bd947201d69197d43f2da1aa35900f7d0b1611e219b8ad3486c4a973c2e01</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+<description>Activist investor Engaged Capital has built a 4.9% stake in Dine Brands and says the company shouldn't ignore takeover offers.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/applebees-1226-g-2285933117-.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/applebees-1226-g-2285933117-.jpg" medium="image"/>
+</item>
+<item>
+<title>Speed in Business Is Overrated. Here’s What Actually Wins Long Term.</title>
+<link>https://www.entrepreneur.com/building-a-business/speed-in-business-is-overrated-heres-what-actually-wins-long-term</link>
+<guid isPermaLink="false">e1326adc5c38009b67025592340301b0098965c45f242698451fe7c0a9660c3b</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 14:50:00 +0000</pubDate>
+<description>Resisting the rush may be the best way to get there on time.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/speed-in-business-1226-g-2274464390.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/speed-in-business-1226-g-2274464390.jpg" medium="image"/>
+</item>
+<item>
+<title>Culture Is the Only Advantage You Can’t Buy. Here’s How My Company Built It.</title>
+<link>https://www.entrepreneur.com/building-a-business/culture-is-the-only-advantage-you-cant-buy-heres-how-my-company-built-it</link>
+<guid isPermaLink="false">c1e719ee1e3284092c197418b0fbdaa3389782febd57facc025682bd5bd01469</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 14:45:00 +0000</pubDate>
+<description>Hire for attitude and develop the talent to establish a culture people believe in.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/workplace-culture-1226-g-2199879207.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/workplace-culture-1226-g-2199879207.jpg" medium="image"/>
+</item>
+<item>
 <title>Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022</title>
 <link>https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads</link>
 <guid isPermaLink="false">a5fc8975f471b60849e8c6d5fa00570f8c31517dfc4d0295d1cfbd597751f97a</guid>
@@ -70,6 +301,17 @@
 <media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Surges-Above-64000-as-Nvidia-Reinstates-CEO.jpg" medium="image"/>
 </item>
 <item>
+<title>A Reporter Gave AI Agents $1,000 to Trade Stocks. The Bots Lost a Third of It.</title>
+<link>https://www.entrepreneur.com/business-news/a-reporter-gave-ai-agents-1000-to-trade-stocks-they-lost-a-third-of-it</link>
+<guid isPermaLink="false">769669bc4f51794d3e4cac6a1d3e688b025f66afef11cc1a08353290008d698b</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 14:25:00 +0000</pubDate>
+<description>What happened when four AI agents managed a reporter's portfolio? Only the most boring index made money.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-stock-trading-1226-g-1499936029.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-stock-trading-1226-g-1499936029.jpg" medium="image"/>
+</item>
+<item>
 <title>USDC issuer Circle commits $300M to Arc derivatives deal with Variational</title>
 <link>https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal</link>
 <guid isPermaLink="false">ba421af362ea56cf5f993f94b6e3f14df703169f75729942b5a7c0728e50682c</guid>
@@ -79,6 +321,17 @@
 <description>Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png" medium="image"/>
+</item>
+<item>
+<title>How a Family Takeout Business Grew Into 6 Restaurants and Won Over Gordon Ramsay</title>
+<link>https://www.entrepreneur.com/building-a-business/gordon-ramsay-family-restaurant-business-takeout-mohammed-saleem-daata</link>
+<guid isPermaLink="false">4919f5df94c139ca1c4cf54975da17d53cd02dddadfb759042f464611d61444b</guid>
+<source>Entrepreneur</source>
+<category>business</category>
+<pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
+<description>Mohammed Saleem put his savings into a small takeout spot and remembers sleeping on the floor upstairs after closing. Today his family runs six restaurants, and Gordon Ramsay came in for dinner and asked to meet him.</description>
+<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-at-12.52.31-PM.jpg" type="image/jpeg"/>
+<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-at-12.52.31-PM.jpg" medium="image"/>
 </item>
 <item>
 <title>Here’s what happened in crypto today</title>
@@ -257,28 +510,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg" medium="image"/>
 </item>
 <item>
-<title>AI Is Taking Over the Work That Trains Future Leaders. Here’s How to Fill the Gap.</title>
-<link>https://www.entrepreneur.com/building-a-business/ai-is-taking-over-the-work-that-trains-future-leaders-heres-how-to-fill-the-gap</link>
-<guid isPermaLink="false">1ec511b213a449e10dbc12e640b82402d1308f53335fd0e17c35b8d6eee21444</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>If AI handles the tasks that once built judgment, leaders need a new plan for developing entry-level employees.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-train-future-leaders-1226-g-1403226509.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-train-future-leaders-1226-g-1403226509.jpg" medium="image"/>
-</item>
-<item>
-<title>Our Christmas Experience Had a Million-Person Waitlist This Season. Here’s How We Turned Demand Into Growth.</title>
-<link>https://www.entrepreneur.com/building-a-business/our-christmas-experience-had-a-million-person-waitlist-this-season-heres-how-we-turned-demand-into-growth</link>
-<guid isPermaLink="false">5a647c4afa6e99ea640188beae48108fd1c21c2e104dfdf38c87c2ebdfb3d769</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>When demand outgrows your capacity, the answer isn't always a bigger venue.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/waitlist-1226-g-1739222675.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/waitlist-1226-g-1739222675.jpg" medium="image"/>
-</item>
-<item>
 <title>Bangladesh banks begin restoring online services after cyberattack fears</title>
 <link>https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears</link>
 <guid isPermaLink="false">b4b6c17ec78d6ffa094bccd303c8df52c72293f7151a8fb6dca82338845abf7d</guid>
@@ -312,17 +543,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png" medium="image"/>
 </item>
 <item>
-<title>What More Grads Are Doing Instead of Waiting for a Job Offer</title>
-<link>https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer</link>
-<guid isPermaLink="false">fda4c3e7a7071339bf0dac407309dce7ef0d5d442a81644c3419e268257cd52f</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 22:00:00 +0000</pubDate>
-<description>More new graduates are starting businesses, and testing an idea in six months doesn't mean giving up the job search.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/graduates-starting-business-1226-g-1003736120.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/graduates-starting-business-1226-g-1003736120.jpg" medium="image"/>
-</item>
-<item>
 <title>US Congress passes bill to ban prediction market bets on war, death</title>
 <link>https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death</link>
 <guid isPermaLink="false">185cb820197663781c0dcc6574f668d87ed94f7fbf1e55d595aafb2b5f0641d2</guid>
@@ -345,17 +565,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" medium="image"/>
 </item>
 <item>
-<title>Coinbase CTO Responds to Bitcoin AI &amp; Quantum Threats | Rob Witoff</title>
-<link>https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff</link>
-<guid isPermaLink="false">45c3df71dbf2e62d36349bfb8373caae4e0cf9a4afd4b7fcd499660dc08ab5b1</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 21:00:24 +0000</pubDate>
-<description>▶ Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI &amp; Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. He says 92% of the Bitcoin Coinbase stores now sits in quantum-safe, single-use outputs, with the rest expected by the end of January. Witoff warns the biggest risk would be rushing the upgrade instead of letting the community land on the right proposal. He also explains why AI is the best tool defenders have ever had, with Coinbase scanning every line of code it ships. Cash App: For a limited time, new customers can get $21 added to their balance. Just use the code BMTV21 when you sign up, and send at least $5 to a friend in the first two weeks. Terms apply. Bitcoin services by Block, Inc. See the Bitcoin disclosures at cash.app/legal/podcast. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 0:00 Coinbase’s View of the Quantum Threat 1:34 Quantum-Safe Storage and NIST Standards 2:52 Working With Bitcoin Core on BIP 360 5:06 The Hardest Hurdles: 92% Quantum-Safe and Cold Storage 7:20 Two Competing Bitcoin Upgrade Proposals 8:45 Coinbase’s Shift to Agentic Finance 12:28 Running Engineering With More AI Agents Than Staff 14:45 Will a Bitcoin Upgrade Be Bullish for Price? 17:46 AI as a Tool for Securing Software DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post Coinbase CTO Responds to Bitcoin AI &amp; Quantum Threats | Rob Witoff first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/JRBzpgd3yBY/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/JRBzpgd3yBY/hqdefault.jpg" medium="image"/>
-</item>
-<item>
 <title>JPMorgan extends blockchain deposit services to Japanese lenders: Report</title>
 <link>https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders</link>
 <guid isPermaLink="false">dae600a001bb02eee7b75eb6e784e217ae5eb722e21572fb1301e7c511cef7d4</guid>
@@ -365,28 +574,6 @@
 <description>The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png" medium="image"/>
-</item>
-<item>
-<title>David Zell: Anthropic’s Dangerous Power Games Risk the World</title>
-<link>https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world</link>
-<guid isPermaLink="false">92059e6a05561a389af70219c1d7b825d678694f5ae251899385d166337ba29c</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 20:18:06 +0000</pubDate>
-<description>▶ Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic’s new policy shows how much power a few AI companies hold over the tools people rely on. The company will block outside researchers from using future Claude models to train new AI systems, which Zell calls one of the strongest arguments yet for open-weight models. He says Americans increasingly need AI but can only rent it, leaving private companies with a tremendous concentration of power. Zell also explains why Bitcoin developers were left out of AI security briefings. Bitkey: Download Bitkey today and use our promo code BMTV to get 10% off the second-generation Bitkey at https://bitkey.world/BMTV . This episode is sponsored by Bitkey. Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience. Partner with us: https://bitcoinmagazine.com/bmtv Chapters: 0:00 Anthropic’s Policy on Training With Claude 1:03 Open Weights and the Concentration of Power 2:36 Lobbying, Export Controls and Defining Safety 3:59 Why Renting AI Is a Risk 6:20 The Free Minds Amendment and Freedom of Thought 9:46 Open-Weight Models and Global AI Sovereignty 11:43 Bitcoin Developers Left Out of AI Security Briefings 16:53 2027 Outlook: The TRACE Act and AI Regulation DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions. This post David Zell: Anthropic’s Dangerous Power Games Risk the World first appeared on Bitcoin Magazine and is written by Patrick Green .</description>
-<enclosure url="https://img.youtube.com/vi/LAHggOQy5I8/hqdefault.jpg" type="image/jpeg"/>
-<media:content url="https://img.youtube.com/vi/LAHggOQy5I8/hqdefault.jpg" medium="image"/>
-</item>
-<item>
-<title>How Meta Can Help B2B Companies Reach More Buyers at a Lower Cost</title>
-<link>https://www.entrepreneur.com/building-a-business/how-meta-can-help-b2b-companies-reach-more-buyers-at-a-lower-cost</link>
-<guid isPermaLink="false">8ef05c3da0c92aeb091bfc8b76ddc48f7f2bbe9f225c55772d7b92ae5e067151</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
-<description>Learn how Meta has become a powerful counterpart to LinkedIn in a paid social B2B strategy.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/meta-1226-g-2291648725.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/meta-1226-g-2291648725.jpg" medium="image"/>
 </item>
 <item>
 <title>BlackRock, VanEck funds rank highest in Solana token risk assessment</title>
@@ -411,17 +598,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bull-bear-decrypt-style-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Don’t Just Tell Customers What Your Business Does. Show Them What It Changes.</title>
-<link>https://www.entrepreneur.com/building-a-business/dont-just-tell-customers-what-your-business-does-show-them-what-it-changes</link>
-<guid isPermaLink="false">f3ec7cc703991e6e4a3b23f300f90bcf4a9c2d230c620bd573c1cd20ec1a56b8</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-<description>Many businesses explain what they sell but not what it matters. This four-stage framework turns customer attention into trust, qualified demand and sales.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/show-customers-1226-g-2150205228.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/show-customers-1226-g-2150205228.jpg" medium="image"/>
-</item>
-<item>
 <title>Bitmine reaches 5% of Ether supply despite $11B in paper losses</title>
 <link>https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses</link>
 <guid isPermaLink="false">a1f005284c7c015956bcb08ab9cafbe5a28e71396a20e74b8c0c3a3737db2fd4</guid>
@@ -431,28 +607,6 @@
 <description>Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.</description>
 <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png" type="image/jpeg"/>
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png" medium="image"/>
-</item>
-<item>
-<title>Your CRM Has Clean, Accurate Data — But It Still Leaves Your AI Agents Half-Blind. Here’s Why.</title>
-<link>https://www.entrepreneur.com/business-news/tech/your-crm-has-clean-accurate-data-but-it-still-leaves-your-ai-agents-half-blind-heres-why</link>
-<guid isPermaLink="false">b476515c68f6837c98cf894194598870b37c665828f20c8c5413bc7df9187a57</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 18:00:00 +0000</pubDate>
-<description>A spotless CRM is just a glorified filing cabinet. AI agents need a context graph that connects rebrands, job moves and past conversations before they can act like they know your market.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/crm-ai-agents-1226-g-1305838070.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/crm-ai-agents-1226-g-1305838070.jpg" medium="image"/>
-</item>
-<item>
-<title>BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin</title>
-<link>https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap</link>
-<guid isPermaLink="false">9f85d9838c015ea146e619234ebd4d28b54a73ff821b37d168458117abf0b20c</guid>
-<source>Bitcoin Magazine</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 17:51:41 +0000</pubDate>
-<description>Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo (BTGO) published a post-quantum security roadmap on Monday that sets 2027 milestones for its bitcoin custody, saying more than 87% of that bitcoin sits at addresses whose public keys remain unexposed on-chain and that it aims to bring that share to 100% in the first quarter of 2027. The custody firm plans to introduce automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys. It is targeting production readiness for two post-quantum signing implementations by the second quarter of 2027. BitGo said the roadmap outlines upgrades to the cryptography it uses for encryption, authentication and secure communications across its infrastructure. How BitGo plans to cut exposure BitGo said clients can see what share of their bitcoin balance sits at addresses whose public keys remain unexposed on-chain. Where public keys have been revealed, clients can use BitGo’s guided migration tools to move funds to fresh addresses. A blog post released with the roadmap listed two more tools. Quantum-aware UTXO selection reduces added public key exposure when clients spend, and change-address rotation sends change to a new address on every spend, so reuse does not rebuild the exposure that a migration removed. BitGo offers a free public Quantum Risk Score checker that flags exposed addresses. BiT Global used BitGo’s guided migration tools to move more than 115,000 BTC in Wrapped Bitcoin (WBTC) reserves, BitGo said. After the migration, the firm’s bitcoin reserve balance sat at addresses whose public keys remained unexposed on-chain. BitGo’s roadmap page dates the migration to Dec. 12 and values the coins at more than $5 billion as of that date. BitGo announced the completed migration on Dec. 16. The next step is automation. BitGo said it is building automated exposure remediation for bitcoin, planned for the first quarter of 2027, so clients can move from guided migration to one that runs for them. Public key exposure matters because a quantum computer could, in theory, derive a private key from a public key that has appeared on the blockchain. Many bitcoin addresses hide the public key behind a hash until the coins are spent, so moving coins to a fresh address reduces the risk under Bitcoin’s current rules. BitGo said its quantum tools “are designed to reduce exposure and do not guarantee protection against any future quantum attack.” Signing, research and infrastructure BitGo CEO and co-founder Mike Belshe said changing how wallets sign transactions takes time to engineer and test. BitGo has implemented multiparty signing for lattice-based and hash-based post-quantum signature schemes, he said. Belshe said the next milestone is to bring both implementations into BitGo’s hardware security modules and software development kit, with production readiness targeted by the second quarter of 2027. In May</description>
-<enclosure url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/BitGo-Adds-Quantum-Risk-Controls-to-Bitcoin-Custody.jpg" type="image/jpeg"/>
-<media:content url="https://bitcoinmagazine.com/wp-content/uploads/2026/07/BitGo-Adds-Quantum-Risk-Controls-to-Bitcoin-Custody.jpg" medium="image"/>
 </item>
 <item>
 <title>Bitcoin falls toward $45K as Iran vows to break US naval blockade</title>
@@ -499,28 +653,6 @@
 <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png" medium="image"/>
 </item>
 <item>
-<title>How to Extend Your Brick-and-Mortar Holiday Sales Beyond the Holidays</title>
-<link>https://www.entrepreneur.com/growing-a-business/how-to-turn-holiday-sales-into-year-round-growth/499772</link>
-<guid isPermaLink="false">d64560bc88bb56ff71182e702cc840341254d43506a9b011227373df3d113b15</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-<description>The holiday season isn't just about sales. It's about data.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2025/11/1764013470-keep-sales-going-after-holidays-1125-g627585972.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2025/11/1764013470-keep-sales-going-after-holidays-1125-g627585972.jpg" medium="image"/>
-</item>
-<item>
-<title>This Is the Highest-Earning Winter Side Hustle — Plus 7 Others That Can Boost Your Income</title>
-<link>https://www.entrepreneur.com/starting-a-business/the-highest-paying-winter-side-hustles-plus-expert/484592</link>
-<guid isPermaLink="false">e476ab77652cb2bd6d07462f61a08cec1ad23c9ad7aab4c20079b309cfe442ee</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 15:45:00 +0000</pubDate>
-<description>Could a seasonal side hustle help save your wallet?</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2024/12/1734719859-side-hustle-snow-removal-gig-1224-g-184926491.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2024/12/1734719859-side-hustle-snow-removal-gig-1224-g-184926491.jpg" medium="image"/>
-</item>
-<item>
 <title>Senate confirms next CFPB director</title>
 <link>https://www.bankingdive.com/news/cfpb-seante-confirm-brian-johnson-trump-vought-staff-cuts-open-banking-sec-cftc-democrats/886434</link>
 <guid isPermaLink="false">ea1f14f2ce7a628fa3db01e043197c0efca6400f1eb5b40cdb585a8cb0ee4e9a</guid>
@@ -541,28 +673,6 @@
 <description>Acquiring the vehicle sales online marketplace will bolster $673 billion-asset Capital One’s auto division and its consumer- and dealer-focused products, the bank said Monday.</description>
 <enclosure url="https://imgproxy.divecdn.com/BqSLBhyTwTE8Ksy8ETQFGujtUTssEh5NqVB71EYCiGU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDU3OTU0NDMxLmpwZw==.webp" type="image/jpeg"/>
 <media:content url="https://imgproxy.divecdn.com/BqSLBhyTwTE8Ksy8ETQFGujtUTssEh5NqVB71EYCiGU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDU3OTU0NDMxLmpwZw==.webp" medium="image"/>
-</item>
-<item>
-<title>Most Leaders Say Their AI Investments Fall Short. Here’s How to Fix Yours</title>
-<link>https://www.entrepreneur.com/business-news/most-leaders-say-their-ai-investments-fall-short-heres-how-to-fix-yours</link>
-<guid isPermaLink="false">f505895eda9ddcf675799acb4f9538dae06443b27500e5d8898224666ee8b8da</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 15:30:00 +0000</pubDate>
-<description>Businesses need clear metrics to measure AI’s real impact, costs and ROI, and initiatives that can’t prove their value shouldn’t continue.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-roi-1226-g-2284286511.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/ai-roi-1226-g-2284286511.jpg" medium="image"/>
-</item>
-<item>
-<title>She Runs Marketing for a $12.5 Billion AI Startup. And After Hours, She’s Quietly Taking Airbnb Bookings As a Private Chef.</title>
-<link>https://www.entrepreneur.com/business-news/she-runs-marketing-for-a-12-5-billion-ai-startup-after-hours-shes-quietly-taking-airbnb-bookings-as-a-private-chef</link>
-<guid isPermaLink="false">28a9070c02de6b46b911f4026e6e8212a1f494af4121cd8131be2966583dd985</guid>
-<source>Entrepreneur</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 15:30:00 +0000</pubDate>
-<description>Clair Byrd says years in professional kitchens made dealing with a corporate board look easy.</description>
-<enclosure url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/private-chef-1226-g-665259392.jpg" type="image/jpeg"/>
-<media:content url="https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/private-chef-1226-g-665259392.jpg" medium="image"/>
 </item>
 <item>
 <title>Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase</title>
@@ -642,17 +752,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-01-gID_7.jpg" medium="image"/>
 </item>
 <item>
-<title>Coinbase, Kakao Pay partner on Korean won stablecoin business</title>
-<link>https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin</link>
-<guid isPermaLink="false">63aea2bff23087280ac5924804dd4c434640b440a78f20ad80cf47bd7d437230</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 12:14:52 +0000</pubDate>
-<description>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" medium="image"/>
-</item>
-<item>
 <title>Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'</title>
 <link>https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation</link>
 <guid isPermaLink="false">edb49aad3b8b3c6d17f165058bdec4b83f0fe1f61b3ae41f71e5af005fdf63e2</guid>
@@ -664,39 +763,6 @@
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png" medium="image"/>
 </item>
 <item>
-<title>US Senate confirms four new SEC, CFTC commissioners</title>
-<link>https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations</link>
-<guid isPermaLink="false">457ce861416fa22d5ec51614a1cf72c444db1f98e1174ca281dceae17b733c6d</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 10:32:11 +0000</pubDate>
-<description>The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" medium="image"/>
-</item>
-<item>
-<title>Late Ondo founder’s mother wins key ruling in battle for control</title>
-<link>https://cointelegraph.com/news/ondo-founder-mother-win-battle-control</link>
-<guid isPermaLink="false">d6981006685e18df91b29e2f4768ec266d629bec9f135319a705885266ee7d1e</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 10:22:30 +0000</pubDate>
-<description>A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitcoin slips below $46k after $900M in weekly ETF outflows</title>
-<link>https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows</link>
-<guid isPermaLink="false">72dbfa85745abf4bcf334342bcd452508301e619925c2b4b9a6ed17b3bc5d1b4</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 10:08:20 +0000</pubDate>
-<description>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" medium="image"/>
-</item>
-<item>
 <title>OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass</title>
 <link>https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass</link>
 <guid isPermaLink="false">9c158e8087f945e8389f7e0c90704ca9ad7c22403e1fcdc89257ce3282e5efb7</guid>
@@ -706,17 +772,6 @@
 <description>OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/10/openai-decrypt-style-02-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Bitget secures MiCA license in Austria, eyes European expansion</title>
-<link>https://cointelegraph.com/news/bitget-mica-austria-european-expansion</link>
-<guid isPermaLink="false">25e8fbb452b7fde79f1a8bb5a83b035d371db6cae7988a4babeefd4fcfc017ae</guid>
-<source>Cointelegraph</source>
-<category>business</category>
-<pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-<description>Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.</description>
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg" type="image/jpeg"/>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg" medium="image"/>
 </item>
 <item>
 <title>North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</title>
@@ -981,49 +1036,5 @@
 <description>Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?</description>
 <enclosure url="https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Senators press regulators on banks’ cyber preparedness</title>
-<link>https://www.bankingdive.com/news/occ-fed-fdic-banks-cybersecurity-examiners-senate-banking/886135</link>
-<guid isPermaLink="false">e1014e9d49a6b0d9d6140499560cab8e1f5be235fabcc4618c0e9a469db89e6a</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Thu, 17 Dec 2026 13:11:02 +0000</pubDate>
-<description>Sen. Mark Warner prodded the heads of the banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need assistance in that endeavor.</description>
-<enclosure url="https://imgproxy.divecdn.com/1hbEkwR1uiSLcgb7DLfW3ZSD147pUFhCYdRK7feo2N8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzEwMDU3MjY3LmpwZw==.webp" type="image/jpeg"/>
-<media:content url="https://imgproxy.divecdn.com/1hbEkwR1uiSLcgb7DLfW3ZSD147pUFhCYdRK7feo2N8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzEwMDU3MjY3LmpwZw==.webp" medium="image"/>
-</item>
-<item>
-<title>From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy</title>
-<link>https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy</link>
-<guid isPermaLink="false">85e5f1d4b0666be79a5f455b20574fb6ec55563df173f7578477f1de9a6ac114</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 22:15:02 +0000</pubDate>
-<description>Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?</title>
-<link>https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography</link>
-<guid isPermaLink="false">6e88980035f9b70a29f34c214a62acb1cae79399f2b1ef55b83121286623b692</guid>
-<source>Decrypt</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 20:36:03 +0000</pubDate>
-<description>A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.</description>
-<enclosure url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg" medium="image"/>
-</item>
-<item>
-<title>Citi’s compliance chief is leaving next year</title>
-<link>https://www.bankingdive.com/news/citi-compliance-chief-leaving-tom-anderson-jennifer-taylor/886062</link>
-<guid isPermaLink="false">3db65d44c324a146810bed3b8bd1a2c4d5ab81a49382a82acec9e966eadc913c</guid>
-<source>Banking Dive</source>
-<category>business</category>
-<pubDate>Wed, 16 Dec 2026 17:24:55 +0000</pubDate>
-<description>Tom Anderson, a multidecade veteran of the bank who rejoined in 2021, will be succeeded in April by Jennifer Taylor.</description>
-<enclosure url="https://imgproxy.divecdn.com/iftmxk0ZFcJg9wWHTMAmfQRfBJBT7NSpUdTqpGdVWhQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjU2MjkzNTYwLmpwZw==.webp" type="image/jpeg"/>
-<media:content url="https://imgproxy.divecdn.com/iftmxk0ZFcJg9wWHTMAmfQRfBJBT7NSpUdTqpGdVWhQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjU2MjkzNTYwLmpwZw==.webp" medium="image"/>
 </item>
 </channel></rss>
