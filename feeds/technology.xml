@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>House votes in favor of bill banning prediction market bets on deaths and wars</title>
+<link>https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act</link>
+<guid isPermaLink="false">72bf1faff1e2a6b23fd0f0b2fac50b7089ec0cab2bf54e645699ee363ea206cc</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
+<description>The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.</description>
+<enclosure url="https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg" medium="image"/>
+</item>
+<item>
+<title>Is SpaceX's Starship finally "operational"? Yes, with a few caveats.</title>
+<link>https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats</link>
+<guid isPermaLink="false">4192d5df7a24c816a9302a329a68b840bb4362e9c42eedfdb41dac520e4ce6a0</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 03:49:39 +0000</pubDate>
+<description>The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday. Kiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida. Behind him, a stainless steel Super Heavy booster stood in the starting blocks undergoing tests ahead of the Starship program's first flight from Florida's Space Coast early next year. The rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks. A thousand miles to the west, SpaceX counted down to launch of Starship's last flight of 2026 from Starbase, Texas, the company's privately-owned spaceport just north of the US-Mexico border. All 16 Starship flights to date have departed from Starbase. SpaceX's Starship launch campaign in 2027 will begin in Florida. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents</title>
+<link>https://www.engadget.com/2353611/ftc-roblox-lawsuit</link>
+<guid isPermaLink="false">e1a38d8a39de3bebd2c25787e806aa91617a6f66d2d7e0abcab14cbc77241af9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 03:11:41 +0000</pubDate>
+<description>The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'</description>
+<enclosure url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" medium="image"/>
+</item>
+<item>
+<title>SpaceX recovers Super Heavy booster in its second Starship double catch attempt</title>
+<link>https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16</link>
+<guid isPermaLink="false">7f03c439580bff583d32aab6d2cf19782beec8b0bddeceb688835eca13a2dadd</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 02:11:05 +0000</pubDate>
+<description>SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.</description>
+<enclosure url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" medium="image"/>
+</item>
+<item>
+<title>5 reasons you should start using a VPN</title>
+<link>https://www.engadget.com/2347320/reasons-start-using-vpn</link>
+<guid isPermaLink="false">93c678c7a2dfdd820e853596cb3b7cf84e7fec039e94c26fc7297317798dd629</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+<description>Easily keep your data secure and view region-locked content with a VPN.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg" medium="image"/>
+</item>
+<item>
 <title>Improve your Apple TV 4K experience by doing these simple things</title>
 <link>https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things</link>
 <guid isPermaLink="false">801ab6d44189746924a1371350cdf443898ffe87817145d50b674691ae5bb64e</guid>
@@ -543,17 +598,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>The cost of flat-screen TVs in 1998 vs. 2026</title>
-<link>https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost</link>
-<guid isPermaLink="false">db56ff79b2d233c1119f627c263354e08521afa5475fac5fb4ee3803c2130b40</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:45:00 +0000</pubDate>
-<description>Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg" medium="image"/>
-</item>
-<item>
 <title>New heart disease guidelines change how doctors calculate risk—and how you can lower it</title>
 <link>https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it</link>
 <guid isPermaLink="false">78a974cced42b9826df05617617232fc1b71d16456ed2537fdb2f7aafc3945f5</guid>
@@ -576,28 +620,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317936&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Can 'always-on' USB ports drain your laptop's battery?</title>
-<link>https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery</link>
-<guid isPermaLink="false">f56fc2ac6258509636401f278f677be40526e02f1a97f94b9d8d78febcb4474c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:15:00 +0000</pubDate>
-<description>Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.</description>
-<enclosure url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" medium="image"/>
-</item>
-<item>
-<title>Here's how much an iPod cost in 2001 vs 2026</title>
-<link>https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026</link>
-<guid isPermaLink="false">7c4aa4e3cf63672e914d066cc581b11955818875ad2ffd78b1e231e486132a9c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:45:00 +0000</pubDate>
-<description>The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" medium="image"/>
-</item>
-<item>
 <title>Happy Linux 7.4 release to all who celebrate: What’s inside</title>
 <link>https://www.zdnet.com/tech/linux-7-4-release-torvalds</link>
 <guid isPermaLink="false">55b925005d55b1985282cb0b2b5a22e72702b0d64ad0e045859e3c12f0d22690</guid>
@@ -618,17 +640,6 @@
 <description>The European Space Agency's (ESA) BepiColombo Mercury orbiter has suffered another glitch after ESA confirmed that the spacecraft's sunshield remains attached after a planned ejection. The sunshield, the Magnetospheric Orbiter Sunshield and Interface (MOSIF), was designed to protect the JAXA probe, Mio, during the spacecraft's lengthy cruise. Mio successfully separated as planned on December 9, and MOSIF was to be ejected last week, leaving ESA's Mercury Planetary Orbiter (MPO) to continue its science mission. On December 16, ESA announced that the separation was successful but, by December 18, it wasn't so sure . Telemetry initially indicated that all was well but, according to ESA, "in the following hours, the processing of additional indirect observables led the team to conclude that the sunshield is still attached." The agency had planned for springs to gently push the redundancy shield away from the spacecraft, but it has remained connected, and ESA has yet to confirm how firm the attachment is. The agency said it would share an update on next steps and the course of action by mid-January at the latest. In the meantime, the spacecraft remains healthy and, according to ESA, is "ready to proceed with the next planned steps of the Mercury arrival sequence." This includes a lengthy eclipse season and a solar conjunction, which will prevent communication with Earth. The glitch is the latest headache for mission controllers. The separation of Mio and MPO went off without a hitch, but the mission has suffered problems elsewhere. In November, a software fault cut short the spacecraft's Mercury orbit insertion burn, achieving 77 percent of the planned velocity change. Because of this, the orbit took 75 hours instead of the planned 58. Subsequent thruster firings were adjusted as planned to reflect the change. Thruster problems also resulted in an arrival delay of almost a year, from December 2025 to November 2026, after engineers tweaked the trajectory of the spacecraft following power problems . If the shield remains attached, its extra mass could affect the propellant needed to change MPO's orbit. It could also affect the vehicle's instrument payload. The mission's science phase is expected to begin in April 2027. While engineers study data from MPO and consider the impact of the shield separation glitch, JAXA's Mio has continued commissioning. On November 21, the spacecraft's team reported that the Swedish-developed Mercury Electric Field In-Situ Tool (MEFISTO) wire antenna for the Plasma Wave Investigation (PWI) instrument was confirmed as deployed. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=1681073&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=1681073&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>5 common problems with the Xbox Series X and how to fix them</title>
-<link>https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix</link>
-<guid isPermaLink="false">7db063f6921a2d26e600fc38669c60776ef933a9f3664ec063608f29da139d68</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
-<description>Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" medium="image"/>
 </item>
 <item>
 <title>Why would I deceive you? How the techlash took over screens in 2026</title>
@@ -992,17 +1003,6 @@
 <description>A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts. It's the first time SpaceX has installed a rocket on the new Starship launch pad since construction of the site began almost exactly five years ago. Engineers quickly began testing Friday morning with the partial loading of cryogenic propellant into the 23-story-tall Super Heavy booster. SpaceX plans additional propellant loading tests in the days and weeks ahead to fill the booster with 8 million pounds of methane and liquid oxygen. Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>State Department takes systems offline amid cybersecurity investigation</title>
-<link>https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation</link>
-<guid isPermaLink="false">f6cc1c1dc7b3ac2804c5be08d1fc4529018f51feb39445299b8a8ae3bd2f4773</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 20:48:59 +0000</pubDate>
-<description>According to an internal memo obtained by Reuters on Thursday , the US State Department has taken some of its systems offline after an undisclosed "potential security incident." The memo confirms that an investigation by the department's Cyber Incident Response Team is ongoing. An updated Reuters report says affected systems are expected to stay offline during the investigation and remediation process. In response to the Reuters report, a State Department spokesperson told ABC News that the department was "extremely aggressive in patching and implementing additional security measures which protected Department information," following the NemesIIS disclosure. According to an official familiar with the matter, there have been no major operational impacts as a result of the shutdown, and it does not appear that any data was improperly accessed. The State Department has not confirmed whether the incident is related to the NemesIIS finding or whether any intrusion occurred. The agency has not commented on which systems were taken down or when they might be back online. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
