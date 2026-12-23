@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Batteries will soon be providing much of the power you use at home</title>
+<link>https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power</link>
+<guid isPermaLink="false">3e94c58374f14997a6451138d682e45d08ffddda9ac33c34532be30a08864670</guid>
+<source>New Scientist</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade</description>
+<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg" type="image/jpeg"/>
+<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg" medium="image"/>
+</item>
+<item>
 <title>How koalas are forcing us to rethink why some animals have cat-like pupils</title>
 <link>https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all</link>
 <guid isPermaLink="false">1ad59ad71dc2578762f05d4cd628367bd0f1785c6fce1f077b848b57d8ce04e3</guid>
@@ -257,17 +268,6 @@
 <media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324523084.jpg" medium="image"/>
 </item>
 <item>
-<title>Data centre regulations fail to capture the most annoying hum</title>
-<link>https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact</link>
-<guid isPermaLink="false">9d051607fa6f3a996b3f1a37c5f67a7a3f14e186035ab1bbf7e1dff8fc638bab</guid>
-<source>New Scientist</source>
-<category>science</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-<description>Data centres are regulated by noise limits measured in a certain frequency band, but many sites are far louder in frequencies not captured by rules</description>
-<enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416751.jpg" type="image/jpeg"/>
-<media:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416751.jpg" medium="image"/>
-</item>
-<item>
 <title>NASA working to fix faulty cooling unit on the International Space Station</title>
 <link>https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station</link>
 <guid isPermaLink="false">08a0bebd6deaad9b00f221b4210683d8f0f2e6dd0ee103c979e38a995040524d</guid>
@@ -365,17 +365,6 @@
 <description>Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec. 21, 2026, during which agency leaders shared their vision for Moon Base Mission Control. NASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not pictured), and Apollo Flight Director Gene Kranz participate in a fireside chat during a Moon Base update on Dec. 21 at NASA’s Johnson Space Center in Houston. For more than six decades, NASA’s mission control has been at the heart of some of humanity’s greatest achievements in spaceflight. The discussion highlighted how that extraordinary legacy is informing the development of the Mission Control of the future, a key element of NASA’s vision for its Golden Age of mission operations that will support lunar exploration on an unprecedented scale. Establishing an enduring human presence on the Moon will require new levels of coordination and integration across crewed and robotic missions, scientific investigations, and hundreds of lunar assets. Building on the ingenuity, expertise, and teamwork that made the once impossible possible, NASA is advancing its mission control capabilities to coordinate increasingly complex lunar operations for the benefit of all. For more information about NASA’s Moon Base, visit: https://www.nasa.gov/moonbase</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel</title>
-<link>https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel</link>
-<guid isPermaLink="false">54aa76891c5b1b10b4332fd8be0b367f98d4347035c7a42bf5ee0449cb850301</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 20:28:21 +0000</pubDate>
-<description>Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use. Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power during lunar eclipses. “The team has fundamentally changed the way we fly the spacecraft over the last few years, using LRO in innovative ways to keep this long-running mission making discoveries and doing important reconnaissance work for NASA and its partners as they prepare to return astronauts to the Moon,” said Brent Garry , LRO project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. This graph shows LRO’s remaining fuel since 2012 and two projections for the future. The solid blue line shows the spacecraft’s fuel supply declining over time, much of it historically consumed by thruster-fired “momentum unloads” performed about every 18 days to manage LRO’s reaction wheels. In the past year, LRO has used zero fuel to manage reaction wheel momentum, as engineers instead regularly reoriented LRO so that forces from sunlight and the Moon’s gravity helped manage the wheels instead of thruster burns. The dotted green line projects the fuel supply lasting to about 2040 if LRO continues without propulsive momentum unloads; the red line shows a projection that assumes the original momentum-unload strategy that required thruster burns. The orbiter still fires thrusters occasionally to move the spacecraft to a less-shaded part of its orbit to preserve power during lunar eclipses, though that maneuver uses a mere tablespoon’s worth of fuel. NASA/Michael Mesarch To understand how the team accomplished this, it helps to understand LRO’s four reaction wheels, which help control the spacecraft’s pointing. A momentum unload helps manage the spin speed of those wheels. Each weighing 30 pounds and measuring 18 inches across, the wheels are tucked inside the spacecraft, where electric motors powered by LRO’s solar panels keep them spinning. As uneven gravity and the pressure from sunlight constantly try to twist the spacecraft away from its desired pointing direction, the wheels spin in the opposite direction to counteract these forces. Imagine trying to unscrew a jar lid with one hand while your other hand pushes the jar the opposite way. In the past, as the wheels spun faster and faster in a constant tug-of-war with nature, engineers had to fire LRO’s thrusters to give the spacecraft a little push before the wheels got too close to their top speed. This h</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&amp;h=861&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&amp;h=861&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight</title>
@@ -774,17 +763,6 @@
 <media:content url="https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg" medium="image"/>
 </item>
 <item>
-<title>Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026</title>
-<link>https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026</link>
-<guid isPermaLink="false">9030dabccf0ca0cc43655039f84a4409fce02fe80b82eec6f15db7dd47ec9552</guid>
-<source>Space.com</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-<description>null SpaceX's Super Heavy Booster 24 arrived at NASA's Kennedy Space Center on Dec. 13, 2026 ahead of the first Starship launch in Florida. (Image credit: SpaceX) It's a bird! It's a plane! It's a gigantic, silver booster arriving in Florida to launch SpaceX's Starship megarocket to space. What is it? SpaceX is gearing up for its first-ever Starship launch from the Space Coast at NASA's Kennedy Space Center (KSC) in Florida. In this image , we see the company's Super Heavy Booster 24 arriving at the launch site on Dec. 13, rolling down the road in all of its silver glory in front of KSC's famous Vehicle Assembly Building, where NASA's Artemis III SLS rocket is coming together. All 236 feet (72 meters) of the booster rest on transportation equipment rolling the booster toward its next destination: the Gigabay rocket processing facility. The Super Heavy traveled on a barge to Florida from Texas, where SpaceX's Starbase facility is located. The booster doesn't have its engines yet, however; they will arrive at KSC soon. Why is it incredible? In just a few days ( Dec. 20 at the earliest ), SpaceX will conduct Starship's 16th test flight. It, like all previous Starship missions to date, will fly from Starbase. But soon after, early in the new year, SpaceX plans to conduct the first flight of Starship from Florida. While the location might not seem like a major deal, the first flight from Florida will be a significant milestone for NASA's Artemis III mission. Artemis III will send four astronauts into l ow Earth orbit , where they will practice rendezvousing with Starship's upper-stage spacecraft as well as Blue Origin's Blue Moon lander. All the spacecraft involved will launch from Florida. The mission will be a critical step in proving out the procedures and technology that will land humans on the moon in future crewed lunar landings with NASA's Artemis program . It will also be essential practice to ensure that, whether these future crewed missions use SpaceX or Blue Origin landers, they keep the astronauts onboard safe along their journey.</description>
-<enclosure url="https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png" type="image/jpeg"/>
-<media:content url="https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png" medium="image"/>
-</item>
-<item>
 <title>Our favorite last-minute Christmas gifts for space fans 2026</title>
 <link>https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026</link>
 <guid isPermaLink="false">9926d7a84430fb6c64b22b4dbeead84a8902f1febd990a10177590e9c4f1a9b6</guid>
@@ -794,6 +772,17 @@
 <description>&lt;p&gt;Jase Parnell-Brookes is the Senior Manager for Commercial Content &amp;amp; Brand Partnerships at &lt;a href="https://www.space.com/"&gt;Space.com.&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously, Jase was the Managing Editor for e-commerce on &lt;a href="https://www.livescience.com/"&gt;Live Science &lt;/a&gt;as well as Space and is an optics and camera specialist. Since 2010, Jase has been an editor and contributing expert across a &lt;a href="https://www.jasonpb.com/clients"&gt;wide range of publications&lt;/a&gt; focusing on photography.&lt;br&gt;&lt;br&gt;Based in the UK, they are also an award-winning photographer and educator, winning the &lt;a href="https://www.nikon-photocontest.com/en/awards/2018/The_Open_Award_single_photo/art_01.html"&gt;Gold Prize award in the Nikon Photo Contest 2018/19&lt;/a&gt; and being named Digital Photographer of the Year in 2014. After completing their Master&amp;#39;s degree in 2011 and qualifying as a further education teacher in 2012, Jase has spent the last two decades studying and working in photography and publishing in multiple areas.&lt;br&gt;&lt;br&gt;With many disparate passions outside of photography and writing, Jase keeps busy studying science, cloudspotting (his favorite is mammatus undulatus), refining his favorite coffee-making techniques, weightlifting, reconditioning retro Hi-Fi equipment, playing organ and piano, building computers, birdspotting, fixing cars and making his own furniture.&lt;/p&gt; If you're stuck on what to buy for the space fan in your life this Christmas, then you're in the right place. Below is our specially selected list of all the best space products from the past year that should still ship to you before the Holidays. Almost every item has been rigorously reviewed, owned or tested by someone on our team this year so we can vouch for its quality as a Christmas gift. Star Trek: the Next Generation Motion Picture Collection (includes: Star Trek Ix: Insurrection, Star Trek Vii: Generations, Star Trek Viii: First Contact, Star Trek X: Nemesis) DWARFLAB Dwarflab Dwarf Mini Smart Telescope - 1.85lb Portable Astronomy Telescope | App Control, Auto Goto, Az/eq Modes, 90-Second Exposure, Light Pollution Filter, 360° Pivot Freedom, Built-In Processing Canon Canon Eos R1 Mirrorless Camera Flagship Rf-Mount Camera (6577c002) Bundle | for Photography &amp; Video | 8k Video | High-Speed Stacked Sensor | Ai Autofocus + Camera Bag Rossetta Rossetta 3d Projector With 66 Scenes, Galaxy Star Projector for Room Decor | 20 Themes, Bluetooth Speaker, Timer &amp; Remote, Night Light for Bedroom, Party Decor, Christmas Birthday Gifts for Adults, Kids YunLone Star Projector Galaxy Light Aurora Projector, Ir Remote, Bluetooth Music Speaker, White Noises, Northern Night Light Projector for Bedroom, Voice Control, Timer, 33 Lights Effects Mooyran Star Projector Galaxy Night Light - Astronaut Space Projector, Starry Nebula Ceiling Led Lamp With Timer and Remote, Kids Room Decor Aesthetic, for Christmas &amp; Birthdays LEGO® Star Trek: U.s.s. Enterprise Ncc-1701-D™ LEGO® Star Trek: U.s.s. Enterprise Ncc-1701™ Br</description>
 <enclosure url="https://cdn.mos.cms.futurecdn.net/CHpW2iGTmpQf4PmRySeDZT-1920-80.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.mos.cms.futurecdn.net/CHpW2iGTmpQf4PmRySeDZT-1920-80.jpg" medium="image"/>
+</item>
+<item>
+<title>Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026</title>
+<link>https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026</link>
+<guid isPermaLink="false">9030dabccf0ca0cc43655039f84a4409fce02fe80b82eec6f15db7dd47ec9552</guid>
+<source>Space.com</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+<description>null SpaceX's Super Heavy Booster 24 arrived at NASA's Kennedy Space Center on Dec. 13, 2026 ahead of the first Starship launch in Florida. (Image credit: SpaceX) It's a bird! It's a plane! It's a gigantic, silver booster arriving in Florida to launch SpaceX's Starship megarocket to space. What is it? SpaceX is gearing up for its first-ever Starship launch from the Space Coast at NASA's Kennedy Space Center (KSC) in Florida. In this image , we see the company's Super Heavy Booster 24 arriving at the launch site on Dec. 13, rolling down the road in all of its silver glory in front of KSC's famous Vehicle Assembly Building, where NASA's Artemis III SLS rocket is coming together. All 236 feet (72 meters) of the booster rest on transportation equipment rolling the booster toward its next destination: the Gigabay rocket processing facility. The Super Heavy traveled on a barge to Florida from Texas, where SpaceX's Starbase facility is located. The booster doesn't have its engines yet, however; they will arrive at KSC soon. Why is it incredible? In just a few days ( Dec. 20 at the earliest ), SpaceX will conduct Starship's 16th test flight. It, like all previous Starship missions to date, will fly from Starbase. But soon after, early in the new year, SpaceX plans to conduct the first flight of Starship from Florida. While the location might not seem like a major deal, the first flight from Florida will be a significant milestone for NASA's Artemis III mission. Artemis III will send four astronauts into l ow Earth orbit , where they will practice rendezvousing with Starship's upper-stage spacecraft as well as Blue Origin's Blue Moon lander. All the spacecraft involved will launch from Florida. The mission will be a critical step in proving out the procedures and technology that will land humans on the moon in future crewed lunar landings with NASA's Artemis program . It will also be essential practice to ensure that, whether these future crewed missions use SpaceX or Blue Origin landers, they keep the astronauts onboard safe along their journey.</description>
+<enclosure url="https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png" type="image/jpeg"/>
+<media:content url="https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png" medium="image"/>
 </item>
 <item>
 <title>Why Does Nature Rhyme?</title>
