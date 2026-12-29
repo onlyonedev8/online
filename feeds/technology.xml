@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems</title>
+<link>https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472</link>
+<guid isPermaLink="false">ba82cc8019332904d8b21469ec7f8bba9189a88b420c1019fdc5fbc0c4d20533</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 09:28:00 +0000</pubDate>
+<description>The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without seeing some sort of cooling display. In my first 10 minutes walking the floor, I counted 20 companies I hadn't seen before at any SC show. The large industrial players from last year were back again with their massive displays, but they were joined by even more companies offering full-service systems. The size of their booths and the masses of equipment told me they weren't new to the business, they were just new to SC. There were still plenty of smaller component purveyors and specialists arrayed in every row and aisle. But one thing that stuck out to me was the large number of chip-to-rooftop one-stop shops. Many of them, if not most, offer multiple technology choices. These may have been new names at SC, but they were definitely not new to moving heat from here to there. Questions shift – answers emerging? Whether or not to liquid cool is no longer the question. Physics made that call. Today it's all about customers evaluating different technologies, vendors, scale, and costs while factoring in their unique situation and future path. Watching fluid surge through plumbing next to LEDs flipping PowerPoint marketing slides at a booth isn't going to answer those questions. A very timely new Open Compute Project paper, "Thermal Boundaries in AI Infrastructure, " [PDF], which came out in October, is the best public attempt I've seen to sort those questions out. It is dense, and it leans hard on its own framework language, but it is more systematic than most of what is available. The paper's co-authors argue that every cooling method (including air) is bounded by three things: efficiency, economics, and physics. It also argues that the industry only switches methods when it is forced to, because each new approach brings dependencies that operators would rather defer. Read that way, air, single-phase cold plate, two-phase cold plate, and immersion each occupy a different useful range, and none of them solves the whole problem. The conclusion is a multi-technology roadmap in which the industry keeps the supply chains, standards, and skills ready for more than one method. That last part is worth reading carefully. The paper is talking about preparedness at the industry level, not about any single datacenter installing several different cooling technologies side by side "just in case." Cooling infrastructure is a long-lived investment, usually a decade or more. Operators still have to pick the approach that fits the heat profile and the site they actually have, then design around that choice. Extending the planning horizon makes sense. Deploying multiple incompatible systems in the same facility as a hedge does not. On the technologies themselves, the paper is useful and incomplete at the same time. (I can sympathize, as this is often said about me.) Let's go deeper The pap</description>
+<enclosure url="https://image.theregister.com/?imageId=5312493&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5312493&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Millions of UK televisions may stop working in 2038 owing to Y2K-style bug</title>
+<link>https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug</link>
+<guid isPermaLink="false">cbb7695def924f4c57c6d333bb7146fcbcc0945ba4114a97a8a63a740682ef93</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 05:00:40 +0000</pubDate>
+<description>Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" medium="image"/>
+</item>
+<item>
+<title>Pentagon removes Chinese RAM manufacturer CXMT from its blacklist</title>
+<link>https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist</link>
+<guid isPermaLink="false">687780a8267d991529f0e674c200f45ca8fccc7019533c6625b86d0481d3952b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 02:51:38 +0000</pubDate>
+<description>The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.</description>
+<enclosure url="https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg" medium="image"/>
+</item>
+<item>
 <title>Here's how much a cell phone plan cost in 2016 vs 2026</title>
 <link>https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026</link>
 <guid isPermaLink="false">e69628c22adaa1089e30dc4f66de589fea848a041f75edd8b4831a8f48f94369</guid>
@@ -13,6 +46,17 @@
 <description>While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.</description>
 <enclosure url="https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg" medium="image"/>
+</item>
+<item>
+<title>AWS has a new way to hike prices, and GPUs may just be the beginning</title>
+<link>https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535</link>
+<guid isPermaLink="false">e2faa8532b104dac1651affe213c6949109ae1120f52fe4b5a30656c4d7909de</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 01:28:51 +0000</pubDate>
+<description>For years now, as someone with arcane hobbies, I've watched a number of websites for changes. Many of these are AWS-specific sites. In particular, there's a PDF hanging around in an S3 bucket that's linked from an awful lot of places, including but not limited to the contracts that companies sign with AWS. It's called "Ineligible Services." What makes this PDF particularly interesting is the fact that it's incorporated by reference into contracts that are worth many billions of dollars in some individual cases, and collectively far more than that. And today, on December 28, my monitoring system went off. How enterprise cloud discounts actually work AWS private pricing addenda are interesting contracts. The shape of them is that in return for committing an obscene amount of money over one or more years to AWS, you receive a negotiated discount across eligible services. You also frequently get service-specific discounts that are in excess of the cross-service discount, but that's neither here nor there. There's a remarkably short list of services that are excluded from that discounting, and historically, there's been a very reasonable commercial rationale for most of them. Think third-party licensing, professional services, training, and exceptionally cheap archival storage. Although you don't get discounts on these services, they generally do accrue toward the amount you've committed to spend. On December 28, two new items showed up on that list: Amazon EC2 Capacity Blocks offerings (that become generally available on or after December 1, 2026) Amazon SageMaker Flexible Training Plans offerings (that become generally available on or after December 1, 2026) Now, I'd like to note that Capacity Blocks launched in October 2023. (And Flexible Training Plans, which aren't really the point here, launched in December 2024.) So what makes December 1, 2026, special? I'm glad nobody asked, because that's the day that Amazon launched its Nvidia Vera Rubin-powered P7 instances , available through Capacity Blocks . AWS contracts are of course confidential, and posting one from one of my clients would be a terrific way to get myself sued, so let's instead reference VTEX's AWS agreement, because it helpfully uploaded it as an SEC filing earlier this year. It's not that long of a contract, but the part I care about references that list of ineligible services and states: "AWS may only add a Service to this list within 30 days after such Service is made generally available to the public." (Lest you think this contract is perhaps a one-off, the provision also shows up with the same phrasing in a public-sector agreement from 2022 [PDF ].) December 28 falls 27 days after the launch of these new Vera Rubin instances. Understand why customers would want a provision like this in a contract in the first place. Otherwise AWS could materially change the economics of an agreement after the customer had committed to its side of the bargain, and nobody wants that. It would be d</description>
+<enclosure url="https://image.theregister.com/?imageId=5318539&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318539&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>What actually happens when an EV runs out of battery power while you're driving?</title>
@@ -499,17 +543,6 @@
 <media:content url="https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=24720094c58a67a4c54a4c97f0cba048" medium="image"/>
 </item>
 <item>
-<title>The purpose of the four colored dots button on your Samsung remote</title>
-<link>https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose</link>
-<guid isPermaLink="false">7e1176d9f2fa30b1ca0d35cdd2d65c7fac594535390a030cec42abf377f40f29</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 02:15:00 +0000</pubDate>
-<description>Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" medium="image"/>
-</item>
-<item>
 <title>Trump says he will not veto bill to toughen controls on AI chip exports</title>
 <link>https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation</link>
 <guid isPermaLink="false">ed3f1ce7a4aef5754a6a0d1fcee1946a9e4a60bf85e36e7e3b179a63c7c3318b</guid>
@@ -651,17 +684,6 @@
 <description>Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social media. Julie Hawkins, 66, who posts to her 10,000 followers as julie.myskin.mylife , said: “In the decade I’ve been in the business, it’s gone from like pushing water uphill to get brands to give me anything other than products for really old skin, to something that feels almost age blind.” She now works with brands including L’Oréal, Laneige and Living Proof. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5d809eec0287bc3efc83ba158a7fff32" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5d809eec0287bc3efc83ba158a7fff32" medium="image"/>
-</item>
-<item>
-<title>Cash for cachet: tech bros are buying their way into fashion and film</title>
-<link>https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley</link>
-<guid isPermaLink="false">c9ab3a397220e284a67e83145205f24680075d1d1478f9a95ea0de7a8194a887</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 11:00:22 +0000</pubDate>
-<description>As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino’s film about Sam Altman’s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume design is by Jonathan Anderson , who, as creative director of Dior, is a powerful arbiter of taste. Fashion’s sharpest eye has been hired to dress its least promising subject. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eceafe27e894c56e1922fed886a18b07" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eceafe27e894c56e1922fed886a18b07" medium="image"/>
 </item>
 <item>
 <title>If you must vibe code, here are some projects we'd like to see</title>
@@ -1412,17 +1434,6 @@
 <media:content url="https://image.theregister.com/?imageId=249462&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search</title>
-<link>https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968</link>
-<guid isPermaLink="false">462ce2aa7605b339ec7c42b2abff455522df506ff853212318b3d3822f8b6372</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 17:33:00 +0000</pubDate>
-<description>Microsoft has added more features to Windows Search, including actions for performing calculations and connecting to a VPN. Windows Search has been on a bit of a roll of late . Frequently the punchline to Windows jokes, the component has benefited from performance improvements and a general decluttering of its results. However, Microsoft being Microsoft, what should be a tool with a clear and simple purpose (finding files) is gradually expanding its scope. We'd call it "Notepadization"– where a venerable component designed for one thing ends up being a jack of all trades and master of none. Notepad has suffered from feature creep over the years – gaining formatting options and extra functions that arguably detracted from the core purpose of a text editor. Windows Search appears to be heading for the same fate. Windows Insiders in the Experimental Channel got some new actions last week (as part of a gradual rollout). Users can now perform calculations from Windows Search, perform unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. We're not quite sure who some of these functions are aimed at. After all, Windows already has a perfectly good tool for calculations called… Calculator. Problems with text parsing also remain present – in the experimental version we tried, "put the taskbar on top" showed an action to reposition the taskbar to the top of the screen, while "reposition the taskbar to the top" left the system confused and, instead, recommended a search of the web. All of this highlights an issue with Microsoft's Windows development. We'd much rather the company focus on making Windows Search as good as it can be at finding things. The tech giant, however, seems intent on shoehorning unnecessary functionality into the service. Last year, Microsoft toyed with the idea of replacing Windows Search with Copilot . At the time, we described the opt-in functionality as "just another gateway into the Copilot app." We also hoped that the functionality would never be forced onto users by default. Sadly, although the word "Copilot" is missing, Microsoft's AI assistant's hand is still evident in the latest previews as the scope of Windows Search expands. There is, of course, no guarantee that what shows up in the Windows Insider Experimental Channel will ever make it to production. However, in this instance, the direction of travel is clear. ®</description>
-<enclosure url="https://image.theregister.com/?imageId=1680907&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=1680907&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>More ChatGPT users can try Skydive AI agent for free, with some caveats</title>
 <link>https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access</link>
 <guid isPermaLink="false">6857fbde64007ebe7781878646ee260a630f5512c40d32da7c5d426c3f43cba7</guid>
@@ -1432,17 +1443,6 @@
 <description>ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg" medium="image"/>
-</item>
-<item>
-<title>Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain</title>
-<link>https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945</link>
-<guid isPermaLink="false">172521f9f136d68bae0618a0e77499bd5ce15fea0cfbfbfa06cd998b2aa5d34d</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 16:31:00 +0000</pubDate>
-<description>The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand. According to market intelligence firm TrendForce, the semiconductor industry is swelling its coffers thanks to the continuing craze for AI infrastructure. This is good news for shareholders, but bad news for buyers, who face inflated prices all round. Its latest figures address the IC design industry, meaning companies that develop and sell chips but have them manufactured by other companies, such as contract manufacturing giant TSMC. This category includes well-known brands such as Nvidia and AMD, but not others such as Intel that own and operate their own chip factories. TrendForce says that this segment saw its revenue increase by 81 percent during the third quarter of 2026, compared with the same period last year, reaching $168.57 billion. The market watcher has used revenue figures adjusted to calendar year periods - some of the firms report earnings to a fiscal year. Two of the largest firms – Nvidia and Broadcom – saw triple digit year-on-year growth, it claims. Nvidia’s performance is partly due to its Vera Rubin datacenter AI platform turning over $20 billion in revenue for the firm during its first quarter of shipments, but the GPU giant’s networking business also contributed more than $21 billion. As for Broadcom, its performance is largely due to its XPU custom AI accelerator ASIC portfolio, which accounted for approximately 75 percent of it $24.6 billion revenue during the quarter, TrendForce claims. Three of its XPU designs entered mass production in 2026, with one additional design scheduled to enter production in each of 2027 and 2028. The Register covered Broadcom’s fiscal Q4, which ended on November 1, here . The Taiwanese market intelligence firm notes that the US has expanded existing geographical restrictions on advanced technology exports to also cover remote access to AI chips . This means that cloud operators that provide AI compute resources have to limit who is allowed to access them. The new restrictions came in the wake of allegations about Nvidia GPUs being smuggled into China , and have set many companies back in the country , formerly one of the largest markets for Nvidia. But it could have wider implications, such as affecting future datacenter construction, TrendForce says. Qualcomm recently cut jobs in its Alphawave datacenter subsidiary , for example. Demand for key equipment such as switches and optical modules could be impacted, as well as other components. And for chip design firms with more exposure to the consumer market, there may be disruption stemming from falling demand in areas such as the PC market. Analyst IDC recently forecast that PC shipments will fall 13.9 percent to 255 million units by the end of 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink</description>
-<enclosure url="https://image.theregister.com/?imageId=259509&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=259509&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>Happy Linux 7.4 release to all who celebrate: What’s inside</title>
