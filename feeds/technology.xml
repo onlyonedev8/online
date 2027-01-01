@@ -4,6 +4,215 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Bacterial debris can reset cells' internal clocks</title>
+<link>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks</link>
+<guid isPermaLink="false">8c602ccee16405240e9e4e036febf7aa086493cf0f2550c733c41d68b1a7d280</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 17:01:02 +0000</pubDate>
+<description>In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours and acts as an internal clock. These cellular clocks stay matched to the outside world by taking cues from things like light, temperature, and mealtimes. Now, a team led by biologists Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz, found bacteria can also set those cellular clocks. In lab dishes, exposure to bacteria shifted the clocks of mouse cells by as much as 12 hours, even when the bacteria were dead. Human cells, plants, and algae also responded, though less dramatically. The team suggests that microbes, which live inside us and nearly everywhere around us, may be another timekeeping signal that has gone largely unrecognized. A cellular clock The body’s master clock sits in the brain, where it receives information about light from the eyes. It coordinates countless smaller clocks in the liver, lungs, skin, and other tissues. All of these clocks run on a feedback loop. One pair of proteins switches on the genes for two others, called PER and CRY. As PER and CRY build up, they shut down the pair that started the process, which stops their own production. As these proteins gradually break down, the block lifts, and the cycle starts over, roughly once a day. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="false">84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+<description>Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a "Umber Finch" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios , Anthropic recently removed a tool called "Glistening … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach</title>
+<link>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident</link>
+<guid isPermaLink="false">3c2e048a89177d104bce958f3d706d92d405a5f4fe74084452327e28c05a23b9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:50:29 +0000</pubDate>
+<description>The breach was discovered on December 15.</description>
+<enclosure url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" medium="image"/>
+</item>
+<item>
+<title>Meet Blood, an agent-first programming language coders actually enjoy</title>
+<link>https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776</link>
+<guid isPermaLink="false">417f191f41c624de2d6d49fd347ec50b75c91c9ad72dffeff40de1c3419e8e58</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:30:00 +0000</pubDate>
+<description>Hand coding was declared obsolete in 2026, and human code review may be the next to fall to AI’s omnivorous autocomplete, but – oh, the irony – programming languages themselves are now a hotbed of activity. It's equally ironic that Blood, a programming language built specifically for AI agents, is now rapidly growing in popularity among us meat proxies . “Blood might be the first programming language in history where developers are shipping working apps overnight without knowing a single line of [the code’s] syntax,” said Google AI developer Muhammad Farooq on his Pragmatic Engineering YouTube channel . Debuting December 22, Blood has already garnered over 31,000 stars on GitHub. The newly minted Bloodbath directory lists 242 apps that have already been built using Blood, including a download manager, a markdown editor, a transcriber, and games aplenty. Using Blood “is the most fun I've had building a desktop application in 20 years,” wrote longtime developer Geoffrey Huntley in an X post . 'A stupidly fast language' Blood is largely the creation of Kit Langton , a developer at Anomaly who also created the OpenCode coding agent for the company. The language is still in an “early pre-alpha stage” of gestation, according to its website , and so shouldn’t be used anywhere near production servers. The encryption support and ownership models aren’t shipshape. And don’t even think about backward compatibility before the still-unscheduled 1.0 release. But these limitations didn’t stop Anomaly coming with the marketing guns a-blazin’, labeling it “a stupidly fast language for building anything” and promoting it with an unapologetically AI-generated video . Blood’s terminal engine is 50% faster than Libghostty , the video claimed. Benchmarks also showed a Blood app decoding a PNG image 3.24 times faster (272.1 ms vs. 882.2 ms) than the standard libpng C library at the same task (though other benchmarks were more “noisy,” Anomaly admits). Blood also produces compact code. A GameBoy emulator that Langton built is only 563 KB – smaller than its own icon, he reported in the promotional video. A language focused on agents Under the hood, Blood uses the same LLVM that Rust and C deploy to compile code. It combines compile-time memory safety with built-in verification — including refinement types, property tests, and finite model checking. It also bakes in structured concurrency, requiring neither garbage collection nor Rust-style lifetime annotations. What sets Blood apart from earlier languages is that users aren’t expected to write the syntax itself (though some do); instead, they are expected to task the agent to do the job. No more worries about forgetting a semicolon, or understanding the syntactic difference between an assignment and an equality statement. “We don’t read the code. We don’t write the code, give or take,” Langton told a YouTube interviewer. Each compiler release ships with a SKILL.md file for agents to consult. The command line also detects</description>
+<enclosure url="https://image.theregister.com/?imageId=5318780&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318780&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>Meet the NSA's top secret hidden figures: the Queens of Code</title>
+<link>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code</link>
+<guid isPermaLink="false">38cf3dadcbeb78202845a486d8fc5ac71c00c05b1873716e87a95784724bc241</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 16:21:15 +0000</pubDate>
+<description>Ask someone to name a historical female computer scientist and they'll likely point to Ada Lovelace, Grace Hopper, or Margaret Hamilton . Very few people would cite Dottie Toplitzky Blum, Virginia Jenkins Riley, or Nancy Welker, all of whom worked for the US National Security Agency (NSA) as computer programmers during the 1960s, 1970s, and 1980s. They and other unsung heroines at the forefront of computer technology during those decades finally get their due in a recent book, Queens of Code: Inspiring True Stories from NSA's Computing Women , by Eileen Buckholtz Buckholtz is a prolific author, having published more than 40 books for all ages, including co-authoring the Micro Adventure series for children with Ruth Glick. But she also spent 30 years working as a computer scientist for the NSA. Even then, she was interested in writing, but the one thing she couldn't write about was her NSA work. "I thought, I'm really sitting on the best story ever. But I had signed security agreements not to disclose classified material," she told Ars, and breaking them could lead to a prison sentence. "It wasn't an empty threat." Buckholtz revisited the idea when Liz Mundy published Code Girls: The Untold Story of the American Women Code Breakers of World War II in 2017, drawing on recently declassified material from that era. A trip to the National Museum of Computing the following year strengthened her resolve. "This beautiful museum was full of stories about all the men who had contributed to computers and computer science, but there were only two women," Buckholtz recalled. "I had worked with over 150 women during the 30 years I was at the NSA, so that didn't sit well with me." Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
+<link>https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</link>
+<guid isPermaLink="false">2603d688092f125e24d39547b593395501010c464e5b63cea37cdaf01c027749</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 15:00:23 +0000</pubDate>
+<description>A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more? Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e7f38f662ee22b9d39ccff826504fe6" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e7f38f662ee22b9d39ccff826504fe6" medium="image"/>
+</item>
+<item>
+<title>Inside the lobbying war over the US AI laws</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists</link>
+<guid isPermaLink="false">acf4378e6ca041ae43ecb075c05f1d3ee0125d303c4c96f008037db64972a378</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 15:00:22 +0000</pubDate>
+<description>Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business &amp; my customers. We can’t afford it,” said one of Gavin Newsom. Dozens of these billboards blanketed Interstate 80, between the Bay Area and Sacramento, during the summer of 2025. They had been paid for by Chamber of Progress, a tech trade group that counts companies such as Amazon, Uber and DoorDash, among its members. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0da15a0f20ea381ff0582780841700a3" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0da15a0f20ea381ff0582780841700a3" medium="image"/>
+</item>
+<item>
+<title>China proposes law to curb runaway AI models, raising hope of US safety pact</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact</link>
+<guid isPermaLink="false">75c77e50ae18f584946ff9bc5bfab33902bbfeabcf4c1005d5654b178e718992</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:11:33 +0000</pubDate>
+<description>Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba162acf27e977ad6705dcc44d81c76d" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba162acf27e977ad6705dcc44d81c76d" medium="image"/>
+</item>
+<item>
+<title>Disney rings in the new year with full trailer for Ahsoka S2</title>
+<link>https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2</link>
+<guid isPermaLink="false">2ba741122e35697ab5cd53f9aa0662ca1402a1bf684f784d0e43a43266cc130d</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:11:07 +0000</pubDate>
+<description>We haven't seen much about the second season of Ahsoka since the first teaser dropped during last summer's D23 fan event. Disney+ chose to ring in the new year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be action-packed. (Spoilers for S1 below.) Previously : The Jedi Padawan of Anakin Skywalker, Ahsoka was introduced as a supporting character in 2008’s animated film Star Wars: The Clone Wars and the subsequent animated series. The character returned in the sequel series Star Wars Rebels (2014–2018) as a member of the Rebel Alliance, operating under the codename Fulcrum, and made numerous other cameo appearances in the extended Star Wars universe. Rosario Dawson’s live-action version made her debut in The Mandalorian ‘s second season. She also appeared briefly in The Book of Boba Fett . Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" medium="image"/>
+</item>
+<item>
+<title>Black Box: The Chatbots | The Line | Episode 5</title>
+<link>https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5</link>
+<guid isPermaLink="false">cf1b098d41075c2dbee8d8c70d0748438ed83ff5ca096dfc91f11a6e786da8ba</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:00:22 +0000</pubDate>
+<description>Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b9753b1db50e4a0b6246da2b9dbfa80" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b9753b1db50e4a0b6246da2b9dbfa80" medium="image"/>
+</item>
+<item>
+<title>Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs</title>
+<link>https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers</link>
+<guid isPermaLink="false">c600ca6bb2c3fa974db44e0dc890e2aad6330eea07cc9db551c8f659ae94f39d</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:00:20 +0000</pubDate>
+<description>Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c59be65033a4f64503799603d110290" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c59be65033a4f64503799603d110290" medium="image"/>
+</item>
+<item>
+<title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</title>
+<link>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</link>
+<guid isPermaLink="false">218057cd2064188df29e76c47cc499e458d1270d17cdf971db332b1609237b64</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
+<description>Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is a big year for monsters, with the depictions of Dracula , Frankenstein , and Dr. Jekyll and Mr. Hyde on the big screen entering the public domain. Duke Law School's Center for the Study of the Public Domain and copyright attorney Aaron Moss have each shared lists of some of the most well-known works that are now free to use. Here are some of the mo … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Meet the new tech laws of 2027</title>
+<link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+<guid isPermaLink="false">739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects. Ca … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>What to expect at CES 2027</title>
+<link>https://www.theverge.com/tech/1063871/ces-2027-what-to-expect</link>
+<guid isPermaLink="false">bd284e6c4ff1b3346e99e8c36c5c6b28f99132257709dfee38741bac8191af5c</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope to launch in 2027. At the top of our watch list: laptops, TVs, smart home gadgets, wearables, and the huge push for health tech this year. AI gadgets almost certainly will be back in force - hopefully with ideas beyond "always listening to you" this time around. We're also expecting robots, again. Many more robots. CES 2027's first e … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Strange prehistoric squid was the chunkiest of its kind</title>
+<link>https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind</link>
+<guid isPermaLink="false">2e2676f3fd0cbfacc4469e012187add8816d157764b232c090554a0f1ab50374</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>Is it possible to recreate a soft-bodied animal that died millions of years ago based only on a small piece of bone it left behind? While soft tissues are rarely preserved, extinct squid ancestors known as belemnites had a cylindrical, slightly tapered internal skeleton known as a rostrum (not to be confused with the hard beak of existing squid that is also called the rostrum). It is this posterior structure that has earned Wyoteuthis linsterorum the distinction of being the thickest squid ever. Millions of belemnite rostrums, nicknamed “squid butts,” have surfaced during paleontological excavations at the Sundance Formation in Wyoming. This only seems bizarre because the region is now a landlocked expanse of shale and sandstone. About 168 to 157 million years ago, during the Middle to Late Jurassic, it was at the bottom of a prehistoric inland sea that stretched across much of the northwestern United States. Most Sundance belemnite fossils are much narrower than two specimens unearthed by paleontologist Bill Wahl and his research team. Wahl, of the Wyoming Dinosaur Center, recognized that these belemnite rostra needed further observation. Those observations revealed the oddity that would later be called Wyoteuthis linsterorum. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Physical AI’s big year came with warning signs of a possible slowdown</title>
+<link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing</link>
+<guid isPermaLink="false">2e1d2af3602328b6442017c45a51d529ba8caeb52a8905279452c0879447d1b3</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+<description>From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in warehouses and factories. Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air. Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods. Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities. Read full article Comments</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Secondhand electronics marketplaces boomed in 2026 as device prices soared</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics</link>
+<guid isPermaLink="false">2f5662b0c3b1515ded1bd4babb81e326bcfe776b5f68feaed6ae4f15ffca3f9e</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 11:00:17 +0000</pubDate>
+<description>Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And the trend is only expected to continue in 2027, according to industry analysts and the companies that operate those marketplaces. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b69560f50b1beaf315d87f1284807e7c" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b69560f50b1beaf315d87f1284807e7c" medium="image"/>
+</item>
+<item>
+<title>The rise of the alt AI accelerators</title>
+<link>https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280</link>
+<guid isPermaLink="false">79fc99a7d0f1efddd723ca2b8a9aeb43004e4c90fa4fc39c701cee47a71401d7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 09:14:00 +0000</pubDate>
+<description>November's SC26 conference was chock full of Nvidia news, both from the company and about it, which served to suck a lot of the rhetorical oxygen out of the Windy City. Primary rival AMD's messaging around its new CPUs and GPUs was a bit muted due to the onslaught of fast-moving Nvidia news. Tough town and sometimes you just can't catch a break. But one thing I noticed was a bit higher profile for the other guys. You know, the companies that have been laboring for years to earn a seat at the accelerator table and build a sustainable niche. None of them is claiming to replace the general-purpose accelerator. The pitches are narrower: certain scientific codes, certain inference patterns, or certain efficiency targets that they can hit faster, cheaper, or more efficiently with their gear vs GPUs. Nvidia and AMD will sell every unit they can produce over the next year (probably two.) That's not in question. The more useful way to look at these alternatives is whether their story is strong enough to establish a durable niche by the end of 2027 – something that gives them a real foothold going into 2028 rather than remaining a long-running science project. None of these companies is new. They have all been at this for years, and most have raised multiple private rounds. Most venture capitalists are happy to wait years for their returns, but eventually there are limits. Grading the gang of 4 I see four companies who have worked themselves into position to make a move over the next year or so. They aren't going to have any impact on the giants, but if they continue to execute, they can carve themselves a slice of mind and revenue share that's big enough to drive them into 2028. Cerebras (founded 2016) has arguably turned its wafer-scale chips with extreme memory bandwidth into a long-term winner. Revenue has grown 70 percent over the past year, it has money in the bank, and its debt is under control. That's saying a lot for a relatively new company in such a capital-intensive segment. Its approach is entirely different from conventional accelerators, which makes it hard to copy. The latest move is disaggregated inference: conventional GPUs handle prefill, their systems handle token generation. It says this raises throughput per megawatt. Cerebras had a big presence at the show, including sessions, real and growing revenue, and cloud partnerships. The hardware is large and specialized, the slice it can take is still mostly high-speed inference and a few scientific workloads, but the company is further along than the others in turning that slice into solid business. Grade: A-. Unique architecture plus actual commercial traction gives them the clearest path to a durable niche by the end of 2027. NextSilicon (founded 2017) uses a reconfigurable accelerator that tries to adapt the hardware to the application rather than forcing the application to fit a fixed GPU. It has Maverick-2 systems running at Los Alamos and earlier deployments at Sandia. The claim is h</description>
+<enclosure url="https://image.theregister.com/?imageId=5313334&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5313334&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>The iPhone is turning 20: share your memories</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories</link>
+<guid isPermaLink="false">b3b26a58a7c0e1dcc2e3fe33702d57a9dd4694608c6c94dc31f9bd52432e20c4</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 09:00:16 +0000</pubDate>
+<description>To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this. To mark 20 years of the iPhone, we’d like to hear your memories. When did you get your first one? What impact did it have on you? Has your relationship with your phone changed over time? Share your pictures and stories below. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f113c3b817487389b1ec9a50acfbce20" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f113c3b817487389b1ec9a50acfbce20" medium="image"/>
+</item>
+<item>
 <title>Risks for economy and environment if datacentre rollout bungled, MP warns</title>
 <link>https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</link>
 <guid isPermaLink="false">d7cba276b8b54524360a9e9fee1c4aeeaab9f58934965411e51eb0ec116eecbf</guid>
@@ -79,6 +288,17 @@
 <description>Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890. "We have determined that hosting the parade that day is not a safe or viable option," Rose Parade organizers determined on Wednesday. The storm system has been supercharged by a record-breaking El Niño event , which - along with climate change - ha … Read the full story at The Verge.</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>End of the payphone? BT to scrap charges at all 10,000 UK phone boxes</title>
+<link>https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes</link>
+<guid isPermaLink="false">4943a2829c97a6f50da48d729c1fbe3c8cdc5590982de0f80dd09bec70b2f981</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 18:09:38 +0000</pubDate>
+<description>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4a28ef3ca72b5ed4a623d1384c0f2a03" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4a28ef3ca72b5ed4a623d1384c0f2a03" medium="image"/>
 </item>
 <item>
 <title>New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators</title>
@@ -330,8 +550,8 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 10:00:48 +0000</pubDate>
 <description>Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war and their long-term impact on the ecosystem. A probe stands ready to be submerged, as does a sediment tray swaying from a crane. Then someone spots two white contrails cutting across the sky. “Jamming is under way,” a distorted voice announces from the bridge through a loudspeaker. The ship’s GPS malfunctions and the Institute of Oceanology of the Polish Academy of Sciences’ plans are put on hold. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50ad58a1357df84c8909c13174c8ce3d" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50ad58a1357df84c8909c13174c8ce3d" medium="image"/>
+<enclosure url="https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=527c64189518de024057fa17df82e9c5" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=527c64189518de024057fa17df82e9c5" medium="image"/>
 </item>
 <item>
 <title>Airbus wings it to French cloud, but leaves plenty of baggage at AWS</title>
@@ -365,28 +585,6 @@
 <description>The The Death Bets Act has been signed into law.</description>
 <enclosure url="https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg" medium="image"/>
-</item>
-<item>
-<title>‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday</title>
-<link>https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman</link>
-<guid isPermaLink="false">3aeb8d645429a6d917932fdeb3cb2d53fe4debeb98dff9886559fee50e062b7b</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 05:00:44 +0000</pubDate>
-<description>Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story. Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world about the mortal peril into which it’s now pitched. And he did so the best way he knew how: witty liberal commentary in erudite east coast periodicals and meta-textual podcasts. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36bf1f32415262b2f3cd929b6e6e65c5" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36bf1f32415262b2f3cd929b6e6e65c5" medium="image"/>
-</item>
-<item>
-<title>Monkey see, monkey tee: how internet memes become merch ‘within minutes’</title>
-<link>https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal</link>
-<guid isPermaLink="false">7da6b0ecd14f748f740ec95797caff16844dcb39045fb50d1cbde813a8225a19</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 02:25:54 +0000</pubDate>
-<description>Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email In 2026, by the time a viral story surfaced in most group chats, someone was likely already selling a T-shirt of it. The meme-to-merch pipeline has shortened to “minutes”. Thanks to a combination of print-on-demand services, which allow people to sell designs to consumers before any physical products are made, and generative AI, monetising viral momentum has never been easier, or faster. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=282229dc2af5515e4abb303645495421" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=282229dc2af5515e4abb303645495421" medium="image"/>
 </item>
 <item>
 <title>The TVs from CES 2027 that have been announced so far</title>
@@ -587,17 +785,6 @@
 <media:content url="https://image.theregister.com/?imageId=234630&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</title>
-<link>https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement</link>
-<guid isPermaLink="false">ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 15:23:46 +0000</pubDate>
-<description>Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday , Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement. The lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms "addictive" to kids by design. Meta ag … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>From GTA to gamer brain to retro C64s: our most popular gaming articles of the year</title>
 <link>https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year</link>
 <guid isPermaLink="false">87ca1822494f9f48e0b7c4565b5f01ef46379b26da2ec9455c403994808f773b</guid>
@@ -640,28 +827,6 @@
 <description>It took three spacewalks and some quick thinking from engineers, but the International Space Station (ISS) is back up to full cooling capacity after a pump failure knocked one of two coolant loops out of commission. A pair of astronauts, NASA's Anil Menon and the Canadian Space Agency's (CSA's) Joshua Kutryk, kicked off proceedings on December 24, with a spacewalk to remove the faulty pump. The duo managed to loosen bolts on both the failed and spare pump modules, disconnect three of five electrical connectors, and disconnect two of four quick-disconnect fluid lines before running into problems with a spool positioning device, a clamp that had to be removed prior to uninstalling the quick-disconnect. Engineers on the ground pondered the problem, and they postponed a second spacewalk to December 27. Then, the duo headed out of the outpost again with instructions to dismantle a bail handle that, according to NASA, "provides mechanical leverage to engage, lock, or release pressurized fluid lines." Once disassembled, the team was able to remove the stuck spool-positioning device and disconnect the remaining fluid lines. The failed pump module could then be removed, and the spare bolted in place and connected to power. Ground controllers performed a short spin-up of the pump's motors to check it was operational. The astronauts connected the fluid lines on a final third spacewalk on December 29, and ground controllers verified that cooling Loop B was operating normally once again. The next task will be restoring power to payloads and non-essential systems shut down after the loop went offline on December 21. The loop was launched in 2002 and made operational as part of STS-116 , a Space Shuttle mission in 2006. The Loop A pump was replaced in 2013 after a failure. The pump's longevity is impressive, and the repair work will provide important lessons for operating any future Moon base, where similar failures requiring tool-wielding humans in spacesuits are inevitable. In the meantime, the actions of the astronauts and engineers have ensured the ISS will soon be fully operational once again. Although the crew was never in any danger, a failure of the other cooling loop would have required some swift action. With redundancy restored, the station's crew and controllers on the ground can get back to making the best use of the ISS's remaining years in orbit. ®</description>
 <enclosure url="https://image.theregister.com/?imageId=1589584&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=1589584&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Google’s Gemini AI code breach is being investigated by the FBI</title>
-<link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-<guid isPermaLink="false">8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
-<description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>SwitchBot’s new AI Art Frame made me rethink color E Ink</title>
-<link>https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on</link>
-<guid isPermaLink="false">ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
-<description>The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame , I'm slowly coming around. Not only was I struck by how much some of the artwork resembled actual prints, but I also had more fun than I expected experimenting with the display. I even enjoyed using some of SwitchBot's gimmicky AI tools to turn my own doodles into artwork, which I was happy to put on display. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Will Face ID ever be available on Mac? (And why it isn't already)</title>
@@ -708,17 +873,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp" medium="image"/>
 </item>
 <item>
-<title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-<guid isPermaLink="false">d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-<description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Grado GW200 review: Open-back sound that sizzles, with the usual caveats</title>
 <link>https://www.engadget.com/2359214/grado-gw200-review</link>
 <guid isPermaLink="false">0a2624ab2894024f9218547d95c0452d1944407db74ba2b949dd3c47b7de6640</guid>
@@ -728,17 +882,6 @@
 <description>The GW200's open-back design delivers a rare "in the room" feel without wires, as long as you don't mind everyone else hearing it too.</description>
 <enclosure url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" medium="image"/>
-</item>
-<item>
-<title>Gigs, AI and the hellish job hunt in today’s San Francisco</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco</link>
-<guid isPermaLink="false">d0c8f193b4b42c449427a9b99d4ff8f17546755d69425eb0ece0a0bb94f0d987</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 12:00:20 +0000</pubDate>
-<description>The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting. This is what the job hunt in San Francisco looks like in 2026. When I left the city and my full-time reporting job for a master’s program in Paris in 2024, I didn’t realize I’d picked one of the most consequential stretches in history to step out of the US job market, and San Francisco. I came back to billboards I can’t decipher , apartment hunters vibe coding AI tools to quickly snag the increasingly limited one-bedrooms, and a median rent 25% higher than last year’s . Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=096e5abf5bbe1e245600cae2450d5bd7" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=096e5abf5bbe1e245600cae2450d5bd7" medium="image"/>
 </item>
 <item>
 <title>Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.</title>
@@ -763,28 +906,6 @@
 <media:content url="https://image.theregister.com/?imageId=5317053&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman</link>
-<guid isPermaLink="false">5c312da4843bc0b61a35a4e9f225fa57b97c4440659d7964aeba6f17e7017ab3</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:46:55 +0000</pubDate>
-<description>Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executive of Microsoft AI and the co-founder of Deepmind, who has worked in AI for 17 years, said he was feeling “deeply shaken by what we’re seeing” as AI capabilities advanced more rapidly than humans’ ability to contain them. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5414794569f3b2b08c47641bb3ef8f6c" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5414794569f3b2b08c47641bb3ef8f6c" medium="image"/>
-</item>
-<item>
-<title>Trump's paid access to Truth Social posts could be unconstitutional, judge says</title>
-<link>https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution</link>
-<guid isPermaLink="false">ee469e95dbb9737b80b7f386506004540c424a272783bff4e93de196e503110d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 10:49:52 +0000</pubDate>
-<description>Trump may not be able to sell early access to his Truth Social posts for much longer.</description>
-<enclosure url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" medium="image"/>
-</item>
-<item>
 <title>Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee</title>
 <link>https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588</link>
 <guid isPermaLink="false">cf7227c2c625c7629a8d777e26829cd4e4cb685f7011bfc8ac2ce6d80e2e62d6</guid>
@@ -805,17 +926,6 @@
 <description>Public supercomputers have a problem that has little to do with floating-point arithmetic: more people want to use them than there are computing hours to go around. University researchers want to simulate everything from molecules to the universe. Manufacturers need to test designs they cannot easily build. AI startups want access to GPUs they could not otherwise afford. Governments paying for the machines would also like some scientific discoveries and economic returns for their money. The tension is visible at Oak Ridge's Leadership Computing Facility, where CTO Scott Atchley says requests for Frontier run three to five times higher than available capacity. The European Union and the UK have their own schemes for dividing publicly backed AI compute between research and industry. So when scientists and businesses both have a good case for access, who gets the GPUs? And what does the public get in exchange? The queue is longer than the machine Publicly funded computing sounds like an open door. In practice, there are different queues, and the rules depend on which one you join. At Oak Ridge, 60 percent of Frontier's traditional computing allocation goes through INCITE, a peer-reviewed scheme for large scientific projects. Another 30 percent goes through the ASCR Leadership Computing Challenge, which supports US Department of Energy priorities. The remaining 10 percent is reserved for smaller, director-approved projects, including work to get applications ready for larger runs. Atchley estimates that about half of Frontier's users are academics, 40 percent come from government, and 10 percent from industry. Those are proportions of users, not shares of the machine's node-hours. Without node-hour figures for each group, the percentages tell us who's getting through the door, not how much of the machine they take. EuroHPC's AI Factories have different routes for scientific AI research and industrial innovation. Britain's AI Research Resource has offered access to universities, companies, and public sector teams through calls tied to particular research aims. These aren't all applicants jostling in one enormous queue. Governments have built different doors into their machines, deciding which kinds of work each door is meant to admit. Good science. Can your code handle it? Getting a public allocation is not just a matter of having a clever research question. Reviewers also want to know whether the application will make good use of some very expensive hardware. INCITE proposals undergo both a technical-readiness assessment and peer review of their scientific or technical impact. Does the software use GPUs effectively, and can it scale? Atchley says applicants generally need to show they can use at least 20 percent of the machine. The trade-off is familiar elsewhere, even if the tests differ. Under EuroHPC's industrial access rules, smaller Playground and Fast Lane requests undergo eligibility and technical checks. Large Scale proposals also face expert</description>
 <enclosure url="https://image.theregister.com/?imageId=5313444&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5313444&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>AI agents could be tasked with running disinformation drives, experts warn</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation</link>
-<guid isPermaLink="false">3a2dc8feb79ff566cb9401b641cb497588d46258387139224ee5fba08f2a5135</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 08:00:16 +0000</pubDate>
-<description>Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns. Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition and in a sophisticated scam to lure African men to the Russian frontline in Ukraine . Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=532d0dc52ed16c4bb687719758a65188" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=532d0dc52ed16c4bb687719758a65188" medium="image"/>
 </item>
 <item>
 <title>Google cries thief as attacker steals code from two AI models</title>
@@ -939,17 +1049,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed</title>
-<link>https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</link>
-<guid isPermaLink="false">8ae73541b1f508c801419d8f5e0fe44cfc8d323967b0969d150c37a407778141</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 10:09:46 +0000</pubDate>
-<description>Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c968be5269221d266fb5981eecc0d17" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c968be5269221d266fb5981eecc0d17" medium="image"/>
-</item>
-<item>
 <title>Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems</title>
 <link>https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472</link>
 <guid isPermaLink="false">ba82cc8019332904d8b21469ec7f8bba9189a88b420c1019fdc5fbc0c4d20533</guid>
@@ -959,17 +1058,6 @@
 <description>The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without seeing some sort of cooling display. In my first 10 minutes walking the floor, I counted 20 companies I hadn't seen before at any SC show. The large industrial players from last year were back again with their massive displays, but they were joined by even more companies offering full-service systems. The size of their booths and the masses of equipment told me they weren't new to the business, they were just new to SC. There were still plenty of smaller component purveyors and specialists arrayed in every row and aisle. But one thing that stuck out to me was the large number of chip-to-rooftop one-stop shops. Many of them, if not most, offer multiple technology choices. These may have been new names at SC, but they were definitely not new to moving heat from here to there. Questions shift – answers emerging? Whether or not to liquid cool is no longer the question. Physics made that call. Today it's all about customers evaluating different technologies, vendors, scale, and costs while factoring in their unique situation and future path. Watching fluid surge through plumbing next to LEDs flipping PowerPoint marketing slides at a booth isn't going to answer those questions. A very timely new Open Compute Project paper, "Thermal Boundaries in AI Infrastructure, " [PDF], which came out in October, is the best public attempt I've seen to sort those questions out. It is dense, and it leans hard on its own framework language, but it is more systematic than most of what is available. The paper's co-authors argue that every cooling method (including air) is bounded by three things: efficiency, economics, and physics. It also argues that the industry only switches methods when it is forced to, because each new approach brings dependencies that operators would rather defer. Read that way, air, single-phase cold plate, two-phase cold plate, and immersion each occupy a different useful range, and none of them solves the whole problem. The conclusion is a multi-technology roadmap in which the industry keeps the supply chains, standards, and skills ready for more than one method. That last part is worth reading carefully. The paper is talking about preparedness at the industry level, not about any single datacenter installing several different cooling technologies side by side "just in case." Cooling infrastructure is a long-lived investment, usually a decade or more. Operators still have to pick the approach that fits the heat profile and the site they actually have, then design around that choice. Extending the planning horizon makes sense. Deploying multiple incompatible systems in the same facility as a hedge does not. On the technologies themselves, the paper is useful and incomplete at the same time. (I can sympathize, as this is often said about me.) Let's go deeper The pap</description>
 <enclosure url="https://image.theregister.com/?imageId=5312493&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5312493&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Millions of UK televisions may stop working in 2038 owing to Y2K-style bug</title>
-<link>https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug</link>
-<guid isPermaLink="false">cbb7695def924f4c57c6d333bb7146fcbcc0945ba4114a97a8a63a740682ef93</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 05:00:40 +0000</pubDate>
-<description>Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b77fc8a63c3ba9a066fccd4d0532cc6" medium="image"/>
 </item>
 <item>
 <title>AWS has a new way to hike prices, and GPUs may just be the beginning</title>
@@ -1093,28 +1181,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>2026 was the year that AI changed security forever</title>
-<link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever</link>
-<guid isPermaLink="false">ef8ec742d78d6dd3ff2b0021af89d06b0b1219cf70540c6333fef3ea08150b84</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
-<description>The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>TV Technica: Our picks for best 2026 shows</title>
-<link>https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows</link>
-<guid isPermaLink="false">7baa2738d71be3d4d1378dbc782aed93af8e048d4fea65a28acb8bc82eeac66c</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 12:00:05 +0000</pubDate>
-<description>Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again . We'll give you a heads-up when we get there. Streaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026. Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu. In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding. It was frankly a challenge to keep this year's selection down to a manageable number, which meant a few gems—such as Netflix's How to Get to Heaven from Belfast, Peacock's The 'Burbs , and BritBox's A Woman of Substance —ended up getting edged out, albeit still worthy of honorable mention. Also missing from this year's list is perennial favorite Only Murders in the Building —not because the latest London-based season isn't as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion. Ditto for S2 of Bad Monkey . The abundance of high-quality programming this year certainly attests to a creatively rich TV environment, however uncertain the future might be. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud</title>
 <link>https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361</link>
 <guid isPermaLink="false">4ed1dfbf386c4b3035089e3df8d7fd1daee44dacf07a7a1db0286350848aba86</guid>
@@ -1170,17 +1236,6 @@
 <media:content url="https://image.theregister.com/?imageId=5313346&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor</title>
-<link>https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5</link>
-<guid isPermaLink="false">dbd6ca4bb5eb6aaac4de1c7ea9de47db585cea2434d46dc4873c002ae846d3d0</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 07:00:45 +0000</pubDate>
-<description>We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0103137c16c9fb6285c0a2056975a84" medium="image"/>
-</item>
-<item>
 <title>Massive missions and family play-alongs: 15 great games to binge on into next year</title>
 <link>https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions</link>
 <guid isPermaLink="false">7238c56bf860b8ca46d9adf0f0d4ad567da538c38f7bff98d99801dd4e47d303</guid>
@@ -1212,17 +1267,6 @@
 <description>The brave new era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'd plant some seeds. The Reg FOSS desk is not a fan of generative AI, but our position feels increasingly lonely. We keep hearing of the miracles possible with LLM-augmented development, and we have covered a few projects that did give us positive impressions, such as the port of DR GEM to Linux , the revived NextBSD , and the artful recreation of the Classic MacOS Platinum-look Finder . They are exceptions to the general rule, though. Much LLM-generated software is so uninspired and unoriginal that we're getting tired. All-new Linux desktops, usually Wayland-based environments, often tiling or Mac-like. Ground-up homegrown operating systems – especially POSIX-style ones. (For a start, there were hundreds of the latter already... it's more or less a standard student exercise. Which does, of course, mean there was lots of code on GitHub to train the bots on.) The projects that impress us tend to revive stalled, hand-coded software, recreate existing tools, or bring old code to unexpected hardware and platforms. We're much less averse to LLM-generated code when it joins up human-written components or gets a project over some labor-intensive hump into something usable. That led us to cast our minds back over five years of writing for The Register and pick a few candidates. Let's start with some smaller, easier targets. Desktop improvement schemes We recently wrote about a remarkable and little-known part of the Xfce desktop called Panel Profiles . This little app lets you reconfigure the whole Xfce desktop layout in just a few clicks: you can transform it into imitations of several different versions of Windows, as well as macOS, GNOME 2, GNOME Shell, Unity, multiple versions of Xubuntu, and more. It's not completely unique, but no other desktop offers anything quite as versatile. Zorin OS includes a similar tool for GNOME called Zorin Appearance. Indeed, one of the selling points of the paid-for Zorin OS Pro is a wider choice of desktop layouts. But Zorin Appearance mainly relies on Zorin's extensive library of pre-installed GNOME extensions. These are what provide the necessary configurability, which is lacking from GNOME itself. The only other mainstream Linux desktop that's as configurable as Xfce is KDE Plasma, but it leaves the user to do the legwork. As far as we can find, there is nothing like a KDE equivalent of Panel-Profiles, and it would be very handy. If Zorin OS can do it to GNOME thanks to Zorin's extensions, then in theory, a pure-GNOME version would be possible as well – but it would also need to automatically install the necessary GNOME extensions. This would make it a rather more complicated task. Then again, we suspect that a common use case is folks who simply want to make GNOME a bit more Windows-like, and for that, a GNOME-panel-profiles app that installed and configured the special Flash</description>
 <enclosure url="https://image.theregister.com/?imageId=5308699&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5308699&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</title>
-<link>https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to</link>
-<guid isPermaLink="false">8c8fed670f1fcf0d33ab8989a000cb9ba6a8404576c820860ab3bd44aa4367b5</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Fri, 25 Dec 2026 11:00:28 +0000</pubDate>
-<description>This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm. In September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out . To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement. So, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026</title>
@@ -1269,17 +1313,6 @@
 <media:content url="https://image.theregister.com/?imageId=254465&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Celebrate nature's wild and wacky creatures with Animal Oddballs</title>
-<link>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs</link>
-<guid isPermaLink="false">c88849d0e935bfcc5390364dbe618d6338b402ca60590ca805f2279e014ce0a5</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 18:44:38 +0000</pubDate>
-<description>One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-David Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like The Suicide Squad or Thunderbolts* , except these creatures actually exist. Reynolds has teamed up again with National Geographic for a fun new docuseries, Animal Oddballs. It's not exactly a sequel to Underdogs , and it's shorter, with just three episodes. But it captures the same free spirit, striking the perfect balance between scientific revelation and accurate natural history, all delivered with Reynolds' trademark edgy comic tone. It's perfect fare for combatting that post-holiday malaise. "Of all the miracles we witnessed making Animal Oddballs , watching our whole family agree on what to watch might be the most impressive," Reynolds said in a statement. "It's literally the only time anyone listens to me." As before, the episodes organize the various oddball creatures according to themes: "Daringly Different," "Terrible Kids," and "Scrappy Eaters." The film crew spent over 700 days, across five continents, capturing the behavior of these very unusual creatures, employing underwater drones, motion-controlled robotics, and custom-built macro camera systems to do so. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>South Korean memory giant SK Hynix earmarks $10B for AI expansion</title>
 <link>https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424</link>
 <guid isPermaLink="false">d366fb18c7ed81888a2868cfb70aa9b856052f7c0a3224f60da4153523041473</guid>
@@ -1311,17 +1344,6 @@
 <description>NASA's Curiosity rover has become the longest-operating mission on the surface of Mars, breaking Opportunity's record on Wednesday, December 23. The plutonium-powered trundlebot landed in Gale Crater in 2012 and has spent the last 14 years rolling across the Martian surface. All told, the rover has operated for 5,112 Martian days , a day more than Opportunity's. Curiosity has yet to surpass the distance traveled by its predecessor – at the time of writing, the rover is just shy of 24 miles, compared to the 28.06 miles achieved by Opportunity before a dust storm ended its mission – but it did set a record-breaking elevation gain of 1 kilometer as it climbed up the slope of Mount Sharp, rising from the floor of Gale Crater. The rover began ascending the foothills of Mount Sharp two years after landing. Curiosity's longevity is due, in part, to the multi-mission radioisotope thermoelectric generator (MMRTG) that recharges the rover's batteries. The MMRTG decays over time, which means it will take increasingly longer to charge the batteries and this will eventually bring the mission to an end (unless something else breaks first). However, engineers at NASA's Jet Propulsion Laboratory are experts when it comes to eking out power from a dwindling supply – take the Voyager mission, which is approaching 50 years of operation from its RTGs. The rover and its sibling, Perseverance, have therefore benefited from multiple updates over the years. Reducing the amount of time the rover needs to be active is key, and, in 2021, the team looked into ways of combining two or three tasks – could the rover talk to an orbiter while rolling, or moving its arm? Could it take a nap if it finishes its tasks early? The answer was yes, maximizing the power supply's lifetime. The latest selfie snapped by the rover – a combination of dozens of images captured by the Mars Hand Lens Imager (MAHLI) camera on the end of the 2.5-meter-long robot arm, along with some extra from the rover's mast camera for scenery – shows visible damage from Martian rocks on the rover's wheels. According to JPL, "while engineers closely monitor any new damage, they aren't worried … despite some punctures, the wheels have years' worth of travel in them. (And in a worst-case scenario, Curiosity could remove the damaged part of the wheel's "tread" and still drive on the remaining part.)" The selfie, however, is an example of how operators are adapting to extend the rover's lifespan. The first selfie was taken in 2012 and required a careful choreography of arm motions. The process has since been adapted to reduce wear to about a day of normal science operations. NASA rover driver Joseph Carsten created and adapted the selfie process, calling the portrait and the procedure updates "a highlight of my career." "It's a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission." ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5318414&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318414&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</title>
-<link>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets</link>
-<guid isPermaLink="false">dd38114b6061c27e4721dcdfc1fdd9f3df9874b6e7d289b0f27de5f72c8f24b6</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 15:00:23 +0000</pubDate>
-<description>On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away. In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot. Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s. It is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light. In a recent Nature study, a team led by Amy Simon, a planetary scientist at NASA's Goddard Space Flight Center, used the OSIRIS-APEX spacecraft to watch Earth when it appeared as a distant, partly lit crescent. Their spectra show sunlight glinting off Earth's oceans, a signature that could one day reveal liquid water on a planet light years away. Read full article Comments</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" medium="image"/>
 </item>
 <item>
 <title>BSOD calls timeout on basketball machine</title>
@@ -1423,17 +1445,6 @@
 <media:content url="https://image.theregister.com/?imageId=5318338&amp;width=800" medium="image"/>
 </item>
 <item>
-<title>Nvidia appoints interim crisis team for the next time something goes Huang</title>
-<link>https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</link>
-<guid isPermaLink="false">d8527a4343fa6bafe89bd3c3c725da684dba78d8a863fc5b61244631039dbf39</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 18:29:19 +0000</pubDate>
-<description>Nvidia is infamous for having no designated successor to CEO Jensen Huang, a problem that bit the AI arms dealer when he briefly resigned. Now, the company's board is at least getting ready for the possibility it could be without him again. "Recently, I worked with the board and we created a new idea called the interim chief operating team," Huang said as the next stop on his humiliation tour saw him appear on the No Priors podcast this week. Huang said that "in the event I'm hit by a bus," this crisis team would be responsible for keeping "the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat." The formation of this team follows a roller coaster ride for Wall Street that began when revelations of Huang's extramarital affairs with employees and business partners, including a woman US authorities suspected of spying for Beijing, led to his resignation in November. The turmoil sent the company's share price into a nosedive, and while Huang was reinstated just 11 days after Nvidia announced his resignation, succession planning remains a concern among shareholders. The team would be designated in advance to maintain continuity if Huang were no longer able to carry out his duties. This crisis team, Huang noted, isn't a replacement for a succession plan. Speaking before the Senate Banking Committee earlier this month, Huang argued the company didn't need to name his successor in advance, essentially because Nvidia is just built different. Speaking on the No Priors podcast this week, he argued that designating an heir apparent wasn't the right model for Nvidia. "Nobody today can determine years from now or even several years from now what would be the best CEO for the company for the next 10, 20 years," he said. Instead, Huang argued that Nvidia's board should be creating the conditions so that when the time comes, there is a large pool of internal and external candidates who could step in. "Hopefully, when I finally go, I could tell the board a year in advance, and we can all work together to create the conditions … to find the next CEO," he said. But while Huang believes this is the right way to think about succession planning, he admits he's still working with the board to ensure Nvidia has a "world-class succession planning system." ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5311670&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5311670&amp;width=800" medium="image"/>
-</item>
-<item>
 <title>Whoop wants its AI agent to talk to your doctor – here’s how</title>
 <link>https://www.zdnet.com/health/whoop-ai-agent-doctor</link>
 <guid isPermaLink="false">fe8d7d5f7f3fbc7b3449c1a93942724d4ac82d586c959d22d0f70ae23e678d67</guid>
@@ -1443,17 +1454,6 @@
 <description>Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.</description>
 <enclosure url="https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg" type="image/jpeg"/>
 <media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg" medium="image"/>
-</item>
-<item>
-<title>Train schedule board derails to demand an update</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288</link>
-<guid isPermaLink="false">ef7b3ef5ac84d5e04fff59ead37e143d93867dd6a663a2abc4f777a355387129</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 17:20:09 +0000</pubDate>
-<description>Welcome to New Zealand! Home to fictional creatures, sheep, and proof that even on the other side of the world, you can't escape Windows Update. An eagle-eyed Register reader spotted this bit of digital signage at Wellington Station in New Zealand. It looks like Windows wants to elbow its way into the scheduling fun, suggesting that passengers looking for departures might instead fancy a dalliance with a Windows update. "Let's cross this one off your list" is the perky suggestion, with an estimate of how long that crossing might take. Aside from the fact that we strongly doubt that any passengers had updating Windows on their to-do lists at Wellington Station, we're not sure an update would be such a good idea anyway. For somebody who wants to get home after a day in the office, the risk that the signage might suffer a bout of electronic indigestion when all they want to know is where to get the next train to Upper Hutt is one they'd rather not take. For those unfamiliar with New Zealand, Wellington is the country's capital. You'll find it at the southwestern tip of the North Island, and the country's Parliament and Supreme Court are located there. According to the Wellington government website, it is "the world's southernmost capital city" and "a leading centre for creative industries, such as film and computer technology." What better place, therefore, for some borked signage? It demonstrates that the city is bang up to date (even if the computer running behind the scenes has an update pending). Indeed, Metlink rolled out new hardware at Wellington Station in 2020 to replace the elderly "Shipley's" system from the 1990s. According to Metlink, the previous system used "older style dot matrix displays" and the backend system was "unreliable with little resilience." Those are words that could never be applied to Microsoft Windows, which, as demonstrated here, is robust, resilient, and totally reliable. And would also very much like an update, if that's OK? ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5318291&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318291&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>
