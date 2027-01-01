@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Are Googlebooks powerful enough to replace your daily laptop?</title>
+<link>https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop</link>
+<guid isPermaLink="false">d126647b22890edea85ca8aad064911fd19e80c015f664af82c7680967a4d650</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:00:00 +0000</pubDate>
+<description>Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?</description>
+<enclosure url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" medium="image"/>
+</item>
+<item>
+<title>No needle needed! Play your records with an iPhone camera and GPT instead</title>
+<link>https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770</link>
+<guid isPermaLink="false">2a0a85a8530537c8636fe65c3f4fd2cf2b260fdf04c36f3283bbc48692e35c80</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:42:50 +0000</pubDate>
+<description>An AI researcher has found a way to play his tunes without a needle, relying instead on his iPhone camera and AI-written software to read and interpret the grooves in vinyl records. Matt Beton, a Cambridge mathematics graduate who helped establish the research team at open source AI company EXO Labs, put his expertise to work this December reconstructing record audio using OpenAI’s GPT-6.3 Astra in Codex and footage of a spinning record captured with his iPhone 17 Pro Max’s ultrawide camera. Based on the somewhat muffled audio he posted on X , it worked. Normally, one would use a needle that follows a record’s groove and transmits tiny vibrations to a cartridge that converts them into an electrical signal, which is amplified and turned into sound. But in a blog post accompanying the video demonstration, Beton explains how he did it optically. It seems simple at first glance: Point a camera at a spinning record, shoot a video, and get an AI model to write the software to figure out the rest. Broadly, yes: Video of the spinning record was captured at a shutter speed of 1/8,000 of a second at 60 fps, and AI was used to reconstruct the audio, but it was tricky, Beton explained. Reconstructing the audio required “some fiddly math,” Beton wrote, as well as considerable work aligning images of the record’s grooves. That work “was performed by GPT 6.3 Astra and almost certainly wouldn't have been possible with human hands.” First, there’s the problem of analyzing images of grooves whose centers were spaced just 0.12 millimeters apart on the record Beton used. That translates to about ten pixels between adjacent groove centers, which is “workable,” as Beton notes, but quite tricky. Not only did optical aberrations in the ultrawide lens reduce the usable area of each image, but Beton also had to figure out how to pinpoint the center of each groove at such a low resolution. Simply choosing the darkest pixel wasn’t good enough, Beton said, because that would limit estimates of the groove’s position to whole-pixel increments, producing excessively large jumps in the reconstructed audio signal. Beton addressed that by fitting a sine wave to the pixel brightness values, which he said allowed him to estimate the groove’s center to a fraction of a pixel. Stitching the images together yielded around 38,000 samples per revolution, resulting in an effective sample rate of around 21 kHz at 33⅓ rpm. With a way to establish the center of each groove, the images were aligned and denoised using pixel interpolation based on the groove path. An extra denoising step was undertaken to reduce hissing present in the output, and voilà: Run the footage through the AI-written software and you get audio from nothing but the camera’s pixels, without a microphone or reference recording. “This proof-of-concept showed that audio reconstruction using a video taken on an iPhone 17 Pro Max camera is possible,” Beton said, though he admits “there are a number of improvements to be made.”</description>
+<enclosure url="https://image.theregister.com/?imageId=5318783&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318783&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>What made California storms bad enough to postpone the Rose Parade</title>
+<link>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</link>
+<guid isPermaLink="false">b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:24:54 +0000</pubDate>
+<description>Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890. "We have determined that hosting the parade that day is not a safe or viable option," Rose Parade organizers determined on Wednesday. The storm system has been supercharged by a record-breaking El Niño event , which - along with climate change - ha … Read the full story at The Verge.</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
 <title>New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators</title>
 <link>https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect</link>
 <guid isPermaLink="false">2d706569d87dbb1e2bf7a56f575c94fc3a79a9c816f52fc0ce41f3c68ce1fbd3</guid>
@@ -351,7 +384,7 @@
 <source>Ars Technica</source>
 <category>technology</category>
 <pubDate>Wed, 30 Dec 2026 21:07:58 +0000</pubDate>
-<description>We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous "drummer curse." One of Spinal Tap's drummers perished in a "bizarre gardening accident"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just "a green globule" behind; and a fourth blew up onstage in the film's final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal. Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific "papers." This year's crop covers such topics as statistical issues with Santa's classification of children into "naughty" and "nice"; possible concussions suffered by Home Alone 's "wet bandits," Harry and Marv; the efficacy of video game health potions ; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked the process.) Read full article Comments</description>
+<description>We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous "drummer curse." One of Spinal Tap's drummers perished in a "bizarre gardening accident"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just "a green globule" behind; and a fourth blew up onstage in the film's final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal. Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific "papers." This year's crop covers such topics as statistical issues with Santa's classification of children into "naughty" and "nice"; possible concussions suffered by Home Alone 's "wet bandits," Harry and Marv; the efficacy of video game health potions ; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked through the process.) Read full article Comments</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg" medium="image"/>
 </item>
@@ -686,17 +719,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg" medium="image"/>
 </item>
 <item>
-<title>The year AI hacked it all</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-<guid isPermaLink="false">0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-<description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in "every major operating system and web browser," only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, … Read the full story at The Verge.</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>MariaDB welcomes AI-assisted contributions, but wants humans accountable</title>
 <link>https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036</link>
 <guid isPermaLink="false">541773837b2d64b6493e4beda99479c8adc9b2b96d87f5b2b76d2820b6ab810c</guid>
@@ -772,17 +794,6 @@
 <description>The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.</description>
 <enclosure url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" medium="image"/>
-</item>
-<item>
-<title>The reason why some USB ports are white</title>
-<link>https://www.engadget.com/2354142/reason-why-usb-ports-white</link>
-<guid isPermaLink="false">0932f90e2a5fabe737825162aeca5a9865ac683d7955e6831e7ba40bf5061b56</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" medium="image"/>
 </item>
 <item>
 <title>Google cries thief as attacker steals code from two AI models</title>
@@ -1443,17 +1454,6 @@
 <description>SpaceX has demonstrated that it can completely recover its Starship launch system, setting up the potential for full reusability of the monster rocket in the near future. The rocket launched on Monday, December 21. After successfully catching the Flight 16 Super Heavy Booster and wheeling it away, SpaceX repeated the feat by catching the Starship's second stage after approximately 22 hours in orbit. The achievement is the first time the company has managed to catch both parts of the launch system. On Flight 15, it caught the Starship second stage for the first time using the "chopsticks" on the launch tower, but was forced to send the Super Heavy Booster into the Gulf. It had demonstrated booster recovery in earlier tests, but the entire system was recovered on Flight 16 - an undoubted milestone for the company. For full reusability, the company will need to relaunch both parts of the system, but recovering both vehicles is still a feat of engineering prowess. According to the company's boss, Elon Musk, "Both ship and booster are in good shape and will be reflown." Other orbital launch systems have been partially reusable at best. NASA's Space Shuttle, for example, was mostly reusable but discarded its external propellant tank and required considerable time between missions for refurbishment. Blue Origin's New Shepard is fully reusable, but only suborbital. There were a few relatively minor issues during the mission, in which 24 Starlink V3 satellites were deployed. One of the Raptor engines on the Super Heavy Booster appeared to fail during the return to the launch site, and it looked like heat shield tiles were lost during the launch. Neither prevented the successful recovery of the entire orbital launch system, but will give engineers something to think about before the next mission. Also requiring thought are a demonstration of propellant transfer between two vehicles, essential for NASA's Artemis plans, and a docking test for the Artemis III mission. Both are scheduled for 2027. NASA Administrator Jared Isaacman, doubtless heaving a sigh of relief at the milestone, gave SpaceX his congratulations and wrote , "An extraordinary threshold crossed in space exploration. What a way to end the year." ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5318276&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318276&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Former Acorn bigwig on taking the BBC Micro to market</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224</link>
-<guid isPermaLink="false">a2e2cc2a9d7c326ac38ecef38e25ebc5b8421abf35b828286f5c0463f120eeee</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 13:03:00 +0000</pubDate>
-<description>The Acorn-built BBC Microcomputer – commissioned for the UK's national public service broadcaster's Computer Literacy Project – got over early production snags to become a massive success, and shifted over 1.5 million units. It has now been 45 years since the BBC Micro was launched. Acorn's former marketing boss, John Caswell, spoke to The Register about the ups and downs in selling the company's hardware to a public still getting to grips with this newfangled home computer thing… It was December 1981. The place was the Langham , a smart building in London which at the time was owned by the BBC, but is now an upscale hotel. The event was the unveiling of the BBC Microcomputer, a device put together in record time and one that wouldn't ship in any meaningful quantity until the following year. "It wasn't production ready at that time," recalls Caswell. But "the BBC needed it to launch. We needed it to launch…" and so a working unit was presented to the invited press, "and we got away with it." "Although things weren't quite ready for a full production run," says Caswell, "I can't imagine any company, other than probably Apple, these days who magically make it happen perfectly every time, where they've got stocks built up, all tested, ready to rock, give a launch date, and then they surprise their customers with happiness by delivering four or five days early. "This was the absolute opposite of that, because everything was having to be built new." The history of the BBC Micro is well documented , as is its connection to the BBC, which commissioned a television series, The Computer Programme and used the device to promote computer literacy. The hardware turned up in classrooms throughout the UK, although in December 1981 there were precious few computers available. Shipments wouldn't start in earnest until early 1982. Marketing the technology was very much a learning process for Caswell and others at the time. Caswell paid tribute to the "colossal achievement" of the team that wrote the software, got the hardware working, and packaged it into the now-familiar case, and recalls the problem of getting the general public to understand the product: "It was fascinating, because nobody really knew what a microcomputer was." "It was such a revelation to people to see things happening on a screen … everything was new. Everything was like 'wow, this is just so incredible.'" And, in Caswell's words, the BBC connection was "the big cherry on the cake." Speaking about Acorn Computers' rival Sinclair Research, Caswell says: "Had Sinclair got it, then there would have been a Sinclair revolution." But Acorn won the day. The system was strong but, "without that television series, it would have been a very different matter." However, the BBC connection only went so far, which is where the marketing kicked in. "The first experience for me," says Caswell, "was around developing almost like awareness with the media about our name. Acorn Computer. What was this relations</description>
-<enclosure url="https://image.theregister.com/?imageId=183275&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=183275&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>
