@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Risks for economy and environment if datacentre rollout bungled, MP warns</title>
+<link>https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</link>
+<guid isPermaLink="false">d7cba276b8b54524360a9e9fee1c4aeeaab9f58934965411e51eb0ec116eecbf</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:11 +0000</pubDate>
+<description>Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ade4721b9066639d7684aaaad3e8c188" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ade4721b9066639d7684aaaad3e8c188" medium="image"/>
+</item>
+<item>
+<title>Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027</title>
+<link>https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy</link>
+<guid isPermaLink="false">699f7eb67057f44137a81b9a694d262cb6bc5f75aa30fd7d3485594400c0ac18</guid>
+<source>The Guardian Technology</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 05:00:10 +0000</pubDate>
+<description>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=221c9e90a78f7226e85f89a7dae4d3ca" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=221c9e90a78f7226e85f89a7dae4d3ca" medium="image"/>
+</item>
+<item>
+<title>Linux Mint and Deepin both turn 27 amid distro release flurry</title>
+<link>https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731</link>
+<guid isPermaLink="false">fa331eadb92591a7443d149bfbd1d7d36de6152845baac1fd7ab8a0b297fd2b7</guid>
+<source>The Register</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 03:55:00 +0000</pubDate>
+<description>It's not just the end of the working week, it's the end of the working year, and a lot of projects are pushing to prod before they knock off. First and probably set to be the most popular was Linux Mint 27. The new version débuted a week before Christmas , and the project has pages describing what's new in the release nicknamed "Adrien " and more detailed release notes which also include some caveats and gotchas. We looked at the beta at the start of the month and detailed what we thought were the most important changes. Sharing a version number, the Chinese Deepin 27 is also out, as is an updated installation guide . This restores the superficially Mac-like Fashion Mode desktop layout, now offers a Wayland desktop session via its own Treeland compositor, and includes a desktop AI Assistant. It can also take dictation in English. We last looked at Deepin 25 in January and if you're not worried about running a Chinese OS, this is one of the shiniest and most attractive desktops in the Linux world. It does recommend slightly newer, higher-spec hardware than many distros, though. There's also a new release of the Arch-based EndeavourOS, with its new Triton release . This is moving away from X11 in the direction of Wayland: this release includes the COSMIC desktop, replaces i3 with Sway, and drops MATE and LXDE. We last looked at EndeavourOS back in 2022 and found it considerably easier than Arch – and it also stays rather closer to its upstream than, for instance, Manjaro. Kali Linux 26.4 is also here, for the pentesters as well as wannabe elite hackers. Since we last looked at it a few years ago , it has switched from Xfce to GNOME. As we said then, we’re not qualified to check out its security-testing functionality. It supports even more platforms than before: the NetHunter edition supports various phones and even smartwatches. Zo rin OS 1 8.2 is also out, now including WINE 11 for better Windows app compatibility, and an 80 percent larger built-in database of over 430 Windows applications for which it can automatically suggest alternatives. This is especially helpful for newbie users who download Windows installers. It also now includes eight more Microsoft-compatible FOSS fonts. Last year, Zorin OS 17.3 switched its default browser to Brave, a move that we criticized at the time – although Zorin disables Brave’s more egregious features. Now, this version switches to the cut-down Brave Origin browser, which appeared in June and is a paid product on Windows and macOS. Existing Zorin users upgrading from 18.1 will keep what Zorin calls its streamlined version of Brave , but new installs get Origin instead. Several smaller projects have updated after long intervals. LinuxConsole 2026 is the first major release of this independent distro aimed at kids and recreational use since its 2019 release. Although it's built on the foundations of LinuxFromScratch , it supports upgrades from older releases as well as installing Flatpak and Debian packages. Its</description>
+<enclosure url="https://image.theregister.com/?imageId=5318758&amp;width=800" type="image/jpeg"/>
+<media:content url="https://image.theregister.com/?imageId=5318758&amp;width=800" medium="image"/>
+</item>
+<item>
+<title>FCC grants second approval for an orbital AI data center</title>
+<link>https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center</link>
+<guid isPermaLink="false">48218bd0cc442747b7f8fa25d996376606f3eee68db34b9f53f6b8ba99452045</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 03:39:33 +0000</pubDate>
+<description>The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.</description>
+<enclosure url="https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg" medium="image"/>
+</item>
+<item>
 <title>Are Googlebooks powerful enough to replace your daily laptop?</title>
 <link>https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop</link>
 <guid isPermaLink="false">d126647b22890edea85ca8aad064911fd19e80c015f664af82c7680967a4d650</guid>
@@ -209,8 +253,8 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 12:00:49 +0000</pubDate>
 <description>In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps. To juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “to get to the top of mind early” for this population of future users, according to internal company communications. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features. Central to the launch strategy was reducing the barriers between kids and Gemini, which included taking away parents and teachers’ ability to initially consent to their children and students using the new technology. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ba8384fd64159720c58f383d7dba630" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ba8384fd64159720c58f383d7dba630" medium="image"/>
+<enclosure url="https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f2e0b8dbbf269db7161c953396b99940" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f2e0b8dbbf269db7161c953396b99940" medium="image"/>
 </item>
 <item>
 <title>The best cars Ars Technica drove in 2026</title>
@@ -341,8 +385,8 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 02:25:54 +0000</pubDate>
 <description>Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email In 2026, by the time a viral story surfaced in most group chats, someone was likely already selling a T-shirt of it. The meme-to-merch pipeline has shortened to “minutes”. Thanks to a combination of print-on-demand services, which allow people to sell designs to consumers before any physical products are made, and generative AI, monetising viral momentum has never been easier, or faster. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/6339eb1839724bd640c3f80f362ef70c52d3e81a/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fd753734f00feac8809c702c44a27101" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/6339eb1839724bd640c3f80f362ef70c52d3e81a/0_0_2500_2000/master/2500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fd753734f00feac8809c702c44a27101" medium="image"/>
+<enclosure url="https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=282229dc2af5515e4abb303645495421" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/69ab14eb809b7281952206dcf2d7a1a562ef77d6/1_0_2499_2000/master/2499.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=282229dc2af5515e4abb303645495421" medium="image"/>
 </item>
 <item>
 <title>The TVs from CES 2027 that have been announced so far</title>
@@ -609,17 +653,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing</title>
-<link>https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing</link>
-<guid isPermaLink="false">8cba79047037a0f2a39e7a194002932890c587a14cdae74cb0c85ad4ec4c90a0</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:00:25 +0000</pubDate>
-<description>Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=04fdf0022cfb29008ca37fac59f4050e" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=04fdf0022cfb29008ca37fac59f4050e" medium="image"/>
-</item>
-<item>
 <title>SwitchBot’s new AI Art Frame made me rethink color E Ink</title>
 <link>https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on</link>
 <guid isPermaLink="false">ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721</guid>
@@ -785,17 +818,6 @@
 <media:content url="https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=532d0dc52ed16c4bb687719758a65188" medium="image"/>
 </item>
 <item>
-<title>How to block any website on Chrome</title>
-<link>https://www.engadget.com/2355973/how-to-block-websites-on-chrome</link>
-<guid isPermaLink="false">8c47526a56ff7dd231003651f723a2b8e6df85f72818b01276a11ee1e69e0f26</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
-<description>The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" medium="image"/>
-</item>
-<item>
 <title>Google cries thief as attacker steals code from two AI models</title>
 <link>https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581</link>
 <guid isPermaLink="false">4b47b9fd497a9b24af0cfbbbda593424e51fa180c1f1fd6257206934f59125fe</guid>
@@ -805,17 +827,6 @@
 <description>Google said in a government filing on Tuesday that an unidentified attacker broke into a cloud testing environment and obtained copies of code from two of its proprietary AI models, Gemini 4 Hydrogen and Carbon. This is a particularly embarrassing gaffe as, like most proprietary software companies, the Chocolate Factory jealously guards the source code for its most important commercial products, even as it makes open source contributions where advantageous to do so. Indeed, the transformer architecture that sparked the current AI boom was first described in a paper by Google researchers in 2017, and the company released some early versions of code used to train LLMs under open source licenses. Google also has its own open-weight model family, Gemma. But these are two of its most advanced models meant to compete with the latest from frontier labs Anthropic and OpenAI. Google unveiled Carbon in late October, whereupon it scored top marks in several benchmarks. In a touching bit of irony, the company boasted of Carbon's "state-of-the-art" capabilities in cybersecurity, as well as its ability to succeed in long-running tasks. Hydrogen followed two weeks later, with a focus on "rapid execution across diverse agentic workflows." The SEC filing said the intrusion occurred over Christmas Eve and Day, and that the attacker got in by exploiting a "vulnerability involving an employee credential." The company's security gurus blocked the attacker's access to the test environment, and Google said there are "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data." It did not say whether the intruder accessed the models' weights, the learned numerical parameters that help determine how they turn inputs into outputs. A third party could potentially use those weights to build or improve its own models, or strip out some of the original models' safeguards. But if we were to guess, this looks like a calculated IP heist by an adversarial company or nation-state. In a blog post , the Chocolate Factory said it had seen a number of attempts to "access, distill, or exfiltrate" code from AI models belonging to Google and other companies. We'll note, however, that distillation – essentially training one AI model to mimic another, often larger one – is different from breaking in and stealing code and is not inherently illegal. Frontier labs, particularly Anthropic, have often complained about Chinese companies trying to distill their models. The FBI has been called in to investigate the heist, according to the FT . ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5318585&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318585&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai</link>
-<guid isPermaLink="false">bec81f185ab20152752c0ffa4874ab9480d55f65f0a641ac75db44a42b26fb69</guid>
-<source>The Guardian Technology</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 22:09:49 +0000</pubDate>
-<description>Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15c8a2b4be37b06cf5e1e1b8cd8ec30a" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15c8a2b4be37b06cf5e1e1b8cd8ec30a" medium="image"/>
 </item>
 <item>
 <title>ZDNET is judging the official Best of CES 2027 awards – here’s how to enter</title>
@@ -1443,17 +1454,6 @@
 <description>Welcome to New Zealand! Home to fictional creatures, sheep, and proof that even on the other side of the world, you can't escape Windows Update. An eagle-eyed Register reader spotted this bit of digital signage at Wellington Station in New Zealand. It looks like Windows wants to elbow its way into the scheduling fun, suggesting that passengers looking for departures might instead fancy a dalliance with a Windows update. "Let's cross this one off your list" is the perky suggestion, with an estimate of how long that crossing might take. Aside from the fact that we strongly doubt that any passengers had updating Windows on their to-do lists at Wellington Station, we're not sure an update would be such a good idea anyway. For somebody who wants to get home after a day in the office, the risk that the signage might suffer a bout of electronic indigestion when all they want to know is where to get the next train to Upper Hutt is one they'd rather not take. For those unfamiliar with New Zealand, Wellington is the country's capital. You'll find it at the southwestern tip of the North Island, and the country's Parliament and Supreme Court are located there. According to the Wellington government website, it is "the world's southernmost capital city" and "a leading centre for creative industries, such as film and computer technology." What better place, therefore, for some borked signage? It demonstrates that the city is bang up to date (even if the computer running behind the scenes has an update pending). Indeed, Metlink rolled out new hardware at Wellington Station in 2020 to replace the elderly "Shipley's" system from the 1990s. According to Metlink, the previous system used "older style dot matrix displays" and the backend system was "unreliable with little resilience." Those are words that could never be applied to Microsoft Windows, which, as demonstrated here, is robust, resilient, and totally reliable. And would also very much like an update, if that's OK? ®</description>
 <enclosure url="https://image.theregister.com/?imageId=5318291&amp;width=800" type="image/jpeg"/>
 <media:content url="https://image.theregister.com/?imageId=5318291&amp;width=800" medium="image"/>
-</item>
-<item>
-<title>SpaceX ticks full recovery off its Starship list</title>
-<link>https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272</link>
-<guid isPermaLink="false">56499dfb685660d684f37f2bd1db27e4cd16e5d982296e5a6e490f8d971f6f99</guid>
-<source>The Register</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 14:12:53 +0000</pubDate>
-<description>SpaceX has demonstrated that it can completely recover its Starship launch system, setting up the potential for full reusability of the monster rocket in the near future. The rocket launched on Monday, December 21. After successfully catching the Flight 16 Super Heavy Booster and wheeling it away, SpaceX repeated the feat by catching the Starship's second stage after approximately 22 hours in orbit. The achievement is the first time the company has managed to catch both parts of the launch system. On Flight 15, it caught the Starship second stage for the first time using the "chopsticks" on the launch tower, but was forced to send the Super Heavy Booster into the Gulf. It had demonstrated booster recovery in earlier tests, but the entire system was recovered on Flight 16 - an undoubted milestone for the company. For full reusability, the company will need to relaunch both parts of the system, but recovering both vehicles is still a feat of engineering prowess. According to the company's boss, Elon Musk, "Both ship and booster are in good shape and will be reflown." Other orbital launch systems have been partially reusable at best. NASA's Space Shuttle, for example, was mostly reusable but discarded its external propellant tank and required considerable time between missions for refurbishment. Blue Origin's New Shepard is fully reusable, but only suborbital. There were a few relatively minor issues during the mission, in which 24 Starlink V3 satellites were deployed. One of the Raptor engines on the Super Heavy Booster appeared to fail during the return to the launch site, and it looked like heat shield tiles were lost during the launch. Neither prevented the successful recovery of the entire orbital launch system, but will give engineers something to think about before the next mission. Also requiring thought are a demonstration of propellant transfer between two vehicles, essential for NASA's Artemis plans, and a docking test for the Artemis III mission. Both are scheduled for 2027. NASA Administrator Jared Isaacman, doubtless heaving a sigh of relief at the milestone, gave SpaceX his congratulations and wrote , "An extraordinary threshold crossed in space exploration. What a way to end the year." ®</description>
-<enclosure url="https://image.theregister.com/?imageId=5318276&amp;width=800" type="image/jpeg"/>
-<media:content url="https://image.theregister.com/?imageId=5318276&amp;width=800" medium="image"/>
 </item>
 <item>
 <title>I tried Google Home’s big December update – now Gemini gets to the point</title>
